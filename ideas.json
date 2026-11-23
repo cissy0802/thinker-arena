@@ -2,16 +2,6 @@
   "_comment": "议题投票数据。candidates=未辩候选(供投票)，debated=已辩(链到辩论)。投票免 GitHub 登录，存于自建后端(Cloudflare Worker + D1，见 ~/Desktop/cissy0802.github.io/engage-backend/)：每候选一个 poll，key='topic:'+id，choice up/down，净票=👍−👎。votes 字段由 routine 每次跑 `python3 refresh_votes.py`(读后端 /votes-net) 回写；页面 ideas.js 也会实时拉取覆盖显示。观众自提议题在评论 page='thinker-open-questions'，各候选下讨论 page='topic:'+id——routine 读这些把好提案提炼成新 candidates。新候选加进 candidates 即可。",
   "candidates": [
     {
-      "id": "trusting-first-impressions",
-      "votes": 0,
-      "q": "第一印象，该信吗？",
-      "q_en": "Should we trust first impressions?",
-      "note": "人看一张脸十分之一秒就判断出可不可信，判断却常常错，还会自我实现。直觉是浓缩的经验，还是偏见的快捷方式？",
-      "note_en": "We judge whether a face is trustworthy within a tenth of a second, often wrongly, and the judgment can fulfil itself. Is intuition compressed experience, or a shortcut for prejudice?",
-      "cat": "self",
-      "brief": "选角方向：托多罗夫（冷板凳，面孔与第一印象）、卡尼曼（系统1）、戈夫曼（印象管理）、休谟、庄子（以貌取人之失）、韩非子（察人术）。与已辩『外貌是资本』区分：这里问的是看人的人，不是被看的人。"
-    },
-    {
       "id": "should-science-slow-down",
       "votes": 0,
       "q": "科学该不该放慢脚步？",
@@ -1333,6 +1323,13 @@
       "q_en": "Should rich countries open their borders?",
       "date": "2026-11-22",
       "cat": "ethics"
+    },
+    {
+      "id": "trusting-first-impressions",
+      "q": "第一印象，该信吗？",
+      "q_en": "Should we trust first impressions?",
+      "date": "2026-11-23",
+      "cat": "self"
     }
   ]
 }

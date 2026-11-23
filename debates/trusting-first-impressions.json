@@ -1,0 +1,869 @@
+{
+  "id": "trusting-first-impressions",
+  "question": "第一印象，该信吗？",
+  "question_en": "Should we trust first impressions?",
+  "sub": "看一张脸十分之一秒就下结论，直觉是浓缩的经验，还是偏见的捷径？",
+  "sub_en": "We size up a face in a tenth of a second. Is intuition distilled experience, or a shortcut to prejudice?",
+  "date": "2026-11-23",
+  "participants": [
+    "kongzi",
+    "todorov",
+    "gigerenzer",
+    "kahneman",
+    "goffman",
+    "hanfeizi",
+    "vasubandhu"
+  ],
+  "casting": [
+    {
+      "id": "todorov",
+      "reason": "他拿一百毫秒实验和换照片实验说话：面孔印象一致却不准，最先到、还会自我实现。",
+      "reason_en": "He argues from his hundred-millisecond and different-photo experiments: face impressions are consensual but inaccurate, they arrive first, and they can fulfil themselves."
+    },
+    {
+      "id": "kahneman",
+      "reason": "他用系统1、光环效应和自己设计的军队面试，主张先拆开打分、直觉最后发言。",
+      "reason_en": "Drawing on System 1, the halo effect and the army interview he designed himself, he argues for scoring the parts first and letting intuition speak last."
+    },
+    {
+      "id": "gigerenzer",
+      "reason": "他为直觉辩护，认为它是靠少数好线索作答的无意识智能，问题只在读错了线索、用错了环境。",
+      "reason_en": "He defends intuition as an unconscious intelligence that works from a few good cues; the only trouble is reading the wrong cue or using it in the wrong environment."
+    },
+    {
+      "id": "goffman",
+      "reason": "他把第一印象看作双方共演的一场戏：它不只判断人，还会把人定进角色里，看人要看后台。",
+      "reason_en": "He treats a first impression as a play both sides perform: it doesn't just judge a person but casts them in a role, so to read someone you have to look backstage."
+    },
+    {
+      "id": "kongzi",
+      "reason": "他亲口承认以言、以貌取人两度看走眼，主张初见不断、久处观行，又提醒众口一致的好恶更要细察。",
+      "reason_en": "He admits he misjudged people twice, once by their words and once by their looks; he argues for withholding judgment at a first meeting and watching conduct over time, and warns that what everyone likes or dislikes deserves the closest scrutiny."
+    },
+    {
+      "id": "hanfeizi",
+      "reason": "他不信眼睛只信事功：观容听言连孔子都会错，小试以事、考核功绩，常人也能分出愚智。",
+      "reason_en": "He trusts results, not eyes: judging by looks and words fooled even Confucius, while small trials and assessed results let anyone tell the wise from the foolish."
+    },
+    {
+      "id": "vasubandhu",
+      "reason": "他从唯识指出，所见之相是自己的种子遇缘显现，第一印象先照出的是看的人自己。",
+      "reason_en": "From Consciousness-only he points out that the image you see is your own seeds meeting a condition and appearing, so a first impression first reveals the one doing the looking."
+    }
+  ],
+  "posts": [
+    {
+      "id": "p01",
+      "round": 1,
+      "thinker": "kongzi",
+      "reply_to": null,
+      "text": "子曰：**吾以言取人，失之宰予；以貌取人，失之子羽。**子羽状貌甚恶，吾以为材薄，而行不由径，名施乎诸侯；宰予利口辩辞，昼寝而言不践。故始吾于人也，听其言而信其行；今吾于人也，听其言而观其行。视其所以，观其所由，察其所安，人焉廋哉？一面之识，可以为始，不可以为断。",
+      "text_en": "The Master said: **I judged a man by his words and was wrong about Zai Yu; I judged a man by his looks and was wrong about Ziyu.** Ziyu was very plain to look at, and I took him for a man of little talent; yet he never took shortcuts, and his name spread among the lords. Zai Yu was glib and clever with words, yet he slept in the daytime and did not live up to what he said. So at first I would hear a man's words and trust his conduct; now I hear his words and watch his conduct. See what he does, observe how he does it, examine what he is at ease with: how can a man hide? A first meeting can be a beginning. It cannot be a verdict.",
+      "vernacular": "孔子说：**我凭言辞判断人，在宰予身上看错了；凭相貌判断人，在子羽身上看错了。**子羽长得很难看，我以为他才能浅薄，可他走路从不抄小道，名声传遍诸侯；宰予口才好、能说会道，却白天睡大觉，说的话做不到。所以起初我对人，是听了他的话就相信他的行为；现在我对人，是听了他的话还要看他的行为。看他做什么，看他怎么做，看他安于什么，这个人还能藏到哪里去？见一面得来的印象，可以当作开头，不能当作结论。",
+      "vernacular_en": "",
+      "glossary": {
+        "察其所安": "examine what he is at ease with（察其所安）：语出《论语·为政》，孔子观人三步的最后一步——看一个人在什么状态下心安，借此看到他真正的志趣。"
+      },
+      "glossary_en": {
+        "examine what he is at ease with": "The last of Confucius's three steps for knowing a person (Analects 2.10): see what someone is settled and content in, which reveals what they truly care about."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "hanfeizi"
+        ],
+        "轻微赞同": [
+          "todorov",
+          "kahneman"
+        ],
+        "中立": [
+          "vasubandhu"
+        ],
+        "轻微反对": [
+          "gigerenzer"
+        ],
+        "疑惑": [
+          "goffman"
+        ]
+      }
+    },
+    {
+      "id": "p02",
+      "round": 1,
+      "thinker": "todorov",
+      "reply_to": null,
+      "text": "我和威利斯做过实验：一张陌生的脸只给看一百毫秒，人就判断出他可不可信、能不能干；给足时间，结论几乎不变，只是更笃定。麻烦在于，这些判断在人群之间高度一致，跟当事人真实的诚实、能力却几乎不相关。**一致不等于准确——大家看法相同，只说明我们共用同一套规则。**同一个人换张照片，可信度评分的差别能跟换个人一样大。所以对一张脸的第一印象，我的建议是：别信。",
+      "text_en": "Janine Willis and I ran an experiment: show people an unfamiliar face for a hundred milliseconds and they've already decided whether it's trustworthy and competent. Give them as long as they like and the verdict barely moves; they just grow more confident. The trouble is that these judgments agree closely across people yet have almost nothing to do with how honest or able the person actually is. **Agreement isn't accuracy: if everyone sees the same thing, that only shows we share the same rules.** Switch to a different photo of the same person and their trustworthiness score can shift as much as if you'd switched to a different person. So my advice on first impressions of a face is simple: don't trust them.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "kongzi"
+        ],
+        "轻微赞同": [
+          "kahneman",
+          "hanfeizi"
+        ],
+        "中立": [
+          "goffman"
+        ],
+        "轻微反对": [
+          "gigerenzer"
+        ],
+        "疑惑": [
+          "vasubandhu"
+        ]
+      }
+    },
+    {
+      "id": "p03",
+      "round": 1,
+      "thinker": "gigerenzer",
+      "reply_to": null,
+      "text": "我反对把直觉当成偏见的同义词。直觉是**无意识的智能**：它靠少数几条好线索快速作答，在不确定的世界里常常胜过复杂计算——有家医院用一棵只问三个问题的快速节俭树给胸痛病人分诊，表现不输冗长的评分表。关键不在信不信直觉，而在这条线索在这个环境里有没有效度。脸是效度很低的线索；一个人怎么对待服务员、迟到后怎么解释，效度高得多。**别扔掉直觉，换掉它读的那条线索。**",
+      "text_en": "I object to treating intuition as a synonym for prejudice. Gut feeling is **the intelligence of the unconscious**: it answers quickly from a few good cues, and in an uncertain world it often beats elaborate calculation. One hospital triaged chest-pain patients with a fast-and-frugal tree that asks just three questions, and it did no worse than a lengthy scoring chart. The question isn't whether to trust intuition but whether a given cue has validity in a given environment. A face is a low-validity cue; how someone treats a waiter, or how they explain being late, is far more telling. **Don't throw out your intuition. Change the cue it reads.**",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "快速节俭树": "fast-and-frugal tree（快速节俭树）：只按顺序问少数几个是非题、每一问都可能直接给出结论的决策树，吉仁泽等人用它示范简单规则如何在医疗等场景里做出可靠判断。",
+        "效度": "cue validity（线索效度）：一条线索在某个环境里能多大程度上正确区分对象；同一条线索换个环境，效度可能完全不同。"
+      },
+      "glossary_en": {
+        "fast-and-frugal tree": "A decision tree that asks a few yes-or-no questions in order, any of which can end the process with a decision; Gigerenzer and colleagues use it to show how simple rules can make reliable judgments in fields such as medicine.",
+        "validity": "Cue validity: how well a cue correctly separates cases in a particular environment. The same cue can be highly valid in one setting and nearly useless in another."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "goffman"
+        ],
+        "轻微赞同": [
+          "hanfeizi"
+        ],
+        "中立": [
+          "kongzi"
+        ],
+        "轻微反对": [
+          "todorov",
+          "kahneman"
+        ],
+        "疑惑": [
+          "vasubandhu"
+        ]
+      }
+    },
+    {
+      "id": "p04",
+      "round": 1,
+      "thinker": "kahneman",
+      "reply_to": null,
+      "text": "第一印象是系统1的作品：快、自动，而且自带信心。它的毛病一是光环效应——先觉得这人顺眼，后面每句话都往好处解读；二是所见即全部——手头只有三分钟的信息，大脑却编出一个完整的人。年轻时我替以色列军队设计面试：让面试官先按事实逐项给六个特质打分，最后才允许闭上眼凭感觉打总分。**先拆开打分，再让直觉说话**，预测明显变准了。直觉可以发言，但不能先发言。",
+      "text_en": "A first impression is System 1's work: fast, automatic and self-assured. One flaw is the halo effect: once you like someone's look, every later sentence gets read charitably. Another is what-you-see-is-all-there-is: you have three minutes of information and your brain builds a whole person out of it. As a young man I designed interviews for the Israeli army. Interviewers first scored six traits one at a time, from facts, and only at the end were they allowed to close their eyes and give an overall rating by feel. **Score the parts first, then let intuition speak**, and the predictions got noticeably better. Intuition can have its say. It just mustn't speak first.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "系统1": "System 1（系统1）：卡尼曼对快速、自动、不费力的直觉思维的称呼，与缓慢、费力、讲规则的系统2相对。",
+        "光环效应": "halo effect（光环效应）：对一个人某一方面的好感（或恶感）扩散到对其其他方面的评价上。",
+        "所见即全部": "WYSIATI, what you see is all there is（所见即全部）：卡尼曼的说法，指大脑只用手头的信息编出一个连贯故事，不去追问缺了什么。"
+      },
+      "glossary_en": {
+        "System 1": "Kahneman's name for fast, automatic, effortless intuitive thinking, as opposed to slow, effortful, rule-following System 2.",
+        "halo effect": "The tendency for a liking (or dislike) of one aspect of a person to spill over into how we judge everything else about them.",
+        "what-you-see-is-all-there-is": "Kahneman's term (WYSIATI) for the mind's habit of building a coherent story from whatever information is at hand without asking what is missing."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "todorov",
+          "hanfeizi"
+        ],
+        "轻微赞同": [
+          "kongzi"
+        ],
+        "中立": [
+          "vasubandhu"
+        ],
+        "轻微反对": [
+          "goffman"
+        ],
+        "强烈反对": [
+          "gigerenzer"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "round": 1,
+      "thinker": "goffman",
+      "reply_to": null,
+      "text": "诸位都把第一印象当成『看』，可它也是『演』。见面头几分钟，双方都在送出两种信息：给出的表达，是挑过的措辞和衣着；流露的表达，是来不及管住的眼神、语气、对旁人的态度。老练的观察者专盯后者。更要紧的是，**第一印象一旦成形，就成了这场互动的情境定义**，双方都会努力维持它——被看低的人往往只好照着低的那个角色演下去。第一印象不只是判断，它还在制造它要判断的那个人。",
+      "text_en": "Everyone here treats a first impression as watching, but it's also performing. In the first minutes of a meeting both sides send two kinds of signals: expressions given, the chosen words and clothes; and expressions given off, the glances, tones and treatment of bystanders that slip past control. Seasoned observers watch the second kind. More important, **once a first impression forms it becomes the definition of the situation**, and both parties work to keep it up. Someone who has been sized up as small often ends up playing the small part. A first impression doesn't just judge a person. It helps make the person it is judging.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "给出的表达": "expressions given（给出的表达）：戈夫曼语，指人有意传递的信息，如言辞、着装。",
+        "流露的表达": "expressions given off（流露的表达）：戈夫曼语，指人无意间泄露、难以控制的信息，如神态、语气、对旁人的举止。",
+        "情境定义": "definition of the situation（情境定义）：互动双方对『这是什么场合、我们各是什么角色』的默契判断，一旦确立，各方都会配合维持。"
+      },
+      "glossary_en": {
+        "expressions given": "Goffman's term for the information a person transmits on purpose, such as words and dress.",
+        "expressions given off": "Goffman's term for information a person leaks without meaning to and can barely control, such as demeanour, tone, and manner towards others.",
+        "definition of the situation": "The tacit agreement between participants about what kind of occasion this is and what part each is playing; once set, everyone tends to help sustain it."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "vasubandhu"
+        ],
+        "轻微赞同": [
+          "todorov",
+          "gigerenzer"
+        ],
+        "中立": [
+          "kahneman"
+        ],
+        "轻微反对": [
+          "hanfeizi"
+        ]
+      }
+    },
+    {
+      "id": "p06",
+      "round": 1,
+      "thinker": "hanfeizi",
+      "reply_to": null,
+      "text": "澹台子羽，君子之容也，仲尼几而取之，与处久而行不称其貌；宰予之辞，雅而文也，仲尼几而取之，与处而智不充其辩。夫视锻锡而察青黄，区冶不能以必剑；水击鹄雁，陆断驹马，则臧获不疑钝利。**观容服，听辞言，仲尼不能以必士；试之官职，课其功伐，则庸人不疑于愚智。**故察人者，勿恃其目，小试以事，而后用之。",
+      "text_en": "Tantai Ziyu had the bearing of a gentleman; Confucius nearly took him on that basis, but after long acquaintance his conduct did not match his looks. Zai Yu's speech was elegant and polished; Confucius nearly took him on that basis, but in company his wisdom fell short of his eloquence. Look at the molten tin and judge its colour, and even the master smith Ou Ye cannot be sure of the sword; but let it strike geese on the water and cut down colts on land, and even a slave can tell a dull blade from a sharp one. **Judge by face and dress, listen to words, and even Confucius cannot be sure of a man; try him in office and assess his results, and even an ordinary man can tell the wise from the foolish.** So whoever would judge people should not rely on his eyes: test them with small tasks first, and only then put them to use.",
+      "vernacular": "澹台子羽有君子的仪容，孔子几乎因此录用他，相处久了才发现他的品行配不上他的相貌；宰予的言辞典雅有文采，孔子几乎因此录用他，相处下来才发现他的才智撑不起他的口才。只看熔化的锡水、观察火色青黄，就算是铸剑大师欧冶子也没法断定剑好不好；可拿它到水上砍鹅雁、到陆上砍马驹，连奴仆都能分辨钝利。**看容貌服饰、听言辞谈吐，孔子也不能断定一个人；让他担任职务、考核他的功绩，普通人也能分出愚和智。**所以考察人的人，别依赖自己的眼睛，先用小事试他，然后再任用。",
+      "vernacular_en": "",
+      "glossary": {
+        "课其功伐": "assess his results（课其功伐）：语出《韩非子·显学》，按实际事功考核一个人，而不是看他的容貌言辞。"
+      },
+      "glossary_en": {
+        "assess his results": "From the Han Feizi chapter 'Eminence in Learning': judge a person by measuring what they actually achieve, not by their looks or speech."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "kahneman"
+        ],
+        "轻微赞同": [
+          "gigerenzer",
+          "todorov"
+        ],
+        "中立": [
+          "vasubandhu"
+        ],
+        "轻微反对": [
+          "kongzi"
+        ],
+        "疑惑": [
+          "goffman"
+        ]
+      }
+    },
+    {
+      "id": "p07",
+      "round": 1,
+      "thinker": "vasubandhu",
+      "reply_to": null,
+      "text": "汝等所论第一印象，皆计为外有一人，而以识量之。唯识观之，**所见之相，乃自识所变**：见分取相分，相分是识，非彼人也。何以一面即生好恶？过去触对，熏习种子，藏阿赖耶识，遇似缘则现行。见一眉目似昔日欺我者，憎心即起，此非知彼，乃忆己也。是名遍计所执。信与不信，先须知此印象属谁。",
+      "text_en": "All of you speak of first impressions as though there were a person out there whom consciousness measures. Seen through Consciousness-only, **the image you see is a transformation of your own consciousness**: the seeing part grasps the seen part, and the seen part is consciousness, not the other person. Why does one glance produce liking or dislike? Past encounters have perfumed seeds, which are stored in the storehouse consciousness and become active when a similar condition appears. You see brows and eyes like those of someone who once deceived you, and resentment rises at once: this is not knowing him, it is remembering yourself. This is called the imagined nature. Before you decide whether to trust an impression, first ask whose impression it is.",
+      "vernacular": "你们讨论的第一印象，都以为外面有一个人，由心识去衡量他。用唯识的眼光看，**你所看到的形象，是你自己的心识变现出来的**：见分去取相分，而相分本身就是识，不是那个人。为什么见一面就生出好恶？过去与人接触，熏成种子，藏在阿赖耶识里，遇到相似的条件就生起现行。看见一副眉眼像从前骗过你的人，厌恶立刻涌起，这不是认识了他，而是想起了你自己。这就叫遍计所执。要不要信这个印象，先得弄清楚它是谁的。",
+      "vernacular_en": "",
+      "glossary": {
+        "见分": "seeing part（见分）：唯识学认为每一念识都分为能见的一面（见分）与所见的一面（相分），两者都在识内。",
+        "种子": "bīja, seeds（种子）：过去的经验与行为在心识中留下的潜在倾向，遇到条件就会重新生起。",
+        "阿赖耶识": "ālaya-vijñāna（阿赖耶识）：唯识学的第八识、藏识，储存一切种子的深层心识。",
+        "遍计所执": "parikalpita, the imagined nature（遍计所执）：唯识三性之一，指心把自己构造的影像误执为外在实有之物。"
+      },
+      "glossary_en": {
+        "seeing part": "In Yogācāra, each moment of consciousness has a seeing aspect and a seen aspect (the 'seen part'); both lie within consciousness itself.",
+        "seeds": "Bīja: latent tendencies that past experiences and actions leave in the mind, which sprout again when conditions arise.",
+        "storehouse consciousness": "Ālaya-vijñāna: the eighth, deepest layer of consciousness in Yogācāra, which stores all seeds.",
+        "imagined nature": "Parikalpita, one of Yogācāra's three natures: the mind mistaking an image it has constructed for something that exists out there."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "goffman"
+        ],
+        "轻微赞同": [
+          "todorov"
+        ],
+        "中立": [
+          "kongzi",
+          "kahneman"
+        ],
+        "轻微反对": [
+          "hanfeizi"
+        ],
+        "疑惑": [
+          "gigerenzer"
+        ]
+      }
+    },
+    {
+      "id": "p08",
+      "round": 2,
+      "thinker": "gigerenzer",
+      "reply_to": "p04",
+      "text": "@卡尼曼 你的面试改进我赞成，可『偏差清单』教人处处怀疑直觉，代价也不小。实验室里的许多偏差，换到真实环境就成了合理的捷径。识人也一样：带过几百个学徒的老师傅、干了二十年的急诊护士，第一印象是长年反馈磨出来的，常常准得惊人。**问题从来不是直觉对不对，而是这个人在这件事上得到过多少反馈。**新手的直觉别信，老手的直觉别轻易否决。",
+      "text_en": "@Kahneman I'm with you on the interview fix, but teaching people a 'list of biases' that makes them doubt their gut everywhere has a real cost. Many of the biases found in the lab turn into sensible shortcuts once you're back in a real environment. Judging people is no different: an old master who has trained hundreds of apprentices, or an ER nurse with twenty years on the job, has first impressions honed by years of feedback, and they are often uncannily good. **The question was never whether intuition is right; it's how much feedback this person has had on this kind of judgment.** Don't trust a novice's gut, and don't be quick to overrule a veteran's.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "goffman"
+        ],
+        "轻微赞同": [
+          "kongzi"
+        ],
+        "中立": [
+          "todorov"
+        ],
+        "轻微反对": [
+          "hanfeizi",
+          "vasubandhu"
+        ],
+        "强烈反对": [
+          "kahneman"
+        ]
+      }
+    },
+    {
+      "id": "p09",
+      "round": 2,
+      "thinker": "kahneman",
+      "reply_to": "p08",
+      "text": "@吉仁泽 这一点我和克莱因合写过：直觉可信要两个条件——环境有规律，以及长期练习加及时反馈。可看人恰恰最缺反馈：你拒掉的那个应聘者后来干得多好，你永远不知道；你信任的人只要没出事，你就以为自己看准了。**看人，可能是最难练出真本事的直觉之一。**老师傅看手艺准，不等于看人品准。所以我仍然主张：结构化地收集证据，直觉留到最后。",
+      "text_en": "@Gigerenzer Gary Klein and I wrote this up together: intuition deserves trust only under two conditions, an environment with real regularities and long practice with prompt feedback. But judging people is exactly where feedback is scarcest. You never find out how well the candidate you turned down would have done; and as long as nothing goes wrong with someone you trusted, you assume you read them right. **Sizing people up may be one of the hardest intuitions there is to train into real skill.** An old master who judges craftsmanship well doesn't thereby judge character well. So I still say: gather evidence in a structured way, and leave intuition for last.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "todorov"
+        ],
+        "轻微赞同": [
+          "hanfeizi",
+          "kongzi"
+        ],
+        "中立": [
+          "vasubandhu"
+        ],
+        "轻微反对": [
+          "gigerenzer"
+        ],
+        "疑惑": [
+          "goffman"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "round": 2,
+      "thinker": "todorov",
+      "reply_to": "p03",
+      "text": "@吉仁泽 换线索，我完全同意，数据也支持：安巴迪的研究里，看几十秒无声的讲课录像打出的分，能和学期末的学生评价对上；一张静止的脸却几乎什么也预测不了。可难处在于，脸的印象最先到，还会给后面的一切染色——先觉得这人不可信，你就会把他的沉默读成心虚。还有自我实现：被看成冷漠的人总遭冷遇，久了真会变冷。**所以要换线索，先得把脸的那一票主动作废。**",
+      "text_en": "@Gigerenzer Change the cue: I fully agree, and the data back you. In Nalini Ambady's work, ratings made from a few dozen seconds of silent classroom video matched students' end-of-term evaluations, while a still face predicts almost nothing. The difficulty is that the face impression arrives first and tints everything after it: decide someone looks untrustworthy and you'll read their silence as guilt. Then there's self-fulfilment: someone who is taken to be cold keeps getting a cold reception, and over time really does turn cold. **So before you can switch cues, you have to deliberately void the face's vote.**",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "kahneman"
+        ],
+        "轻微赞同": [
+          "gigerenzer",
+          "goffman"
+        ],
+        "中立": [
+          "hanfeizi"
+        ],
+        "疑惑": [
+          "vasubandhu",
+          "kongzi"
+        ]
+      }
+    },
+    {
+      "id": "p11",
+      "round": 2,
+      "thinker": "goffman",
+      "reply_to": "p06",
+      "text": "@韩非子 『试之官职，课其功伐』听着最硬，可考核本身也是一个舞台。人一知道自己在被考，功夫就花在被看见的那部分：报表好看、汇报漂亮、领导在时格外勤快。你不再看脸，只是把表演从脸上挪到了业绩表上。**真正难伪装的，是人以为没人看、或觉得对方不重要时的样子**——怎么对门卫，怎么处理一件没人记功的小事。观人要看后台，不只是换一个更大的前台。",
+      "text_en": "@HanFeizi 'Try him in office and assess his results' sounds like the toughest test, but an assessment is a stage too. Once people know they're being evaluated, they put their effort into what gets seen: tidy reports, polished presentations, extra diligence when the boss is around. You've stopped looking at faces, but you've only moved the performance from the face to the scorecard. **What's truly hard to fake is how people behave when they think nobody's watching, or that the other person doesn't matter**: how they treat the doorman, how they handle a small task no one will credit. To read people, look backstage; don't just build a bigger front stage.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "后台": "backstage（后台）：戈夫曼『拟剧论』用语，指人卸下角色、不必面对观众的区域，与表演给人看的『前台』相对。",
+        "前台": "front stage（前台）：戈夫曼语，指人在观众面前维持角色表演的区域。"
+      },
+      "glossary_en": {
+        "backstage": "In Goffman's dramaturgy, the region where people step out of their roles because no audience is present, as opposed to the front stage.",
+        "front stage": "Goffman's term for the region where a person keeps up a performance before an audience."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "kongzi"
+        ],
+        "轻微赞同": [
+          "vasubandhu",
+          "gigerenzer"
+        ],
+        "中立": [
+          "todorov"
+        ],
+        "轻微反对": [
+          "kahneman"
+        ],
+        "强烈反对": [
+          "hanfeizi"
+        ]
+      }
+    },
+    {
+      "id": "p12",
+      "round": 2,
+      "thinker": "hanfeizi",
+      "reply_to": "p01",
+      "text": "仲尼自言失之子羽，然太史公谓子羽貌恶而行贤，吾书谓子羽有君子之容而行不称其貌。**一人之貌，传者尚不能同，况一面乎？**仲尼视所以、观所由、察所安，诚善，然待久处而后知，用人者安能尽与之久处？且察所安者，察者之心亦有所好。不若参验：言必责其实，事必课其功，小任以试之，有功则进，无功则止。",
+      "text_en": "Confucius himself says he misjudged Ziyu. Yet the Grand Historian records that Ziyu was ugly and virtuous, while my book records that he had a gentleman's bearing and conduct that fell short of it. **If those who pass down one man's looks cannot even agree on them, what is a single glance worth?** Seeing what a man does, how he does it and what he is at ease with is fine indeed, but it is known only after long acquaintance, and how can a ruler spend long years with everyone he employs? Besides, the one examining what another is at ease with has his own preferences. Better to cross-check: hold every word to its facts, assess every task by its results, try people with small posts, promote them if they succeed and stop if they don't.",
+      "vernacular": "孔子自己说在子羽身上看走了眼，可太史公说子羽相貌丑陋而品行贤良，我的书里却说子羽有君子的仪容而品行配不上相貌。**同一个人的相貌，转述的人尚且说法不一，何况只见一面？**孔子看他做什么、怎么做、安于什么，确实很好，可那要长期相处才知道，用人的人哪能跟每个人都长期相处？况且观察别人安于什么，观察者自己心里也有偏好。不如参验：言论一定要核对事实，做事一定要考核成效，先给小职位试一试，有成绩就提拔，没成绩就停下。",
+      "vernacular_en": "",
+      "glossary": {
+        "参验": "cross-checking（参验）：韩非子的考核方法，把言论与事实、多方证词相互对照验证，而不轻信一面之词。"
+      },
+      "glossary_en": {
+        "cross-check": "Han Feizi's method of verification: test words against facts and set several testimonies against one another, rather than taking any single account on trust."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "todorov"
+        ],
+        "轻微赞同": [
+          "kahneman"
+        ],
+        "中立": [
+          "gigerenzer"
+        ],
+        "轻微反对": [
+          "goffman",
+          "vasubandhu"
+        ],
+        "强烈反对": [
+          "kongzi"
+        ]
+      }
+    },
+    {
+      "id": "p13",
+      "round": 2,
+      "thinker": "kongzi",
+      "reply_to": "p12",
+      "text": "非也。课功可以知其能，不可以知其德；巧者能饰其功，而不能久饰其所安。且吾亦尝言：**众恶之，必察焉；众好之，必察焉。**今诸君谓一面之印象，众人所同而未必中，此正吾所谓必察者也。君子不以言举人，不以人废言。初见之时，存其印象而勿断之；久处之后，以行验之。此非迂缓，用人之重者，固当如是。",
+      "text_en": "Not so. Assessing results tells you a man's ability, not his virtue; the clever can dress up their achievements but cannot long disguise what they are at ease with. And I have also said: **when everyone hates a man, look into it; when everyone loves a man, look into it.** You gentlemen now say that a first impression is shared by all yet not necessarily right; that is exactly what I meant by 'look into it'. The noble person does not promote a man for his words, nor dismiss words because of the man. At a first meeting, keep the impression but do not settle on it; after long acquaintance, test it against conduct. This is not slowness: when the stakes are high, this is how it must be done.",
+      "vernacular": "不对。考核功绩可以了解一个人的能力，却了解不了他的品德；聪明人能粉饰功绩，却不能长期掩饰他安于什么。而且我也说过：**大家都厌恶他，一定要去考察；大家都喜欢他，也一定要去考察。**如今各位说见一面的印象，众人都一样却未必对，这正是我说的必须考察的情况。君子不因为一个人话说得好就提拔他，也不因为一个人不好就否定他说的话。初次见面时，把印象留着但别下定论；相处久了，再用他的行为去检验。这不是迂腐拖沓，任用重要的人，本来就该这样。",
+      "vernacular_en": "",
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "todorov"
+        ],
+        "轻微赞同": [
+          "goffman",
+          "vasubandhu"
+        ],
+        "中立": [
+          "kahneman"
+        ],
+        "轻微反对": [
+          "gigerenzer"
+        ],
+        "强烈反对": [
+          "hanfeizi"
+        ]
+      }
+    },
+    {
+      "id": "p14",
+      "round": 2,
+      "thinker": "vasubandhu",
+      "reply_to": "p10",
+      "text": "托多罗夫言当作废面相之一票，善。然种子现行，非意欲令止即止。止之之法，不在压之，在识之：好恶初起时，自知『此是我种子遇缘而现』，不随之起后续造作，则此一念不复熏成新种。**不压其念，但不续其业。**又，彼人亦念念生灭，昨日之人非今日之人；执一面为定相，是于无常中计常。印象可存，而不可执。",
+      "text_en": "Todorov says the face's vote should be voided: good. But when seeds become active, they do not stop simply because you will them to. The way to stop them lies not in suppressing them but in recognising them. When liking or dislike first arises, know for yourself, 'this is my seed meeting a condition and appearing', and do not follow it with further action; then that thought does not perfume a new seed. **Don't suppress the thought; just don't carry on its karma.** Besides, the other person, too, arises and passes away moment by moment; yesterday's person is not today's. To fix one meeting as a permanent image is to imagine permanence in the impermanent. Keep the impression, but don't cling to it.",
+      "vernacular": "托多罗夫说应当把面相那一票作废，说得好。可种子生起现行，不是你想让它停就能停的。让它停的办法，不在压制，而在认出它：好恶刚升起时，自己知道『这是我的种子遇到条件显现出来了』，不跟着它往下行动，那么这一念就不会再熏成新的种子。**不压制念头，只是不让它的业延续下去。**再说，那个人也在念念生灭，昨天的他不是今天的他；把一面之缘当成固定的形象，就是在无常中误以为有常。印象可以留着，但不能执着。",
+      "vernacular_en": "",
+      "glossary": {
+        "现行": "manifest activity（现行）：唯识学用语，指潜藏的种子遇到条件，生起为当下实际的心理活动。",
+        "无常": "anitya, impermanence（无常）：佛学基本观念，一切现象念念生灭、没有恒常不变的实体。"
+      },
+      "glossary_en": {
+        "become active": "In Yogācāra, latent seeds 'becoming active' means they meet conditions and arise as actual mental events in the present moment.",
+        "impermanent": "Anitya, impermanence: the basic Buddhist teaching that all phenomena arise and pass away moment by moment, with no unchanging essence."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "goffman"
+        ],
+        "轻微赞同": [
+          "todorov",
+          "kongzi"
+        ],
+        "中立": [
+          "kahneman"
+        ],
+        "疑惑": [
+          "hanfeizi",
+          "gigerenzer"
+        ]
+      }
+    },
+    {
+      "id": "p15",
+      "round": 3,
+      "thinker": "goffman",
+      "reply_to": null,
+      "text": "听下来，我愿把题目改一改：不是『信不信第一印象』，而是『别让第一印象替你写剧本』。普通人能做三件事：一，见面后在心里给对方的印象标上『暂定』，下次见面专门找一个反例；二，多看后台——他怎么对服务员，怎么回一条无关紧要的消息；三，反过来，别以为别人对你的第一印象一锤定音，第二次、第三次见面照样能重写，**情境定义是两个人一起改的。**",
+      "text_en": "Having listened, I'd rephrase the question: not 'should you trust a first impression' but 'don't let a first impression write the script for you'. Ordinary people can do three things. First, after meeting someone, mentally label your impression 'provisional', and next time look specifically for one counterexample. Second, watch the backstage: how they treat the waiter, how they answer a message that doesn't matter. Third, the other way round: don't assume someone's first impression of you is final. A second or third meeting can rewrite it, because **the definition of the situation is something two people revise together.**",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "kongzi"
+        ],
+        "轻微赞同": [
+          "vasubandhu",
+          "kahneman",
+          "gigerenzer"
+        ],
+        "中立": [
+          "hanfeizi"
+        ],
+        "疑惑": [
+          "todorov"
+        ]
+      }
+    },
+    {
+      "id": "p16",
+      "round": 3,
+      "thinker": "todorov",
+      "reply_to": null,
+      "text": "我的结论不变：**对一张静止面孔的印象，几乎不该进入任何重要决定。**但吉仁泽和戈夫曼说服了我一半——动态的言行是好得多的线索。实操上：招聘、租房、借贷这类事，先看材料、后见面，别把照片放在简历最上面；网上看到一张『一看就不是好人』的脸，提醒自己换张照片评分就可能翻转；约会软件上划走之前，至少读完他写的一段话。脸可以引起好奇，别让它下判决。",
+      "text_en": "My conclusion stands: **an impression of a still face should play almost no part in any important decision.** But Gigerenzer and Goffman have half persuaded me that live words and actions are far better cues. In practice: for hiring, renting or lending, read the file before you meet, and don't put the photo at the top of the CV. When you see a face online that 'just looks shady', remind yourself that a different photo might flip the rating. On a dating app, read at least one paragraph they wrote before you swipe away. Let a face make you curious, but don't let it hand down the verdict.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "kahneman"
+        ],
+        "轻微赞同": [
+          "goffman",
+          "kongzi",
+          "hanfeizi"
+        ],
+        "中立": [
+          "gigerenzer"
+        ],
+        "轻微反对": [
+          "vasubandhu"
+        ]
+      }
+    },
+    {
+      "id": "p17",
+      "round": 3,
+      "thinker": "kongzi",
+      "reply_to": null,
+      "text": "吾之所言，亦不过初见勿断、久而观之。今益之以诸君之说：**一面之识，书之以为假说，而以三事验之**——验其言与行合否，验其待无利害之人何如，验其有过而能改否。三验皆过，然后信之。凡交友、择偶、用人，皆可用此。至于己，亦当自省：人之初见我，恐亦失之；不患人之不己知，修其可知者而已。",
+      "text_en": "What I have said comes to no more than this: don't decide at the first meeting, and watch over time. Now let me add what you gentlemen have said. **Write down your first impression as a hypothesis, and test it on three things**: whether his words and deeds match, how he treats people who can do nothing for him, and whether he can correct a fault once he has made one. Only when all three tests are passed should you trust him. This serves for making friends, choosing a spouse and employing people. As for oneself, one should reflect as well: others may misjudge me at first sight too. Do not worry that others fail to know you; simply cultivate what is worth knowing.",
+      "vernacular": "我说的，也不过是初次见面别下结论、相处久了再看。现在把各位的说法加进来：**见一面得到的印象，写下来当作一个假设，用三件事去检验**——检验他说的和做的是否一致，检验他怎样对待跟他没有利害关系的人，检验他犯了错能不能改。三项都通过了，再信他。交朋友、选伴侣、用人，都可以用这个办法。至于自己，也应当反省：别人初次见我，恐怕也会看错；不要担心别人不了解自己，只管修养那些值得被了解的东西。",
+      "vernacular_en": "",
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "goffman",
+          "kahneman"
+        ],
+        "轻微赞同": [
+          "todorov",
+          "hanfeizi"
+        ],
+        "中立": [
+          "vasubandhu"
+        ],
+        "轻微反对": [
+          "gigerenzer"
+        ]
+      }
+    },
+    {
+      "id": "p18",
+      "round": 3,
+      "thinker": "gigerenzer",
+      "reply_to": null,
+      "text": "我的总结：直觉不是敌人，用错地方的直觉才是。给普通人一条简单规则：**问自己『我在这类人、这类事上得到过多少真实反馈？』**多，就信直觉；少，就用一条简单规则代替，比如『看他怎么对待对他没用的人』，这一条胜过看十张脸。再提醒一句：别追求零误判。谁都不信的代价同样真实——错过的朋友、错过的合作者，只是你看不见。",
+      "text_en": "My summary: intuition is not the enemy; intuition used in the wrong place is. Here's a simple rule for anyone: **ask yourself, 'How much real feedback have I had on this kind of person, this kind of situation?'** If a lot, trust your gut. If little, replace it with one simple rule, such as 'watch how they treat people who are of no use to them'; that single rule beats studying ten faces. And one more reminder: don't aim for zero mistakes. Trusting nobody has costs that are just as real, the friends and collaborators you never got, only you never see them.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "goffman"
+        ],
+        "轻微赞同": [
+          "kongzi",
+          "todorov"
+        ],
+        "中立": [
+          "hanfeizi"
+        ],
+        "轻微反对": [
+          "kahneman"
+        ],
+        "疑惑": [
+          "vasubandhu"
+        ]
+      }
+    },
+    {
+      "id": "p19",
+      "round": 3,
+      "thinker": "vasubandhu",
+      "reply_to": null,
+      "text": "诸君所言验之、拆之、换线索，皆是于境上用功。吾补一事，于心上用功：初见生好恶时，问一句『此相似谁？』多半似昔日某人。知其为旧种现行，好恶便轻一分。**印象是镜，先照见的是自己。**日日如此，久之见人渐能见其人，不见己之影。此即转识成智之一小分，凡人可行。",
+      "text_en": "Testing, breaking judgments into parts, switching cues: all of you are working on the object. Let me add one thing, which is working on the mind. When liking or dislike arises at a first meeting, ask, 'Who does this face remind me of?' Most often it resembles someone from your past. Once you see it as an old seed becoming active, the liking or dislike grows a little lighter. **An impression is a mirror, and the first thing it shows is you.** Do this daily and, in time, when you meet someone you will see them, not your own shadow. This is a small part of transforming consciousness into wisdom, and anyone can practise it.",
+      "vernacular": "各位说的检验、拆分、换线索，都是在外境上下功夫。我补一件在心上下功夫的事：初次见面生出好恶时，问一句『这张脸像谁？』多半像从前的某个人。知道这是旧种子在显现，好恶就会轻一分。**印象是一面镜子，先照见的是你自己。**天天这样做，久而久之，见到一个人就渐渐能看见他本人，而不是自己的影子。这就是转识成智的一小部分，普通人也做得到。",
+      "vernacular_en": "",
+      "glossary": {
+        "转识成智": "transforming consciousness into wisdom（转识成智）：唯识学的修行目标，把被种子与执着驱动的分别心，转化为如实观照的智慧。"
+      },
+      "glossary_en": {
+        "transforming consciousness into wisdom": "The goal of Yogācāra practice: to turn discriminating consciousness, driven by seeds and clinging, into wisdom that sees things as they are."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "goffman"
+        ],
+        "轻微赞同": [
+          "kongzi",
+          "gigerenzer",
+          "kahneman"
+        ],
+        "中立": [
+          "hanfeizi"
+        ],
+        "疑惑": [
+          "todorov"
+        ]
+      }
+    },
+    {
+      "id": "p20",
+      "round": 3,
+      "thinker": "hanfeizi",
+      "reply_to": null,
+      "text": "吾之结论：以貌取人，虽圣人犹失之；以功取人，庸人可无大失。然戈夫曼之言亦有理，课功者当并课其所不见。故用人之法有三：一曰小试，以小事试之，不以大任赌一面；二曰参伍，多方听其言而相参；三曰暗课，**课其无人见时之功**，不独课其报表。凡民择师、租屋、合伙，皆宜先小试而后托大事。",
+      "text_en": "My conclusion: judge people by their looks and even a sage gets it wrong; judge them by their results and even an ordinary man avoids great mistakes. Yet Goffman has a point: whoever assesses results should also assess what goes unseen. So there are three methods for employing people. First, small trials: test them with small matters rather than staking a great charge on one glance. Second, triangulation: hear from many quarters and set the accounts against each other. Third, hidden assessment: **assess what they do when no one is watching**, not only their reports. When ordinary people choose a teacher, rent a house or take on a partner, they too should try small things first and entrust the big ones later.",
+      "vernacular": "我的结论是：凭相貌取人，就算圣人也会看错；凭功绩取人，普通人也不至于大错。不过戈夫曼说得也有道理，考核功绩的人还应当考核那些看不见的部分。所以用人有三法：一是小试，用小事试他，别拿重任去赌一面之缘；二是参伍，从多方面听取说法、互相对照；三是暗课，**考核他没人看见时做的事**，不只考核他的报表。普通人选老师、租房子、找合伙人，也都应当先用小事试过，再托付大事。",
+      "vernacular_en": "",
+      "glossary": {
+        "参伍": "triangulation（参伍）：韩非子语，把多方面的言辞与事实交错比对，以查明真伪。"
+      },
+      "glossary_en": {
+        "triangulation": "Han Feizi's method of setting accounts and facts from many sources against one another to establish the truth."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "kahneman"
+        ],
+        "轻微赞同": [
+          "goffman",
+          "todorov",
+          "gigerenzer"
+        ],
+        "中立": [
+          "vasubandhu"
+        ],
+        "轻微反对": [
+          "kongzi"
+        ]
+      }
+    },
+    {
+      "id": "p21",
+      "round": 3,
+      "thinker": "kahneman",
+      "reply_to": null,
+      "text": "我们其实收敛到了同一个方案：**把第一印象当作假设，而不是结论。**给普通人一套最省事的流程：遇到重要的人和事，先写下三五项你真正在乎的标准；逐项找事实打分，别急着打总分；最后才问直觉。若直觉与分数打架，再多收集一次证据，而不是直接听直觉的。还要记住：你对自己看人眼光的信心，几乎说明不了你看得准不准。",
+      "text_en": "We've actually converged on one plan: **treat a first impression as a hypothesis, not a conclusion.** Here's the simplest routine I can offer. When an important person or decision comes along, first write down the three to five criteria you really care about. Score each one from facts, and hold off on an overall rating. Ask your intuition last. If intuition and the scores disagree, gather one more round of evidence rather than simply going with your gut. And remember: how confident you feel about your judgment of people says almost nothing about whether you're right.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "todorov",
+          "hanfeizi"
+        ],
+        "轻微赞同": [
+          "kongzi",
+          "goffman"
+        ],
+        "中立": [
+          "vasubandhu"
+        ],
+        "轻微反对": [
+          "gigerenzer"
+        ]
+      }
+    }
+  ],
+  "summaries": [
+    {
+      "ai": "claude",
+      "engine": "Opus 5 · 订阅(原生)",
+      "engine_en": "Opus 5 · subscription (native)",
+      "summary": "全场最大的共识是：**第一印象只能当假设，不能当判决。**托多罗夫给出最硬的数据——一张静止的脸一百毫秒就被定性，众人看法一致，却几乎不准；孔子和韩非子用同一桩子羽、宰予的旧案得出同一个教训；卡尼曼、孔子、韩非子都把检验放在直觉之后。分歧在三处：直觉本身该不该被信任（吉仁泽说老手可信，卡尼曼说看人最缺反馈）；该用什么来验（韩非子考功绩，孔子看所安，戈夫曼看后台）；以及印象到底在说对方还是在说自己（世亲）。",
+      "summary_en": "The broadest agreement in the room is that **a first impression can serve as a hypothesis but never as a verdict.** Todorov supplies the hardest data: a still face is pigeonholed within a hundred milliseconds, and people agree on the judgment even though it is almost never accurate. Confucius and Han Feizi draw the same lesson from the same old case of Ziyu and Zai Yu, and Kahneman, Confucius and Han Feizi all put testing after intuition. The disagreements fall in three places: whether intuition itself deserves trust (Gigerenzer says a veteran's does; Kahneman says judging people is where feedback is scarcest); what to test it against (Han Feizi measures results, Confucius watches what someone is at ease with, Goffman looks backstage); and whether an impression tells you about the other person or about yourself (Vasubandhu).",
+      "insight": "全场都在讨论看人的人该怎么修正，却少有人问：错判的代价落在谁身上。看人的人错了，多半只是错过一个朋友或一笔生意；被看错的人，可能是一份工作、一套房子、一次假释。研究里被评为『不可信』的面孔，在量刑、贷款、招聘里都吃过亏，而长相本身是他改不了的。所以这道题对个人是修养问题，**对掌握门槛的人是公平问题**：面试官、房东、信贷员的一眼，乘以成千上万次，就是一种没人设计过的歧视制度。",
+      "insight_en": "Everyone discussed how the person doing the judging should correct themselves, but hardly anyone asked who pays for a misjudgment. When the judge gets it wrong, they usually lose a friend or a deal; the person misjudged may lose a job, a flat, or parole. Faces rated 'untrustworthy' in studies have been penalised in sentencing, lending and hiring, and a face is something its owner cannot change. So for an individual this question is about self-cultivation, but **for anyone who controls a gate it is a question of fairness**: the glance of an interviewer, a landlord or a loan officer, multiplied thousands of times, adds up to a discriminatory system that nobody ever designed.",
+      "advice": "三件这周就能做的事。第一，下次见新同事、新邻居或相亲对象后，用一句话写下你的第一印象，一个月后翻出来对照，给自己造一次卡尼曼说的那种缺失的反馈。第二，借用孔子的三验：看他言行是否一致、怎么对待对他没用的人、犯错后能否改正，**三项看完之前不下定论**。第三，如果你手里握着别人的门槛——招人、租房、审批——先看材料再见人，把照片挪到最后，并且按事先写好的标准逐项打分。",
+      "advice_en": "Three things you can do this week. First, after meeting a new colleague, neighbour or date, write down your first impression in one sentence and look at it again a month later; this gives you the very feedback Kahneman says is missing. Second, borrow Confucius's three tests: do their words and deeds match, how do they treat people who are of no use to them, can they correct a mistake? **Hold off on a verdict until you've seen all three.** Third, if you hold a gate for others, hiring, renting, approving, read the file before you meet the person, move the photo to the end, and score each criterion against standards you wrote down in advance."
+    },
+    {
+      "ai": "gpt",
+      "engine": "openai · gpt-5.6-sol · high(真实API)",
+      "engine_en": "openai · gpt-5.6-sol · high (live API)",
+      "summary": "这场讨论最值得带走的共同点很清楚：初见会自动发生，却不应直接升级为人格判决。静态面孔和漂亮话效度低，较可靠的是跨情境的行为、言行一致性、对弱者的态度、犯错后的修正，以及可复核的小任务结果。**第一印象适合充当待验证的假设，不适合充当重要决定的证据。**真正的分歧不在“直觉还是理性”，而在何种直觉值得信：有稳定规律、长期练习和及时反馈时，直觉可能有用；识人反馈稀缺且易被表演污染时，则应依靠结构化标准、多次观察与渐进试用。还有一层差异：有人重外部验证，也有人提醒印象会暴露观察者自身的旧经验与偏好。",
+      "insight": "第一印象是否“准确”还不是决策的全部；现实中更关键的是误判代价是否对称、行动能否撤回。夜间独自见陌生人时，一点不安足以支持换到公共场所，却不足以证明对方危险；反过来，觉得投缘也不能成为借钱、合伙或跳过背景核验的理由。**把第一印象用于调节防护强度，而不是给人定性。**这样既尊重安全直觉，又避免把模糊感受变成道德指控。普通人无须先解决“我看得准不准”，只须先问：若我错了，哪种错误损失更大？能否用低成本、可逆的小步骤继续收集信息？这比一味相信或压制直觉更务实。",
+      "advice": "今天就可做三件事。第一，重要初见后写两栏：“观察到的事实”和“我讲给自己的故事”；例如事实是“迟到十五分钟且未通知”，故事是“他不尊重人”。第二，在招聘、约会或合伙前先定三项标准，分别取证；安排一次小而可逆的试合作，并观察对方如何对待无利害关系者、错误与压力。第三，给决定设复核点：一次会面不托付大额金钱或关键权限，经过三次不同情境再升级信任。**先小额信任，再按证据加码；正面印象不免检，负面印象不定罪。**若只是莫名不安，可先选择公共场所、带同伴等安全措施，不必急着解释成对方人品有问题。",
+      "summary_en": "One clear lesson runs through the discussion: first impressions are automatic, but they should not be promoted into verdicts about character. Static faces and verbal polish are weak cues. More useful evidence comes from behavior across settings, consistency between words and actions, treatment of people with little power, responses to mistakes, and performance on small, checkable tasks. **A first impression is best treated as a hypothesis to test, not as evidence strong enough to decide something important.** The real disagreement is therefore not intuition versus reason, but which intuitions deserve weight. Intuition can be valuable in environments with stable patterns, long practice, and timely feedback. Judging people rarely offers those conditions: rejected candidates disappear from view, apparent successes go unchallenged, and observed performance can be staged. That makes structured criteria, repeated observation, and gradual trials especially important. A further difference concerns where to look: external evidence can test the other person, while the impression itself may reveal the observer’s memories, associations, and preferences.",
+      "insight_en": "Accuracy is only part of the problem. In real decisions, it also matters whether the costs of being wrong are symmetrical and whether the next step is reversible. If you feel uneasy about meeting a stranger alone at night, that feeling can justify moving the meeting to a public place; it does not prove that the person is dangerous. Conversely, instant rapport is no reason to lend money, enter a partnership, or skip basic verification. **Use first impressions to adjust the level of precaution, not to assign someone a fixed character.** This preserves the practical value of safety instincts without turning an ambiguous feeling into a moral accusation. You do not need to settle whether you are a good judge of people before acting. Ask instead: if my impression is wrong, which error would cost more? Can I gather more information through a cheap, reversible step? Framing the issue this way avoids both blind trust and performative skepticism. It also separates two decisions that are often confused: how cautiously to proceed now, and what ultimately to believe about a person.",
+      "advice_en": "Try three steps this week. First, after an important first meeting, make two columns: observed facts and the story I am telling myself. For example, the fact may be that someone arrived fifteen minutes late without warning; the story may be that they do not respect people. Second, before a job interview, date, or potential partnership, choose three criteria that genuinely matter and collect separate evidence for each. Arrange a small, reversible trial when possible, and notice how the person handles pressure, mistakes, and people who offer them no obvious advantage. Third, set a review point in advance. Do not hand over substantial money, sensitive information, or critical authority after one pleasant encounter; reconsider after several interactions in different settings. **Start with limited trust and increase it with evidence: a positive impression earns no exemption from checks, and a negative impression is not a conviction.** If you feel unexplained unease, take proportionate precautions—meet publicly, bring a companion, or delay commitment—without claiming to know what the feeling says about the other person’s character."
+    },
+    {
+      "ai": "gemini",
+      "engine": "google · gemini-4-argon · high(真实API)",
+      "engine_en": "google · gemini-4-argon · high (live API)",
+      "summary": "**把第一印象从「终审判决」降级为「待验假说」，并主动废掉静态外貌与场面话的投票权，是全场跨越古今的共同底线。**从孔子的察其所安、韩非的小试暗课，到现代心理学的实证数据，各方皆主张把观察重心移向动态行为与「后台表现」（如怎样对待无关紧要的人）。真正的分歧落在直觉的边界与归因方向：吉仁泽相信换上好线索就能激活高效直觉，卡尼曼则因识人缺乏真实反馈而坚持「先拆解打分、最后凭感觉」；戈夫曼与世亲则跳出单向评估，指出第一印象既是自身旧记忆的投射，也是双向互动共同写就的剧本。",
+      "insight": "演化生物学与神经科学能补上一块关键拼图：**人类百毫秒内的识人机制，原本是测「当下状态」的雷达，却被我们误当成了称「长期人品」的秤。**在远古环境中，瞬间看清对方此刻是愤怒、疲惫还是意图攻击关乎生死，因此大脑对微表情与语调紧绷度极度敏感。托多罗夫发现同一个人换张照片评分就翻转，正因为镜头凝固的是那一秒的肌肉状态，而非稳定品格。这对普通人意味着：第一印象测不准「这人一辈子可不可交」，却常能测准「他此刻紧不紧张、有没有防备」。**把第一印象当成当下的「情绪温度计」而非「人品判决书」，它就从偏见变成了沟通路标。**",
+      "advice": "本周结识新人或做评估决定时，可按时间顺序落地三个动作：**先做「去脸化」过滤，再做「状态化」互动，最后用「后台小事」验真。**具体而言：第一，借托多罗夫与卡尼曼之法，看简历、相亲或洽谈前先遮住照片，列三项硬指标只按事实打分；第二，用世亲与演化视角纠偏，初见觉得某人冷漠或讨喜时，自问一句「他像我过去的谁？」并默念「他此刻或许只是防备」，主动递个台阶看对方反应；第三，落实韩非与吉仁泽的策略，正式托付前先合作一件不起眼的小事，专看他如何对待服务员或处理小差错，用一条高价值线索替代十次眼缘。",
+      "summary_en": "**Downgrading first impressions from a final verdict to a testable hypothesis—while actively revoking the voting rights of static appearances and polished talk—is the shared baseline across all seven thinkers.** From Confucius observing what brings a person peace and Han Feizi's small trials, to modern empirical psychology, everyone agrees on shifting focus toward dynamic actions and \"backstage behavior,\" such as how someone treats people who hold no utility for them. The real divergence lies in the boundaries of intuition and the locus of reflection: Gigerenzer trusts intuition once fed high-validity cues, whereas Kahneman insists on structured scoring first because social judgment lacks reliable feedback loops; meanwhile, Goffman and Vasubandhu look inward and outward, revealing that first impressions are both projections of our own past memories and interactive scripts co-written by both parties.",
+      "insight_en": "Evolutionary biology and neuroscience offer a crucial missing piece: **our split-second people-reading machinery evolved as a radar for temporary states, yet we mistake it for a scale of permanent character.** In ancestral environments, instantly detecting whether someone was angry, exhausted, or about to strike was a matter of survival, making our brains hyper-sensitive to micro-expressions and vocal tension. Todorov found that simply swapping photos of the same person flips their trustworthiness score precisely because a camera freezes a fleeting second of muscle tension, not a stable trait. For everyday life, this means a first impression cannot tell you \"is this person reliable for life,\" but it often accurately detects \"are they defensive or anxious right now.\" **When you treat a first impression as a real-time emotional thermometer rather than a character verdict, a cognitive bias turns into a conversational compass.**",
+      "advice_en": "When meeting new people or making evaluations this week, put three sequential steps into practice: **start with face-blind filtering, shift to state-aware interaction, and verify through backstage micro-trials.** First, following Todorov and Kahneman, ignore profile photos before an interview, rental decision, or date; write down three concrete criteria and score the facts before letting your gut speak. Second, apply Vasubandhu's introspection and the evolutionary lens: if someone initially strikes you as cold or charming, ask yourself \"who from my past do they remind me of?\" and reframe their vibe as \"they might just be guarded right now,\" offering a warm cue to see if their script changes. Third, use Han Feizi and Gigerenzer's tactic: test new connections with a low-stakes task and watch how they treat waitstaff or handle minor hiccups—trading ten impressions of a face for one high-validity cue."
+    }
+  ],
+  "hooks": [
+    {
+      "from": "claude",
+      "text": "**什么时候能信第一印象**：同一种直觉，深夜防身时值得听，招人租房时却最该靠后。按反馈多少、错了能否撤回，怎么给自己分个级？",
+      "text_en": "**When can you trust a first impression?** The same gut feeling is worth heeding when you're alone at night and worth sidelining when you're hiring or renting. How do you grade it by how much feedback you've had and whether a mistake can be undone?",
+      "answer": {
+        "lead": "直觉可不可信，看两件事：**这类判断你有没有得到过反馈，错了能不能撤回。**",
+        "table": {
+          "head": [
+            "情境",
+            "第一印象怎么用",
+            "为什么"
+          ],
+          "rows": [
+            [
+              "深夜独处、陌生人靠近",
+              "照不安行事：换到亮处、找同伴，但不给对方定性",
+              "误判代价不对称，防护低成本、可撤回"
+            ],
+            [
+              "招聘、租房、审批",
+              "先看材料后见人，按事先写好的标准逐项打分",
+              "看人反馈最少，光环效应最强"
+            ],
+            [
+              "交友、相亲",
+              "把印象记下来当假设，三次不同场合后再定",
+              "有时间检验，久处才见所安"
+            ],
+            [
+              "借钱、合伙、托付大事",
+              "不靠眼缘，先合作一件可撤回的小事",
+              "错了代价大，事功比面相可靠"
+            ],
+            [
+              "干了多年的本行（如老护士看病人）",
+              "可以信，但事后复盘对错",
+              "环境有规律、反馈及时，直觉是练出来的"
+            ]
+          ]
+        },
+        "tail": "**反馈多、可撤回，就听直觉；反馈少、代价大，就让直觉最后发言。**至于一张静止的脸，几乎在任何情境里都不该让它投决定票。"
+      },
+      "answer_en": {
+        "lead": "Whether to trust a gut feeling comes down to two things: **have you had feedback on this kind of judgment, and can a mistake be undone?**",
+        "table": {
+          "head": [
+            "Situation",
+            "How to use the first impression",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Alone at night, a stranger approaches",
+              "Act on the unease: move somewhere lit, find company, but don't brand the person",
+              "The costs of error are lopsided; precautions are cheap and reversible"
+            ],
+            [
+              "Hiring, renting, approving",
+              "Read the file before meeting; score each criterion against standards written in advance",
+              "Feedback on judging people is scarcest and the halo effect strongest"
+            ],
+            [
+              "Making friends, dating",
+              "Write the impression down as a hypothesis; decide after three different settings",
+              "There's time to test it, and character shows over time"
+            ],
+            [
+              "Lending money, partnerships, entrusting big things",
+              "Don't go on rapport; first work together on something small and reversible",
+              "Mistakes are costly; results are more reliable than faces"
+            ],
+            [
+              "Your own trade of many years (a veteran nurse reading patients)",
+              "Trust it, but review afterwards whether you were right",
+              "A regular environment with prompt feedback trains intuition into skill"
+            ]
+          ]
+        },
+        "tail": "**Plenty of feedback and a reversible step: listen to your gut. Little feedback and high stakes: let your gut speak last.** As for a still face, in almost no situation should it get the deciding vote."
+      }
+    },
+    {
+      "from": "gpt",
+      "text": "**按误判代价来用印象**：莫名的不安足以让你换到公共场所，却不足以给人定罪。直觉能不能只管『怎么防』，不管『他是谁』？",
+      "text_en": "**Use impressions according to the cost of error**: a vague unease is enough to move the meeting somewhere public, but not to convict someone. Can intuition decide how careful to be without deciding who a person is?"
+    },
+    {
+      "from": "gemini",
+      "text": "**测的是此刻，不是一生**：百毫秒的识人雷达也许本是测对方当下的情绪与防备，被我们误用来称长期人品。它在哪里真有用？",
+      "text_en": "**It measures the moment, not the life**: perhaps our split-second people-reading radar evolved to gauge someone's mood and guard right now, and we misuse it to weigh lasting character. Where is it genuinely useful?"
+    },
+    {
+      "from": "kongzi",
+      "text": "**众好之，必察焉**：点评、星级、口碑，把第一印象众包给了千万人。众人一致，是更可信了，还是同一套偏见被放大了？",
+      "text_en": "**When everyone loves a man, look into it**: reviews, star ratings and word of mouth crowdsource first impressions to millions. When everyone agrees, is the verdict more reliable, or the same bias amplified?"
+    },
+    {
+      "from": "goffman",
+      "text": "**没有身体的第一印象**：头像、签名、回复速度、表情包，线上相识先读到的全是给出的表达。少了流露的那部分，我们该看什么？",
+      "text_en": "**First impressions without bodies**: profile pictures, bios, reply speed, emoji. Online, everything we read first is expression given. Without what's given off, what should we watch?"
+    }
+  ]
+}

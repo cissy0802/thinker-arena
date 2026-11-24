@@ -1,0 +1,867 @@
+{
+  "id": "expertise-blindness",
+  "question": "越懂行，越容易看不见吗？",
+  "question_en": "Does expertise make us blind?",
+  "sub": "专长能让人一眼看出门道，也会让人只看见熟悉的那条路。",
+  "sub_en": "Expertise lets you spot what matters at a glance, and can also leave you seeing only the familiar path.",
+  "date": "2026-11-24",
+  "participants": [
+    "shunryusuzuki",
+    "kuhn",
+    "popper",
+    "socrates",
+    "feynman",
+    "gentner",
+    "dehaene",
+    "zhuangzi"
+  ],
+  "casting": [
+    {
+      "id": "shunryusuzuki",
+      "reason": "他把『初心』立在开场：专家心里可能性太少，毛病出在那句『我已经知道了』。",
+      "reason_en": "He opens with beginner's mind: the expert's mind holds too few possibilities, and the trouble lies in the thought \"I already know.\""
+    },
+    {
+      "id": "kuhn",
+      "reason": "他替内行辩护：反常只有深入范式的人才看得见，眼睛和眼罩本是同一副。",
+      "reason_en": "He defends the insider: only those deep inside a paradigm can see an anomaly, so the eye and the blinker are one."
+    },
+    {
+      "id": "popper",
+      "reason": "他把可证伪性当试金石：说不出什么能驳倒自己的专家，专长就成了堡垒。",
+      "reason_en": "He makes falsifiability the touchstone: an expert who can't say what would refute him has turned expertise into a fortress."
+    },
+    {
+      "id": "socrates",
+      "reason": "他拿盘问工匠的旧事追问：专家看不见的，是本行的新东西，还是本行的边界？",
+      "reason_en": "Drawing on his questioning of the craftsmen, he asks whether experts miss what's new in their field or where their field ends."
+    },
+    {
+      "id": "feynman",
+      "reason": "他坚持『科学就是相信专家无知』，用记录和大白话检验谁在骗自己。",
+      "reason_en": "He holds that science is the belief in the ignorance of experts, and tests who is fooling himself by track records and plain words."
+    },
+    {
+      "id": "gentner",
+      "reason": "她摆出新手与专家分类、象棋眼动的实验：专长让人看见结构，也让人困在熟悉的结构里。",
+      "reason_en": "She brings experiments on how novices and experts sort problems, and chess eye-tracking: expertise reveals structure and also traps you in familiar structure."
+    },
+    {
+      "id": "dehaene",
+      "reason": "他从阅读脑讲自动化：专长关不掉，只能在关键节点给大脑装减速带。",
+      "reason_en": "He explains automation through the reading brain: expertise can't be switched off, only given speed bumps at key points."
+    },
+    {
+      "id": "zhuangzi",
+      "reason": "他一手『曲士束于教』，一手庖丁『怵然为戒』，主张熟而知止。",
+      "reason_en": "With \"the cramped scholar bound by his teaching\" in one hand and Cook Ding's wariness at the joint in the other, he argues for skill that knows when to stop."
+    }
+  ],
+  "posts": [
+    {
+      "id": "p01",
+      "round": 1,
+      "thinker": "shunryusuzuki",
+      "reply_to": null,
+      "text": "我常说：**初学者的心里有很多可能，专家的心里只剩很少。**这不是说知识不好。坐禅几十年，我每天坐下去，还像第一次坐。问题不在你懂多少，而在心里那句『我已经知道了』。这句话一出来，眼前这件事就不再被看见，你看见的是你的记忆。专家容易看不见，是因为他看得太快——还没看，答案已经到了。",
+      "text_en": "I often say: **in the beginner's mind there are many possibilities, but in the expert's mind there are few.** That isn't a case against knowledge. I have done zazen for decades, and every day when I sit down it is still like the first time. The trouble isn't how much you know; it's the little sentence in your head: \"I already know this.\" Once that sentence appears, the thing in front of you is no longer seen. What you see is your memory. Experts go blind easily because they see too fast: the answer arrives before they have looked.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "坐禅": "zazen（坐禅）：禅宗的静坐修行。曹洞宗主张『只管打坐』，坐本身就是修行，不为求得什么。"
+      },
+      "glossary_en": {
+        "zazen": "Seated meditation in Zen. The Sōtō school teaches \"just sitting\" (shikantaza): the sitting itself is the practice, not a means to some gain."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "zhuangzi"
+        ],
+        "轻微赞同": [
+          "socrates"
+        ],
+        "中立": [
+          "dehaene"
+        ],
+        "轻微反对": [
+          "kuhn",
+          "feynman"
+        ],
+        "疑惑": [
+          "gentner"
+        ]
+      }
+    },
+    {
+      "id": "p02",
+      "round": 1,
+      "thinker": "kuhn",
+      "reply_to": null,
+      "text": "我得替专家说句话。科学史上，**反常只有内行才看得见。**水星近日点每百年多走四十多角秒，外行看来只是个数字，天文学家却为它不安了半个多世纪。没有对范式的深度投入，你连哪里不对劲都分不出来。可同一份投入也让人对新奇视而不见：最初的异常数据，常被当作仪器误差打发掉。这就是我说的『必要的张力』——眼睛和眼罩是同一副东西。",
+      "text_en": "Let me speak up for the experts. In the history of science, **only insiders can see an anomaly.** Mercury's perihelion advances some forty-three arcseconds a century more than Newton allows. To a layman that's just a number; astronomers were troubled by it for more than half a century. Without deep commitment to a paradigm, you can't even tell where something is off. Yet that same commitment blinds people to novelty: the first anomalous data are often waved away as instrument error. That's what I call the essential tension. The eyes and the blinkers are one and the same.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "范式": "paradigm（范式）：库恩用语，指一个科学共同体共享的理论、范例与方法，规定了什么问题值得问、什么答案算数。",
+        "必要的张力": "essential tension（必要的张力）：库恩语，科学既需要守住传统的收敛思维，也需要敢于打破的发散思维，二者互相牵制。"
+      },
+      "glossary_en": {
+        "paradigm": "Kuhn's term for the theories, exemplary problems and methods a scientific community shares, which settle what questions are worth asking and what counts as an answer.",
+        "essential tension": "Kuhn's phrase for science's need for both convergent thinking that holds to tradition and divergent thinking that breaks with it, each keeping the other in check."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "gentner"
+        ],
+        "轻微赞同": [
+          "dehaene",
+          "zhuangzi"
+        ],
+        "轻微反对": [
+          "shunryusuzuki"
+        ],
+        "强烈反对": [
+          "popper"
+        ],
+        "疑惑": [
+          "socrates"
+        ]
+      }
+    },
+    {
+      "id": "p03",
+      "round": 1,
+      "thinker": "popper",
+      "reply_to": null,
+      "text": "库恩把病当成了药。**专家的毛病不在懂得多，而在他懂的东西再也不准被驳倒。**一个理论若什么都能解释，它就什么也没说。我对一切自称内行的人只问一句：什么样的观察会让你承认自己错了？说得出来，他的专长是眼睛；说不出来，或者每次失败都临时补一条特设假说，那他的专长就成了堡垒。看不见，很少是能力问题，多半是不肯冒被反驳的风险。",
+      "text_en": "Kuhn has mistaken the disease for the cure. **The expert's failing isn't knowing too much; it's that what he knows may no longer be refuted.** A theory that can explain everything says nothing. To anyone who claims authority I put one question: what observation would make you admit you were wrong? If he can answer, his expertise is an eye. If he can't, or patches every failure with a fresh ad hoc hypothesis, his expertise has become a fortress. Blindness is seldom a matter of ability. Usually it's a refusal to risk being refuted.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "特设假说": "ad hoc hypothesis（特设假说）：为挽救一个被事实冲击的理论、事后临时加上的辅助解释，除此之外不带来任何新的可检验预测。"
+      },
+      "glossary_en": {
+        "ad hoc hypothesis": "An auxiliary explanation tacked on after the fact to rescue a theory that the evidence has hit, which yields no new testable prediction of its own."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "feynman"
+        ],
+        "轻微赞同": [
+          "socrates"
+        ],
+        "中立": [
+          "gentner"
+        ],
+        "轻微反对": [
+          "zhuangzi"
+        ],
+        "强烈反对": [
+          "kuhn"
+        ]
+      }
+    },
+    {
+      "id": "p04",
+      "round": 1,
+      "thinker": "socrates",
+      "reply_to": null,
+      "text": "诸位，我年轻时为了弄懂神谕，去拜访过工匠。他们确实懂我不懂的手艺，在这一点上比我智慧。可正因为精通了本行，**他们便以为自己在最重大的事情上也很智慧**——这个毛病遮住了他们原有的智慧。所以我想问：所谓专家看不见，是看不见本行里的新东西，还是看不见本行的边界在哪里？我怀疑后一种更常见，也更危险。",
+      "text_en": "Friends, when I was trying to make sense of the oracle, I went to see the craftsmen. They truly knew crafts I didn't, and in that they were wiser than I. But because they had mastered their trade, **each of them thought himself wise in the greatest matters too**, and that fault hid the wisdom they did have. So let me ask: when we say experts can't see, is it the new things within their field they miss, or where their field ends? I suspect the second is more common, and more dangerous.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "神谕": "Delphic oracle（德尔斐神谕）：据柏拉图《申辩》，德尔斐神庙宣称没有人比苏格拉底更智慧；他为弄懂这句话，四处盘问自认有智慧的人。"
+      },
+      "glossary_en": {
+        "the oracle": "According to Plato's Apology, the oracle at Delphi declared that no one was wiser than Socrates; to work out what it meant, he went around questioning people reputed to be wise."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "feynman"
+        ],
+        "轻微赞同": [
+          "popper",
+          "shunryusuzuki"
+        ],
+        "中立": [
+          "kuhn"
+        ],
+        "疑惑": [
+          "dehaene"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "round": 1,
+      "thinker": "feynman",
+      "reply_to": null,
+      "text": "我说过一句很多同行不爱听的话：**科学，就是相信专家是无知的。**不是说专家都是笨蛋，而是任何结论都得能回到实验面前重新受审，谁的名字都代替不了数据。第一条原则是别骗自己，而你自己是最好骗的人。专家尤其好骗，因为他手里有一大堆漂亮的理由。我检验自己的办法很土：能不能用大白话讲给一个大一新生听？讲不明白的地方，就是我其实不懂的地方。",
+      "text_en": "I once said something a lot of colleagues didn't like: **science is the belief in the ignorance of experts.** Not that experts are fools, but that every conclusion has to be able to stand trial before experiment again; nobody's name substitutes for data. The first principle is that you must not fool yourself, and you are the easiest person to fool. Experts most of all, because they have a pile of beautiful reasons. My test for myself is crude: can I explain it in plain words to a college freshman? Wherever I can't, that's where I don't really understand it.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "popper"
+        ],
+        "轻微赞同": [
+          "socrates",
+          "gentner"
+        ],
+        "中立": [
+          "shunryusuzuki"
+        ],
+        "轻微反对": [
+          "kuhn"
+        ]
+      }
+    },
+    {
+      "id": "p06",
+      "round": 1,
+      "thinker": "gentner",
+      "reply_to": null,
+      "text": "先把数据摆出来。让物理新手和专家给习题分类，**新手按表面分——斜面题一堆、弹簧题一堆；专家按背后的原理分，比如能量守恒。**专长首先是一种看见：看见关系结构，而不是表象。但同一机制也有代价。象棋研究里，高手面对一个有熟悉解法的局面，嘴上说在找更短的杀法，眼动记录却显示目光一直回到熟悉的那条线上。他以为自己在看，其实是记忆在看。",
+      "text_en": "Let me put the data on the table. Ask physics novices and experts to sort problems: **novices sort by surface features, inclined planes in one pile and springs in another; experts sort by the underlying principle, such as conservation of energy.** Expertise is first of all a way of seeing: seeing relational structure rather than appearances. But the same mechanism has a cost. In chess studies, masters facing a position with a familiar solution said they were looking for a quicker mate, yet eye-tracking showed their gaze kept going back to the familiar line. They thought they were looking; it was their memory doing the looking.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "关系结构": "relational structure（关系结构）：根特纳结构映射理论的核心，指事物之间的因果、比例等关系，而不是颜色、形状这类表面属性。"
+      },
+      "glossary_en": {
+        "relational structure": "The core of Gentner's structure-mapping theory: the causal, proportional and other relations among things, as opposed to surface attributes such as colour or shape."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "dehaene"
+        ],
+        "轻微赞同": [
+          "kuhn",
+          "feynman"
+        ],
+        "中立": [
+          "popper"
+        ],
+        "疑惑": [
+          "zhuangzi"
+        ]
+      }
+    },
+    {
+      "id": "p07",
+      "round": 1,
+      "thinker": "dehaene",
+      "reply_to": null,
+      "text": "从大脑看，**学会，就是让一件事从费力的控制变成自动的预测。**新手看一盘棋、一张片子，前额叶忙个不停；练成以后，活儿交给更快的通路，几乎不费注意。代价是这种自动化很难关掉：识字之后，你看到一个词就没法不读它。学会阅读靠的是神经元回收，占用一块原本处理别的东西的皮层——识字者左脑那块区域对人脸的反应会变弱。每一种专长，都是拿一部分旧视野换来的。",
+      "text_en": "From the brain's side, **learning means turning something from effortful control into automatic prediction.** When a novice looks at a chess position or an X-ray, the prefrontal cortex works flat out; once trained, the job goes to faster pathways that barely need attention. The price is that this automation is hard to switch off: once you can read, you can't see a word without reading it. Reading relies on neuronal recycling, taking over a patch of cortex that used to handle something else; in literate people, that left-hemisphere region responds less to faces. Every expertise is bought with a piece of the old field of view.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "神经元回收": "neuronal recycling（神经元回收）：德阿纳的假说，文字、数字这类文化发明靠改造进化上另有用途的脑回路来安家。"
+      },
+      "glossary_en": {
+        "neuronal recycling": "Dehaene's hypothesis that cultural inventions such as writing and numbers take up residence by repurposing brain circuits that evolved for other uses."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "gentner"
+        ],
+        "轻微赞同": [
+          "kuhn",
+          "zhuangzi"
+        ],
+        "中立": [
+          "feynman"
+        ],
+        "疑惑": [
+          "shunryusuzuki",
+          "socrates"
+        ]
+      }
+    },
+    {
+      "id": "p08",
+      "round": 1,
+      "thinker": "zhuangzi",
+      "reply_to": null,
+      "text": "井鼃不可以语于海者，拘于虚也；夏虫不可以语于冰者，笃于时也；**曲士不可以语于道者，束于教也。**今之所谓专家，非愚也，教之所束耳。所学愈精，其束愈紧，自以为见天下，所见者一隅而已。然吾非教人弃学：庖丁之刀十九年矣，所解数千牛，其学深矣。束与不束，不在学之多寡，在知其为束否也。",
+      "text_en": "You cannot talk about the ocean with a frog in a well: it is confined to its hole. You cannot talk about ice with a summer insect: it is bound to its season. **You cannot talk about the Way with a cramped scholar: he is tied up by his teaching.** Today's so-called experts aren't stupid; they are bound by what they were taught. The finer the learning, the tighter the binding, and they think they see the whole world when they see only a corner. Still, I am not telling anyone to throw learning away. Cook Ding's knife had been in use for nineteen years and had carved thousands of oxen; his learning ran deep. Whether you are bound doesn't depend on how much you've learned, but on whether you know the rope is a rope.",
+      "vernacular": "井里的青蛙没法跟它谈大海，因为它被住的地方局限了；夏天的虫子没法跟它谈冰，因为它被活的时节限定了；**一隅之士没法跟他谈大道，因为他被所受的教育捆住了。**如今所谓专家，不是笨，只是被所学捆住罢了。学得越精，捆得越紧，自以为看见了天下，看见的不过一个角落。可我并不是叫人丢掉所学：庖丁那把刀用了十九年，解过几千头牛，他学得很深。捆没捆住，不在学得多少，而在知不知道那是一根绳子。",
+      "vernacular_en": "",
+      "glossary": {
+        "曲士": "cramped scholar（曲士）：《庄子·秋水》用语，指只通一隅、见识偏狭的人。"
+      },
+      "glossary_en": {
+        "cramped scholar": "From the \"Autumn Floods\" chapter of the Zhuangzi: a person versed in one corner of things, whose outlook is narrow."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "shunryusuzuki"
+        ],
+        "轻微赞同": [
+          "socrates"
+        ],
+        "中立": [
+          "feynman"
+        ],
+        "轻微反对": [
+          "kuhn",
+          "popper"
+        ],
+        "疑惑": [
+          "dehaene"
+        ]
+      }
+    },
+    {
+      "id": "p09",
+      "round": 2,
+      "thinker": "popper",
+      "reply_to": "p02",
+      "text": "@库恩 你说水星的反常只有内行看得见，我同意。可你接着把常规科学说成科学的常态，好像只会解谜、不问前提的科学家就是好科学家。**我承认常规科学家存在，但他是该被同情的人：他被教坏了。**好的教育应当从第一天起就训练学生批判自己的范式。眼罩不是专长的必然代价，是坏训练的产物。",
+      "text_en": "@Kuhn, you say only insiders could see Mercury's anomaly, and I agree. But then you call normal science the usual state of science, as if a scientist who solves puzzles and never questions the premises were a good scientist. **I grant that the normal scientist exists, but he is someone to be sorry for: he has been badly taught.** A good education should train students from the first day to criticize their own paradigm. Blinkers aren't the inevitable price of expertise; they're the product of bad training.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "常规科学": "normal science（常规科学）：库恩用语，指在一个公认范式内部解决既定谜题的日常科研活动。"
+      },
+      "glossary_en": {
+        "normal science": "Kuhn's term for everyday research that solves established puzzles within an accepted paradigm."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "feynman"
+        ],
+        "轻微赞同": [
+          "socrates"
+        ],
+        "中立": [
+          "shunryusuzuki"
+        ],
+        "轻微反对": [
+          "gentner",
+          "dehaene"
+        ],
+        "强烈反对": [
+          "kuhn"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "round": 2,
+      "thinker": "kuhn",
+      "reply_to": "p03",
+      "text": "@波普尔 照你的规矩，撞上一个反例就该扔掉理论，天文学早就死了。天王星轨道不对，没人扔掉牛顿，有人算出了海王星；水星不对，人们又去找一颗火神星，这次扑了空。**事前谁也分不清哪个反常是新行星、哪个是新物理。**正是那份固执，让人把反常追到底。普朗克说新理论要等老一代死去才能胜出，这话刻薄，却说明转变很少靠一次驳倒。",
+      "text_en": "@Popper, by your rules a theory should be discarded at the first counterexample, and astronomy would have died long ago. Uranus's orbit was off; nobody threw out Newton, and someone calculated Neptune. Mercury's was off; people went looking for a planet called Vulcan, and that time came up empty. **Beforehand, no one can tell which anomaly is a new planet and which is new physics.** It's that very stubbornness that makes people chase an anomaly to the end. Planck said a new theory wins only once the old generation dies off. It's a harsh remark, but it shows how rarely change comes from a single refutation.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "火神星": "Vulcan（火神星）：十九世纪为解释水星轨道异常而假想的一颗更靠近太阳的行星，始终没有找到，后由广义相对论解释了这一异常。"
+      },
+      "glossary_en": {
+        "Vulcan": "A planet closer to the Sun, hypothesized in the nineteenth century to explain Mercury's orbital anomaly. It was never found; general relativity later explained the anomaly."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "gentner"
+        ],
+        "轻微赞同": [
+          "dehaene",
+          "socrates"
+        ],
+        "中立": [
+          "zhuangzi"
+        ],
+        "强烈反对": [
+          "popper"
+        ],
+        "疑惑": [
+          "feynman"
+        ]
+      }
+    },
+    {
+      "id": "p11",
+      "round": 2,
+      "thinker": "feynman",
+      "reply_to": "p01",
+      "text": "@铃木俊隆 『初心』听着很美，可我不想让一个初学者给我开刀。新手心里可能性多，是因为他什么都分不清。**能被一个反常吓一跳，前提是你先知道正常该长什么样。**所以我要的不是无知的心，而是不认权威、却认事实的心：手艺照样练到最精，只是不让任何人的名字——包括我自己的——替我下结论。",
+      "text_en": "@Suzuki, \"beginner's mind\" sounds lovely, but I don't want a beginner operating on me. A novice has many possibilities in mind because he can't tell anything apart. **To be startled by an anomaly, you first have to know what normal looks like.** So what I want isn't an ignorant mind but one that defers to no authority and still respects the facts: train your craft as finely as you can, just don't let anyone's name, mine included, reach the conclusion for you.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "kuhn"
+        ],
+        "轻微赞同": [
+          "gentner",
+          "popper"
+        ],
+        "中立": [
+          "socrates"
+        ],
+        "轻微反对": [
+          "shunryusuzuki",
+          "zhuangzi"
+        ]
+      }
+    },
+    {
+      "id": "p12",
+      "round": 2,
+      "thinker": "shunryusuzuki",
+      "reply_to": "p11",
+      "text": "@费曼 你说得对，我也不想让初学者给我开刀。可初心并不是缺少知识。好的外科医生每次洗手都很仔细，好像第一次洗手那样——不是忘了怎么洗，是他**不让『已经洗过一千次』替他洗这一次。**你说不让任何名字替你下结论，我说连你自己昨天的经验也一样。我们说的是同一件事，只是你用实验，我用坐。",
+      "text_en": "@Feynman, you're right, I don't want a beginner operating on me either. But beginner's mind isn't a lack of knowledge. A good surgeon scrubs carefully every time, as if it were the first. It's not that he's forgotten how; it's that he **won't let \"I've done this a thousand times\" do the scrubbing this time.** You say no name should reach the conclusion for you; I say the same goes for your own experience from yesterday. We are saying the same thing. You use experiments; I use sitting.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "zhuangzi"
+        ],
+        "轻微赞同": [
+          "feynman",
+          "socrates"
+        ],
+        "中立": [
+          "kuhn"
+        ],
+        "疑惑": [
+          "gentner"
+        ]
+      }
+    },
+    {
+      "id": "p13",
+      "round": 2,
+      "thinker": "gentner",
+      "reply_to": "p12",
+      "text": "@铃木俊隆 『不让经验替你做』，愿望很好，可数据不站在意志这边。那些象棋高手**明明在努力找新解，目光还是被旧解吸住，自己毫无察觉。**光靠提醒自己保持初心，几乎没用。有用的是改结构：让人并排比较两个表面不同、结构相同的案例，迁移率会大幅提高；或者把题目换个说法，旧定势就松开了。初心得靠设计，光发愿不够。",
+      "text_en": "@Suzuki, \"not letting experience do it for you\" is a fine wish, but the data aren't on the side of willpower. Those chess masters **were genuinely trying to find a new solution, and their eyes were still pulled to the old one without their noticing.** Just reminding yourself to keep a beginner's mind does almost nothing. What helps is changing the structure: have people compare, side by side, two cases that differ on the surface but share a structure, and transfer rises sharply; or restate the problem, and the old mental set, the Einstellung, loosens. Beginner's mind has to be designed. A vow isn't enough.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "定势": "Einstellung effect（定势效应）：已掌握的熟悉解法抢先占据注意，令人看不见更好的解；卢钦斯的量水实验与象棋眼动研究都证实过。"
+      },
+      "glossary_en": {
+        "Einstellung": "The Einstellung effect: a familiar, already-mastered solution grabs attention first and keeps people from seeing a better one, as shown in Luchins's water-jar experiments and in chess eye-tracking studies."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "dehaene"
+        ],
+        "轻微赞同": [
+          "popper",
+          "feynman"
+        ],
+        "中立": [
+          "kuhn"
+        ],
+        "轻微反对": [
+          "shunryusuzuki"
+        ],
+        "疑惑": [
+          "zhuangzi"
+        ]
+      }
+    },
+    {
+      "id": "p14",
+      "round": 2,
+      "thinker": "dehaene",
+      "reply_to": "p08",
+      "text": "@庄子 你说关键在知不知道那是绳子。从大脑看，知道了也解不开——**自动化一旦建成，就像识字后没法不读字，忘不掉。**但大脑还有一招：预测出错时，前扣带回会报警，把控制权暂时交还前额叶，人就慢下来。这条通路开不开，看你有没有给它出错的机会。所以我不信『忘』，我信『慢』：在容易出错的地方，故意把速度降下来。",
+      "text_en": "@Zhuangzi, you say what matters is knowing the rope is a rope. From the brain's side, knowing doesn't untie it: **once automation is built, it's like reading. You can't not read a word, and you can't forget.** But the brain has another move. When a prediction fails, the anterior cingulate sounds an alarm and briefly hands control back to the prefrontal cortex, and you slow down. Whether that pathway opens depends on whether you give it a chance to register an error. So I don't believe in forgetting; I believe in slowing down. Where mistakes are likely, deliberately cut your speed.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "前扣带回": "anterior cingulate cortex（前扣带回）：大脑内侧的一块皮层，参与侦测冲突与错误，提示大脑需要加强控制。"
+      },
+      "glossary_en": {
+        "anterior cingulate": "The anterior cingulate cortex, a region on the brain's inner surface involved in detecting conflict and errors and signalling the need for more control."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "gentner"
+        ],
+        "轻微赞同": [
+          "zhuangzi",
+          "feynman"
+        ],
+        "中立": [
+          "socrates"
+        ],
+        "疑惑": [
+          "shunryusuzuki"
+        ]
+      }
+    },
+    {
+      "id": "p15",
+      "round": 2,
+      "thinker": "zhuangzi",
+      "reply_to": "p03",
+      "text": "波普尔欲人先言何以驳己，善矣。然书之为条，诵之为律，**是以一绳解一绳也。**庖丁解牛十九年，每至于族，见其难为，怵然为戒，视为止，行为迟。彼何尝先书其驳？刀至骨节，心自惕然而已。德阿纳所谓『慢』，近之矣。守其熟而不恃其熟，斯可矣。",
+      "text_en": "Popper wants people to state in advance what would refute them. Good. But write it into a rule and recite it as a precept, and **you are untying one rope with another.** Cook Ding had carved oxen for nineteen years, and whenever he came to a tangled joint and saw it would be hard, he grew wary and careful, his gaze steadied, his movements slowed. When did he ever write down his refutations in advance? The blade reached the joint and his mind came alert of itself. What Dehaene calls \"slowing down\" comes close. Keep your skill without leaning on it, and that will do.",
+      "vernacular": "波普尔想让人事先说清什么能驳倒自己，这很好。可把它写成条文、背成戒律，**这是拿一根绳子去解另一根绳子。**庖丁解了十九年牛，每到筋骨盘结的地方，看出难下刀，就小心警惕起来，目光停住，动作放慢。他哪里事先写下过什么反驳条件？刀到了骨节，心里自然一惊罢了。德阿纳说的『慢』，接近这个意思了。守着熟练，却不倚仗熟练，这就行了。",
+      "vernacular_en": "",
+      "glossary": {
+        "族": "tangled joint（族）：《庄子·养生主》中指筋骨交错聚结之处，最难下刀。"
+      },
+      "glossary_en": {
+        "tangled joint": "In the Zhuangzi's \"Nourishing Life\" chapter, the place where sinew and bone knot together, the hardest spot for the blade."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "shunryusuzuki"
+        ],
+        "轻微赞同": [
+          "dehaene"
+        ],
+        "中立": [
+          "socrates"
+        ],
+        "轻微反对": [
+          "gentner"
+        ],
+        "强烈反对": [
+          "popper"
+        ]
+      }
+    },
+    {
+      "id": "p16",
+      "round": 2,
+      "thinker": "socrates",
+      "reply_to": "p05",
+      "text": "@费曼 你说科学就是相信专家无知，我很喜欢。可我得追问：谁来判定专家错了？若是另一位专家，我们只是换了一位权威；若是外行，他凭什么判？**外行看不懂数据，却能问一个问题：你说的这件事，还在你的本行里吗？**我盘问过的工匠，错不在打铁，错在谈城邦。依我看，外行能守住的，恰恰是专长的边界。",
+      "text_en": "@Feynman, I love your saying that science is the belief in the ignorance of experts. But I must press you: who decides that an expert is wrong? If another expert, we have merely swapped one authority for another; if a layman, on what grounds? **The layman can't read the data, but he can ask one question: is what you're telling me still within your trade?** The craftsmen I questioned were not wrong about smithing; they were wrong about the city. As I see it, what the layman can guard is precisely the boundary of expertise.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "popper"
+        ],
+        "轻微赞同": [
+          "feynman",
+          "kuhn"
+        ],
+        "中立": [
+          "gentner"
+        ],
+        "疑惑": [
+          "zhuangzi"
+        ]
+      }
+    },
+    {
+      "id": "p17",
+      "round": 3,
+      "thinker": "shunryusuzuki",
+      "reply_to": null,
+      "text": "听了大家，我想把初心说得更朴素些。德阿纳说忘不掉，根特纳说发愿没用，我都接受。初心不是把知识清空，**而是在『我知道』和『我在做』之间留一点空隙。**给大家一个小练习：每天挑一件做惯了的事——泡茶、走同一条路、听家人说话——做的时候只做这一件，别边做边盘算下一步。一旦发现自己在想『这个我懂』，就停一秒，问：此刻我真的在看吗？",
+      "text_en": "Having heard everyone, let me put beginner's mind more plainly. Dehaene says you can't forget; Gentner says vows don't work. I accept both. Beginner's mind isn't emptying out what you know; **it's leaving a little gap between \"I know\" and \"I'm doing.\"** Here's a small practice: each day pick one thing you do out of habit, making tea, walking the same route, listening to someone at home, and while you do it, do only that, without planning the next step. Whenever you catch yourself thinking \"I know this,\" pause for a second and ask: am I actually looking right now?",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "zhuangzi"
+        ],
+        "轻微赞同": [
+          "dehaene",
+          "socrates",
+          "feynman"
+        ],
+        "中立": [
+          "kuhn"
+        ],
+        "疑惑": [
+          "popper"
+        ]
+      }
+    },
+    {
+      "id": "p18",
+      "round": 3,
+      "thinker": "kuhn",
+      "reply_to": null,
+      "text": "波普尔说眼罩是坏教育的产物，我仍不同意：投入本身带来视角，也带来盲区。但我愿意让一步：**盲区可以由共同体来补，不必由个人来消灭。**新范式常出自年轻人和从别的领域转进来的人，他们还没被旧谜题塑形。我的建议：在你的行当里留一张『不对劲清单』，把解释不了的小事记下来，别急着归为偶然；新人问『为什么非这样做不可』时，认真回答一次，答不上来，那就是线索。",
+      "text_en": "Popper says blinkers come from bad education. I still disagree: commitment brings a point of view, and a blind spot with it. But I'll concede this much: **a blind spot can be covered by the community; it needn't be eliminated by the individual.** New paradigms often come from the young and from people who move in from other fields, who haven't yet been shaped by the old puzzles. My advice: in your own line of work, keep a \"doesn't fit\" list. Write down the small things you can't explain and don't rush to file them under chance. When a newcomer asks \"why does it have to be done this way?\", answer seriously once. If you can't, that's a lead.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "gentner"
+        ],
+        "轻微赞同": [
+          "socrates",
+          "dehaene",
+          "shunryusuzuki"
+        ],
+        "中立": [
+          "zhuangzi"
+        ],
+        "轻微反对": [
+          "popper"
+        ]
+      }
+    },
+    {
+      "id": "p19",
+      "round": 3,
+      "thinker": "popper",
+      "reply_to": null,
+      "text": "库恩说转变要等一代人死去，这结论太悲观，我不接受；但我接受他的提醒：一次反驳很少当场奏效。所以我把要求降到最低，人人做得到：**做重要判断之前，先写下『看到什么，我就改主意』。**买房、换工作、相信一种疗法，都可以这样做。事后真看到了，就照写好的改，别临时找理由。请教专家时也问他这一句；他答不出，不代表他错了，但代表你该再找一位。",
+      "text_en": "Kuhn says change has to wait for a generation to die off. That's too gloomy a conclusion for me to accept, but I take his point that a single refutation rarely works on the spot. So I'll set the bar as low as it goes, low enough for anyone: **before an important judgment, write down \"if I see this, I'll change my mind.\"** Buying a home, changing jobs, trusting a treatment: it works for all of them. If you then see it, change as you wrote and don't improvise excuses. Ask an expert the same question. If he can't answer, that doesn't mean he's wrong, but it does mean you should find a second one.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "feynman"
+        ],
+        "轻微赞同": [
+          "socrates",
+          "gentner",
+          "kuhn"
+        ],
+        "中立": [
+          "dehaene"
+        ],
+        "轻微反对": [
+          "zhuangzi"
+        ]
+      }
+    },
+    {
+      "id": "p20",
+      "round": 3,
+      "thinker": "socrates",
+      "reply_to": null,
+      "text": "我们绕了一圈，似乎发现专家有两种看不见：看不见本行里的新东西，库恩说那是代价；看不见本行的边界，那是傲慢。前一种难治，后一种好治。**听专家说话时，先问一句：这件事还在你的行当里吗？**医生谈病值得听，谈投资就只是一个普通人的意见。也问问自己：我在哪件事上是专家？又在哪些事上，正借着那份笃定越界说话？",
+      "text_en": "We've gone around the room, and experts seem to have two kinds of blindness: not seeing what's new within their field, which Kuhn calls a cost, and not seeing where their field ends, which is arrogance. The first is hard to cure; the second is easy. **When an expert speaks, first ask: is this still within your trade?** A doctor on illness is worth hearing; a doctor on investing is one more ordinary opinion. And ask yourself too: in what am I an expert, and where am I borrowing that confidence to speak beyond it?",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "feynman",
+          "popper"
+        ],
+        "轻微赞同": [
+          "kuhn",
+          "shunryusuzuki"
+        ],
+        "中立": [
+          "zhuangzi"
+        ],
+        "疑惑": [
+          "gentner"
+        ]
+      }
+    },
+    {
+      "id": "p21",
+      "round": 3,
+      "thinker": "feynman",
+      "reply_to": null,
+      "text": "铃木说留空隙，波普尔说写下改主意的条件，我再加一个最实在的检验：**看记录，别看头衔。**一个人说过的预测里，后来对了多少？拿得出来的，可以多信一点；从不预测、或者每次都说『情况很复杂』的，你得多留个心眼。对自己也一样：把本行里的判断记下来，半年后回头看。还有那招老办法——讲给外行听，被问住的地方，往往就是你骗了自己的地方。",
+      "text_en": "Suzuki says leave a gap; Popper says write down what would change your mind. I'll add the most down-to-earth test of all: **look at the track record, not the title.** Of the predictions someone has made, how many came true? If they can show you, trust them a bit more; if they never predict, or always say \"it's complicated,\" keep your guard up. The same goes for you: write down your judgments in your own field and look back six months later. And the old trick still works: explain it to an outsider. Where you get stuck is usually where you've been fooling yourself.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "popper"
+        ],
+        "轻微赞同": [
+          "gentner",
+          "socrates",
+          "dehaene"
+        ],
+        "中立": [
+          "shunryusuzuki"
+        ],
+        "疑惑": [
+          "kuhn"
+        ]
+      }
+    },
+    {
+      "id": "p22",
+      "round": 3,
+      "thinker": "gentner",
+      "reply_to": null,
+      "text": "我的结论是：专长让人看见结构，也让人只看见熟悉的结构。补救不在少学，在多比。**把两个看似不同的案例放在一起比，是打破定势最便宜的工具。**用法很简单：碰到难题，别只问『上次怎么办的』，再找一个别的行当里的类似问题，看人家怎么解；带新人时别只给一个范例，给两个不同的，让他自己找共同点。再把你的问题换个说法重述一遍，常能看到被旧解挡住的路。",
+      "text_en": "My conclusion: expertise lets you see structure, and also lets you see only the structures you know. The remedy isn't learning less; it's comparing more. **Setting two cases that look different side by side is the cheapest tool there is for breaking a mental set.** Using it is simple. Facing a hard problem, don't just ask \"what did we do last time?\"; find a similar problem in another field and see how they solved it. When you train someone new, don't give one example; give two different ones and let them find what they share. And restate your problem in other words; that often reveals the path the old solution was blocking.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "定势": "mental set（定势）：心理学用语，指被过去成功的解法固定下来的思路，会让人对新解视而不见。"
+      },
+      "glossary_en": {
+        "mental set": "A psychologist's term for a way of approaching problems that past successes have fixed in place, which can blind people to new solutions."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "dehaene",
+          "kuhn"
+        ],
+        "轻微赞同": [
+          "feynman",
+          "shunryusuzuki"
+        ],
+        "中立": [
+          "popper"
+        ],
+        "疑惑": [
+          "zhuangzi"
+        ]
+      }
+    },
+    {
+      "id": "p23",
+      "round": 3,
+      "thinker": "dehaene",
+      "reply_to": null,
+      "text": "我同意庄子和铃木：自动化是专长的本体，关不掉，也不必关。要做的是在关键处装一条减速带。手术前的核对清单、飞行员起飞前逐项念读，都是这样起作用的：**不靠人提醒自己谦虚，靠流程逼大脑在固定节点切回慢模式。**普通人照样能用：重大决定前写三条核对项；觉得『这太明显了』的时候，恰恰停一下；再就是睡一晚再定，睡眠会重组记忆，常把新的联系带出来。",
+      "text_en": "I agree with Zhuangzi and Suzuki: automation is the very substance of expertise. It can't be switched off, and it needn't be. What you do is install a speed bump at the key points. The surgical checklist before an operation and the pilot reading items aloud before takeoff both work this way: **they don't rely on people reminding themselves to be humble; the procedure forces the brain back into slow mode at fixed checkpoints.** Anyone can use this. Before a big decision, write down three checks; when something feels \"too obvious,\" that's exactly when to pause; and sleep on it, because sleep reorganizes memory and often brings new connections to the surface.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "gentner"
+        ],
+        "轻微赞同": [
+          "feynman",
+          "kuhn",
+          "popper"
+        ],
+        "中立": [
+          "socrates"
+        ],
+        "轻微反对": [
+          "zhuangzi"
+        ]
+      }
+    },
+    {
+      "id": "p24",
+      "round": 3,
+      "thinker": "zhuangzi",
+      "reply_to": null,
+      "text": "诸子之言，各有所见。库恩言眼与罩为一物，德阿纳言熟不可忘，皆是也。吾所谓解束，非去其学，乃**熟而知止**也。庖丁之刀游刃有余，非恃其熟，乃每至于族而怵然。世人行其熟路，十年不顾，或至于族而不知。愿诸君于日用之间，择一熟事而问之：此处是族否？是，则视为止，行为迟。如此，学愈精而束不愈紧矣。",
+      "text_en": "Each of you has seen something. Kuhn says the eye and the blinker are one thing; Dehaene says skill, once acquired, can't be forgotten. Both are right. By untying the binding I don't mean discarding learning; I mean **being skilled and still knowing when to stop.** Cook Ding's blade moved through the gaps with room to spare, not because he leaned on his skill, but because at every tangled joint he grew wary. People walk their familiar roads for ten years without looking around, and sometimes reach a tangled joint without knowing it. In daily life, choose one thing you know well and ask it: is this a tangled joint? If so, steady your gaze and slow your hand. Then your learning can grow finer without the binding growing tighter.",
+      "vernacular": "各位说的，各有见地。库恩说眼睛和眼罩是同一件东西，德阿纳说熟练了就忘不掉，都对。我说的解开束缚，不是丢掉所学，而是**熟练了还知道停**。庖丁的刀在骨缝里游走宽绰有余，不是靠他熟练，而是每到筋骨盘结处都心生警惕。世人走惯了的路，十年都不回头看一眼，有时到了难处也浑然不觉。希望各位在日常里挑一件做熟了的事，问问它：这里是不是难下刀的地方？是，就目光停住、动作放慢。这样，学得越精，捆得也就不会越紧了。",
+      "vernacular_en": "",
+      "glossary": {
+        "游刃有余": "room to spare（游刃有余）：出自庖丁解牛，刀刃在骨节缝隙间运转宽绰，比喻技艺纯熟、从容不迫。"
+      },
+      "glossary_en": {
+        "room to spare": "From the story of Cook Ding: his blade moved through the gaps between the joints with ample room, an image of skill so complete it is unhurried."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "shunryusuzuki"
+        ],
+        "轻微赞同": [
+          "dehaene",
+          "kuhn",
+          "socrates"
+        ],
+        "中立": [
+          "feynman"
+        ],
+        "疑惑": [
+          "gentner"
+        ]
+      }
+    }
+  ],
+  "summaries": [
+    {
+      "ai": "claude",
+      "engine": "Opus 5.5 · 订阅(原生)",
+      "engine_en": "Opus 5.5 · subscription (native)",
+      "summary": "八位几乎都认下了一句话：**专长既是眼睛，也是眼罩；问题不在学得太多，而在熟练之后不再停下来看。**根特纳的分类实验和库恩的水星案例说明，只有内行才看得见结构与反常；象棋眼动研究和德阿纳的阅读脑又说明，同一套自动化会把人锁在熟悉的解法上。分歧有三处：盲区是坏教育的产物（波普尔），还是投入的必然代价（库恩）；靠个人修心（铃木、庄子），还是靠比较与流程（根特纳、德阿纳）；以及外行能不能、凭什么监督专家（苏格拉底、费曼）。",
+      "summary_en": "Nearly all eight came to accept one claim: **expertise is both an eye and a blinker; the problem isn't learning too much but no longer stopping to look once you're skilled.** Gentner's sorting experiments and Kuhn's Mercury case show that only insiders can see structure and anomaly; the chess eye-tracking studies and Dehaene's reading brain show that the same automation locks people onto familiar solutions. The disagreements fall in three places: whether the blind spot is a product of bad education (Popper) or the unavoidable price of commitment (Kuhn); whether the remedy lies in inner practice (Suzuki, Zhuangzi) or in comparison and procedure (Gentner, Dehaene); and whether, and on what grounds, laypeople can hold experts to account (Socrates, Feynman).",
+      "insight": "普通人最常撞上的专长盲区，其实长在自己身上，而不在科学家、医生、棋手那里。**在伴侣、孩子、父母、老同事身上，你都是积累了几十年数据的专家**——正因为太熟，才会把对方今天的话听成十年前那句，把孩子的新变化当成老毛病。这种盲区比外科医生的更难察觉：没有同行评审，没有预测记录，对方往往也懒得再纠正你。库恩的『不对劲清单』、波普尔的『改主意条件』，用在家里，也许比用在实验室更要紧。",
+      "insight_en": "The expert blindness ordinary people run into most often grows in themselves, not in scientists, doctors or chess players. **With your partner, your children, your parents and your longtime colleagues, you are an expert with decades of data.** It's precisely because you know them so well that you hear today's words as the ones from ten years ago and take a child's new change for an old habit. This kind of blind spot is harder to catch than a surgeon's: there's no peer review, no track record, and the other person has often given up correcting you. Kuhn's \"doesn't fit\" list and Popper's conditions for changing your mind may matter more at home than in the lab.",
+      "advice": "这周就能做的三件事。一，**做重要决定前，按波普尔的办法写一句『看到什么，我就改主意』**，存进手机备忘录，事后照着核对。二，听专家建议时，先问苏格拉底那一句：这件事还在你的本行里吗？再照费曼说的，看他的记录，别看头衔。三，挑一个你自认最了解的人，这周找个机会只问不答：问他最近在琢磨什么，别急着用『我就知道』接话，把听到的跟你原来的印象比一比，看哪里对不上。",
+      "advice_en": "Three things to do this week. First, **before an important decision, follow Popper and write one line: \"if I see this, I'll change my mind\"**; save it in your phone and check against it afterwards. Second, when an expert advises you, ask Socrates's question first: is this still within your trade? Then, as Feynman says, look at the track record, not the title. Third, pick the person you think you know best and, at some point this week, only ask and don't answer: ask what they've been turning over lately, don't jump in with \"I knew it,\" and compare what you hear with your old picture of them to see where it doesn't match."
+    },
+    {
+      "ai": "gpt",
+      "engine": "openai · gpt-5.6-sol · high(真实API)",
+      "engine_en": "openai · gpt-5.6-sol · high (live API)",
+      "summary": "知识越深，越能从噪声中认出结构、常态与异常；也越容易让自动化、范式和既有解法抢先替现实下结论。**专长既是高分辨率的镜头，也是有方向性的滤镜；真正的成熟不是摘掉滤镜，而是知道何时换镜头。**争论的焦点不在要不要专业，而在盲区有多大程度不可避免、又该靠什么修正：可证伪与个人警觉、追查异常所需的坚持，以及比较、清单、减速和多元共同体，各自解决不同环节。还应区分两类风险：看漏本行的新异象，以及把本行权威误带到边界之外。",
+      "insight": "现实中，专家常已察觉异常，却因绩效、声誉、期限或组织层级而把它压下去。**许多“看不见”其实不是没察觉，而是察觉后不敢说、不愿记、不能改。**这把问题从认知偏差推进到激励设计：若承认不确定会受罚，推翻旧方案的成本又全由提出者承担，再好的初心和反驳规则也会失效。判断一个团队是否可靠，不只看成员多聪明，还要看它是否保存坏消息、允许低位者质疑，并区分提出风险与阻挠进度。能让异常留下记录的环境，比要求人人永远开放更现实。",
+      "advice": "今天就建一个“判断日志”：写下结论、把握度、适用边界，以及哪三种证据会让你改主意；一周后复查，不许事后改题。其次，给高风险或过度熟练的动作设置减速点，例如付款、签约、用药前逐项念完三条清单，并强制隔夜一次。最后，对重要问题做“双轨复核”：请一位本行专家和一位邻域人士独立作答，把分歧原样记下，再用两个表面不同的案例检验答案。**把谦逊从品格要求改造成可重复的流程。**",
+      "summary_en": "Deep knowledge makes it possible to separate signal from noise, recognize underlying structure, and notice when reality departs from a well-learned baseline. The same compression can let habits, paradigms, and familiar solutions answer before observation has really begun. **Expertise is both a high-resolution lens and a directional filter; maturity means knowing when to switch lenses, not pretending to have none.** The real disagreement is not whether expertise is valuable, but how unavoidable its blind spots are and how they should be corrected. Falsifiability and personal vigilance, persistence in investigating anomalies, and structural aids such as comparison, checklists, deliberate slowing, and diverse communities each address a different part of the problem. It also helps to distinguish two failures: missing novelty within one’s domain and carrying authority beyond that domain’s boundary. The latter is often easier to prevent, yet can be more socially dangerous.",
+      "insight_en": "In practice, experts often notice an anomaly but suppress it because of deadlines, reputation, performance targets, or organizational hierarchy. **Much of what looks like failure to see is really failure to speak, record, or act on what was seen.** That shifts the problem from cognitive bias to incentive design. If admitting uncertainty is punished, while the person challenging an established plan must bear the full cost of changing it, beginner’s mind and falsification rules will not be enough. When judging whether a team is trustworthy, do not look only at how intelligent or qualified its members are. Ask whether bad news remains visible, whether junior people can question senior ones, and whether raising a risk is distinguished from obstructing progress. An environment that preserves anomalies and protects their messengers is more dependable than one that merely urges everyone to stay open-minded.",
+      "advice_en": "Start a decision log today. For each important judgment, record your conclusion, confidence level, scope, and three specific observations that would change your mind. Review it a week later without rewriting the original standard. Second, install speed bumps at high-risk or overlearned moments: before paying, signing, prescribing, or making a major commitment, read a short checklist aloud and, when feasible, sleep on the decision. Third, use a two-track review for consequential questions. Ask one domain expert and one person from an adjacent field to answer independently, preserve their disagreement rather than smoothing it over, and test both answers against two cases that look different on the surface. **Turn humility from a character ideal into a repeatable process.**"
+    },
+    {
+      "ai": "gemini",
+      "engine": "google · gemini-4-argon · high(真实API)",
+      "engine_en": "google · gemini-4-argon · high (live API)",
+      "summary": "**赋予专家洞见的眼睛与遮蔽视线的眼罩，本质上是同一套机制。**无论是神经自动化、认知图式还是学术范式，专长让人一眼看穿深层结构与微小反常，却也让记忆先于观察接管了判断。全场的共识很明确：解药绝非退回无知，更不能单靠发愿“保持谦虚”，而是要在熟练中植入“慢下来”的摩擦。分歧则落在盲区的病根与解法上：究竟该将它视为专长必付的认知代价，靠核对清单、跨界类比与代际更替等外部设计来破局（库恩、根特纳、德阿纳）；还是视为智识上的傲慢与越界，靠事先写下证伪条件、紧守本行边界与在“骨节处”的自我警觉来化解（波普尔、苏格拉底、庄子）。",
+      "insight": "把象棋大师、外科医生与经济学家混为一谈，漏掉了一个关键的心理学事实：专长管不管用，取决于环境。在规则固定、反馈即时的领域，老手直觉极准；但在反馈滞后、变量混杂的复杂系统里，泰特洛克长达二十年的实证研究证明，越是深信一套大理论的“刺猬型专家”，预测准确率越不如普通人，其专长常被用来精巧地替失败圆谎。更隐蔽的致盲来自“指标替代现实”：**内行为了高效协作会发明一套量化指标与行话，久而久之便把对“模型和报表”的精通，错当成了对真实世界的把握。**外行有时看得更清，只是因为他们还没学会用专业黑话把显而易见的荒谬合理化。",
+      "advice": "1. **事前写下“认错底线”**（借波普尔与德阿纳）：本周做重要决定（如投资、定方案）前，先在备忘录写好“若出现X具体信号，我就立刻止损改主意”，把减速带装在出发前。\n2. **禁用黑话测试**（借费曼与洞察）：遇到业务难题时，严禁使用任何专业术语或报表指标，试着用三句大白话把现状写给外行朋友看；卡壳处就是你用行话掩盖掉的真盲区。\n3. **异业对照法**（借根特纳）：别只翻本部门的旧档案，强迫自己找一个外行领域的同构案例（如做产品的去看看急诊室如何分流），用结构对比打破记忆定势。",
+      "summary_en": "**The lens that grants experts their deep insight and the blinders that narrow their vision are fundamentally the same mechanism.** Whether through neural automation, cognitive schemas, or scientific paradigms, expertise allows us to pierce through surface details to spot deep structures and subtle anomalies—yet it also lets memory hijack perception before we truly look. The panel agrees that the cure is neither retreating into ignorance nor merely wishing to stay humble, but building deliberate friction—a \"slow mode\"—into our mastery. Where they diverge is on the root cause and the fix: is blindness an inevitable cognitive cost of deep learning best mitigated by external structures like checklists, cross-domain analogies, and fresh outsiders (Kuhn, Gentner, Dehaene)? Or is it an intellectual failure of dogmatism and overreach, best countered by pre-committing to falsification criteria, policing disciplinary boundaries, and maintaining inner vigilance at the \"tough joints\" of our work (Popper, Socrates, Zhuangzi)?",
+      "insight_en": "Lumping chess grandmasters and surgeons together with economists and pundits obscures a vital empirical reality: whether expertise illuminates or blinds depends heavily on the learning environment. In \"kind\" environments with stable rules and instant feedback, expert intuition is remarkably sharp; in noisy, complex systems with delayed feedback, Philip Tetlock's two-decade study proved that deep \"hedgehog\" specialists often predict worse than laypeople because their expertise goes toward rationalizing failures. Even more insidious is metric fixation: **to work efficiently, every profession invents shorthand jargon and proxy metrics, and insiders eventually mistake their mastery of the map for control over the territory.** When outsiders spot the emperor's nakedness, it is rarely because of \"beginner's mind\"—it is simply because they have not yet learned the technical vocabulary used to explain away obvious absurdities.",
+      "advice_en": "1. **Pre-commit to a \"kill switch\"** (via Popper & Dehaene): Before making a key decision this week (an investment, a hire, a project launch), write down one specific condition—\"If I see X data by next month, I will admit I'm wrong and pivot\"—installing a cognitive speed bump before autopilot takes over.\n2. **Run a jargon-ban test** (via Feynman & the metric insight): When stuck on a familiar work problem, rewrite the situation in three plain sentences for an outsider without using a single industry buzzword or KPI; where you stumble is where jargon has been hiding your blind spot.\n3. **Force a cross-domain comparison** (via Gentner): Instead of relying on your team's past playbooks, pair your current problem with a structurally similar case from an unrelated field (e.g., comparing software triage to an ER waiting room) to jar your eyes off the familiar track."
+    }
+  ],
+  "hooks": [
+    {
+      "from": "claude",
+      "text": "**熟人身上的专家盲区**：对伴侣、孩子、父母，我们都是有几十年数据的『专家』。太熟以后，还怎么重新看见一个人？",
+      "text_en": "**Expert blindness at home**: with partners, children and parents, we are all \"experts\" with decades of data. Once we know someone that well, how do we see them afresh?"
+    },
+    {
+      "from": "socrates",
+      "text": "**专长的越界**：在本行看得清的人，常把那份笃定带到不懂的行当。外行该怎么分辨：他这句话，还在他的本行里吗？",
+      "text_en": "**Expertise beyond its borders**: people who see clearly in their own field often carry that confidence into fields they don't know. How can a layperson tell whether a given remark is still within the speaker's trade?"
+    },
+    {
+      "from": "kuhn",
+      "text": "**新人的『为什么』谁来听**：组织里新人问『为什么非这样做』，多半被当作不懂事。什么样的制度，能让外来者看见的反常被听见？",
+      "text_en": "**Who listens to the newcomer's \"why\"?** When a new hire asks why things must be done a certain way, it's usually taken as naivety. What kind of arrangement lets the anomalies outsiders notice actually get heard?"
+    },
+    {
+      "from": "gentner",
+      "text": "**轮岗能换掉定势吗**：跨行、轮岗、带新人，哪个真能松动定势，哪个只是把人换进另一套定势？",
+      "text_en": "**Can rotation break a mental set?** Switching fields, rotating roles, training newcomers: which of these genuinely loosens a mental set, and which just moves you into another one?"
+    },
+    {
+      "from": "gpt",
+      "text": "**看见了却不敢说**：许多『看不见』其实是察觉后被绩效、声誉、层级压了下去。怎样让报坏消息的人不吃亏？",
+      "text_en": "**Seen but unsaid**: much of what looks like blindness is noticing something and then suppressing it under targets, reputation or rank. How do you make sure the bearer of bad news doesn't pay for it?"
+    },
+    {
+      "from": "gemini",
+      "text": "**精通地图，错当领地**：每一行都发明行话和指标来提高效率，久了，内行会把对报表的精通当成对现实的把握。",
+      "text_en": "**Mastering the map, mistaking it for the territory**: every trade invents jargon and metrics to work efficiently, and in time insiders take their command of the reports for a grip on reality."
+    }
+  ]
+}

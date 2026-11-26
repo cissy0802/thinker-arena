@@ -2,16 +2,6 @@
   "_comment": "议题投票数据。candidates=未辩候选(供投票)，debated=已辩(链到辩论)。投票免 GitHub 登录，存于自建后端(Cloudflare Worker + D1，见 ~/Desktop/cissy0802.github.io/engage-backend/)：每候选一个 poll，key='topic:'+id，choice up/down，净票=👍−👎。votes 字段由 routine 每次跑 `python3 refresh_votes.py`(读后端 /votes-net) 回写；页面 ideas.js 也会实时拉取覆盖显示。观众自提议题在评论 page='thinker-open-questions'，各候选下讨论 page='topic:'+id——routine 读这些把好提案提炼成新 candidates。新候选加进 candidates 即可。",
   "candidates": [
     {
-      "id": "should-science-slow-down",
-      "votes": 0,
-      "q": "科学该不该放慢脚步？",
-      "q_en": "Should science slow down?",
-      "note": "核裂变、功能增益病毒研究、基因编辑、前沿 AI：能力往往先于理解与治理到来。该先停下来想清楚，还是知识本身无罪，慢下来只会把领先让给不肯慢的人？",
-      "note_en": "Nuclear fission, gain-of-function virus research, gene editing, frontier AI: capability often arrives before understanding or governance. Should we pause to think it through, or is knowledge itself innocent, so that slowing down only cedes the lead to those who won't?",
-      "cat": "ethics",
-      "brief": "选角方向：海森堡（冷板凳，德国原子弹计划里『拖』的那一方）、玻尔、爱因斯坦（致罗斯福信与晚年悔意）、伽利略（求知不该被权威叫停）、塔勒布（预防原则与不可逆风险）、辛顿 vs 杨立昆（AI 暂停之争）、伊里奇（技术的反生产性）、波普尔。张力：叫停有没有可执行性（囚徒困境/军备竞赛）、谁有权按暂停键、慢的是研究还是应用。与已辩『基因编辑设计下一代』『追求高效掏空韧性』『谁有权拿别人人生下注』区分：焦点是知识前沿本身的速度。"
-    },
-    {
       "id": "desire-enemy-or-fuel",
       "votes": 0,
       "q": "欲望是快乐的敌人，还是燃料？",
@@ -50,6 +40,17 @@
       "note_en": "Occam's razor has served science well, yet conspiracy theories also claim to be the simplest story, and biology and society are stubbornly complex. Is simplicity a clue to truth, or just a shortcut the brain prefers?",
       "cat": "meta",
       "brief": "选角方向：爱因斯坦（尽可能简单但不能更简单，大意）、牛顿（自然不做无用功）、波普尔（简单＝可证伪度高）、休谟、达尔文、香农/信息论（最短描述）、塔勒布（叙事谬误）、卡尼曼、恩斯特·迈尔式生物复杂性（转述）、老子（大道至简）。与已辩『说不清原理的有效算不算知识』『一件事被解释清楚就不值钱了吗』区分：焦点是简单性能否作为真的证据。"
+    },
+    {
+      "id": "humor-wisdom-or-escape",
+      "votes": 0,
+      "q": "幽默是智慧，还是逃避？",
+      "q_en": "Is humour wisdom, or a way out?",
+      "note": "一句玩笑能化解尴尬、看穿荒谬，也能把该面对的事一笑带过。会笑的人更通透，还是更会躲？",
+      "note_en": "A joke can defuse awkwardness and expose absurdity, or laugh off what ought to be faced. Do people who laugh easily see more clearly, or just hide better?",
+      "cat": "self",
+      "brief": "选角方向：庄子（寓言与戏谑）、苏轼（贬谪中的诙谐）、弗洛伊德（《诙谐及其与潜意识的关系》）、王尔德、第欧根尼、鲁迅（讽刺）、克尔凯郭尔（反讽）、加缪；脑科学可请拉马钱德兰（笑的『虚惊』理论）或邓巴（笑与群体纽带）。张力：解脱 vs 回避、讽刺的锋芒 vs 犬儒、玩笑的边界。",
+      "brief_en": "Casting ideas: Zhuangzi, Su Shi, Freud (Jokes and Their Relation to the Unconscious), Wilde, Diogenes, Lu Xun, Kierkegaard (irony), Camus; for brain science, Ramachandran (laughter as a false alarm) or Dunbar (laughter and social bonding). Tensions: release vs avoidance, satire's edge vs cynicism, where a joke's limits lie."
     }
   ],
   "debated": [
@@ -1354,6 +1355,13 @@
       "q_en": "Can we see the people we know best afresh?",
       "date": "2026-11-25",
       "cat": "life"
+    },
+    {
+      "id": "should-science-slow-down",
+      "q": "科学该不该放慢脚步？",
+      "q_en": "Should science slow down?",
+      "date": "2026-11-26",
+      "cat": "ethics"
     }
   ]
 }

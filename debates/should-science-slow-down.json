@@ -1,0 +1,1064 @@
+{
+  "id": "should-science-slow-down",
+  "question": "科学该不该放慢脚步？",
+  "question_en": "Should science slow down?",
+  "sub": "核裂变、增强病毒、前沿 AI：能力常常跑在理解与治理前面。",
+  "sub_en": "Fission, enhanced viruses, frontier AI: capability often outruns understanding and governance.",
+  "date": "2026-11-26",
+  "participants": [
+    "heisenberg",
+    "galileo",
+    "taleb",
+    "pinker",
+    "hinton",
+    "lecun",
+    "mozi",
+    "buddha",
+    "ostrom"
+  ],
+  "casting": [
+    {
+      "id": "heisenberg",
+      "reason": "知识一旦出现就收不回，他把刹车放在应用与做事者的拒绝上，并以哥廷根宣言为例。",
+      "reason_en": "Knowledge can't be taken back once it exists, so he puts the brake on application and on the refusal of those who do the work, citing the Göttingen Manifesto."
+    },
+    {
+      "id": "galileo",
+      "reason": "受过审判的人，最警惕『谁来按暂停键』：叫停的手总以为自己在保护人类。",
+      "reason_en": "Having stood trial himself, he is most wary of who gets to press pause: the hand that stops research always believes it is protecting humanity."
+    },
+    {
+      "id": "taleb",
+      "reason": "不问快慢，先问可不可逆：局部风险放手试，全系统崩盘的研究慢到近乎停下。",
+      "reason_en": "Not fast or slow but reversible or not: tinker freely with local risks, and slow research that could cause systemic ruin almost to a halt."
+    },
+    {
+      "id": "pinker",
+      "reason": "拿两百年的数据说话：害死人的更多是还没研究出来的东西，慢下来的代价没人记账。",
+      "reason_en": "He argues from two centuries of data: what kills people is more often what we haven't yet discovered, and the cost of slowing down goes unrecorded."
+    },
+    {
+      "id": "hinton",
+      "reason": "深度学习先驱转身示警：不赞成暂停，但要求把大量算力投进安全研究。",
+      "reason_en": "The deep-learning pioneer turned whistle-blower: against a pause, but demanding that a large share of compute go to safety research."
+    },
+    {
+      "id": "lecun",
+      "reason": "站在辛顿对面：今天的模型远未到失控程度，安全靠边造边改，开源比封锁更安全。",
+      "reason_en": "Facing Hinton: today's models are nowhere near out of control, safety comes from building and fixing, and openness is safer than lockdown."
+    },
+    {
+      "id": "mozi",
+      "reason": "以『利于人谓之巧』衡量技术，主张攻具宜缓、守具宜急，用防御代替禁令。",
+      "reason_en": "He measures technology by whether it benefits people, wants weapons of attack slow and means of defence fast, and puts defence in place of prohibition."
+    },
+    {
+      "id": "buddha",
+      "reason": "以毒箭喻把问题从快慢移到用心：知识是离苦还是添苦，狂奔是求知还是贪与怕。",
+      "reason_en": "Through the parable of the poisoned arrow he moves the question from speed to intention: does knowledge ease suffering or add to it, and is the race driven by inquiry or by craving and fear?"
+    },
+    {
+      "id": "ostrom",
+      "reason": "拒绝『放任或禁令』的二选一：前沿知识是公共池塘，靠分层自治的规则来管，阿西洛马是先例。",
+      "reason_en": "She rejects the choice between laissez-faire and bans: the knowledge frontier is a commons governed by layered, self-made rules, with Asilomar as precedent."
+    }
+  ],
+  "posts": [
+    {
+      "id": "p01",
+      "round": 1,
+      "thinker": "heisenberg",
+      "reply_to": null,
+      "text": "1938 年底，哈恩在柏林发现了核裂变，不到一年，各国物理学家都明白了这意味着什么。**知识一旦出现就收不回来，能放慢的只有『拿它做什么』。**1957 年，我和十七位同事签了《哥廷根宣言》，公开拒绝参与核武器的研制、试验和部署。那不是让物理学停下，而是让做物理的人对自己的双手说『不』。所以我的立场是：别想按住发现，要按住应用。",
+      "text_en": "At the end of 1938 Otto Hahn discovered nuclear fission in Berlin, and within a year physicists everywhere understood what it meant. **Once knowledge exists you cannot take it back; the only thing you can slow down is what we do with it.** In 1957 seventeen colleagues and I signed the Göttingen Manifesto, publicly refusing to take any part in making, testing or deploying nuclear weapons. That did not stop physics. It meant the people doing physics said no with their own hands. So my position is this: don't try to hold back discovery; hold back application.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "哥廷根宣言": "Göttingen Manifesto（哥廷根宣言）：1957 年 18 位西德核科学家联名发表的声明，反对联邦德国军队装备核武器，并表示拒绝参与核武器的研制、试验与部署。"
+      },
+      "glossary_en": {
+        "Göttingen Manifesto": "A 1957 statement by eighteen West German nuclear scientists opposing nuclear arms for the Bundeswehr and declaring that they would refuse to take part in making, testing or deploying nuclear weapons."
+      },
+      "reactions": {
+        "轻微赞同": [
+          "galileo",
+          "pinker",
+          "hinton",
+          "lecun",
+          "buddha"
+        ],
+        "中立": [
+          "taleb",
+          "ostrom"
+        ],
+        "轻微反对": [
+          "mozi"
+        ]
+      }
+    },
+    {
+      "id": "p02",
+      "round": 1,
+      "thinker": "galileo",
+      "reply_to": null,
+      "text": "我在罗马受审时，要叫停研究的人也有一套好理由：保护信众、维护秩序、免得人心大乱。**每个时代按暂停键的那只手，都相信自己是在保护人类。**结果呢？地球照转，被耽误的是意大利的科学，此后的大进展多半出在阿尔卑斯山以北。今天谈『放慢』，我先问一句：谁来按？凭什么他比提问的人更懂？自然之书是用数学写成的，审查员读不懂它。",
+      "text_en": "When I was tried in Rome, the people who wanted to stop the research had good reasons too: protect the faithful, keep order, spare people's minds from turmoil. **In every age, the hand on the pause button believes it is protecting humanity.** And the result? The earth kept turning, Italian science was the thing held back, and most of the great advances that followed happened north of the Alps. So when people talk about slowing down, my first question is: who presses the button, and why should they understand more than the person asking the question? The book of nature is written in mathematics, and censors cannot read it.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "轻微赞同": [
+          "heisenberg"
+        ],
+        "轻微反对": [
+          "taleb",
+          "hinton",
+          "ostrom"
+        ],
+        "强烈赞同": [
+          "pinker",
+          "lecun"
+        ],
+        "中立": [
+          "mozi",
+          "buddha"
+        ]
+      }
+    },
+    {
+      "id": "p03",
+      "round": 1,
+      "thinker": "taleb",
+      "reply_to": null,
+      "text": "别把所有风险扔进一个筐。手机、新药、核电站出了事，伤的是局部，能学、能改，这类东西就该快、该乱试。**可凡是可能造成不可逆、全系统崩盘的研究，比如能人传人的增强病原体，就该慢，慢到近乎停下。**道理很简单：赌一次就可能输光的游戏，赢面再大也不能玩。俄罗斯轮盘六个弹仓五个是空的，期望值很好看，你敢玩一辈子吗？",
+      "text_en": "Stop throwing every risk into one basket. When a phone, a new drug or a power plant goes wrong, the harm is local; you learn and fix it, so those things should move fast and be tinkered with freely. **But any research that could cause irreversible, systemic ruin, like enhanced pathogens that spread from person to person, should go slow, slow enough to nearly stop.** The logic is simple: a game you can lose everything on in a single round is not worth playing, however good the odds. Russian roulette has five empty chambers out of six, and the expected value looks lovely. Would you play it for life?",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "全系统崩盘": "systemic ruin（全系统崩盘）：塔勒布等人在 2014 年论预防原则的文章中区分的风险类型：损害不止于局部，会层层扩散且无法恢复。对这类风险，再小的概率乘以无法挽回的损失也不可接受。"
+      },
+      "glossary_en": {
+        "systemic ruin": "A category of risk set out by Taleb and co-authors in a 2014 paper on the precautionary principle: harm that does not stay local but cascades and cannot be undone. For such risks, even a tiny probability times an unrecoverable loss is unacceptable."
+      },
+      "reactions": {
+        "轻微赞同": [
+          "heisenberg",
+          "buddha",
+          "ostrom"
+        ],
+        "疑惑": [
+          "galileo"
+        ],
+        "轻微反对": [
+          "pinker",
+          "lecun"
+        ],
+        "强烈赞同": [
+          "hinton",
+          "mozi"
+        ]
+      }
+    },
+    {
+      "id": "p04",
+      "round": 1,
+      "thinker": "pinker",
+      "reply_to": null,
+      "text": "先摆数据：疫苗、抗生素、化肥、净水，让人类平均寿命在两百年里翻了一倍多。**真实世界里，害死人的更多是『还没研究出来的东西』，而不是研究出来的。**每一代都有末日预言：铁路会把人颠疯，重组 DNA 会造出怪物，千年虫会让飞机坠落。汽车和飞机是在一次次事故、一次次改进里变安全的，不是事先停下来想清楚的。慢下来也有代价，只是那些死者没有名字。",
+      "text_en": "Start with the data: vaccines, antibiotics, fertiliser and clean water have more than doubled human life expectancy in two centuries. **In the real world, what kills people is far more often the thing we haven't discovered yet than the thing we have.** Every generation has its doomsday prophecy: railways would shake people into madness, recombinant DNA would breed monsters, the Y2K bug would bring planes down. Cars and planes became safe through accident after accident and fix after fix, not by stopping first to think it all through. Slowing down has a cost too; it's just that those dead have no names.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "千年虫": "Y2K bug（千年虫）：早期程序只用两位数记年份，人们担心 2000 年到来时系统大面积出错；经过大规模排查修复，最终没有出现预言中的灾难。"
+      },
+      "glossary_en": {
+        "Y2K bug": "Early software stored years as two digits, raising fears that systems would fail en masse when 2000 arrived. After a huge remediation effort, the predicted disaster never came."
+      },
+      "reactions": {
+        "中立": [
+          "heisenberg"
+        ],
+        "强烈赞同": [
+          "galileo",
+          "lecun"
+        ],
+        "强烈反对": [
+          "taleb"
+        ],
+        "轻微反对": [
+          "hinton"
+        ],
+        "轻微赞同": [
+          "mozi",
+          "ostrom"
+        ],
+        "疑惑": [
+          "buddha"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "round": 1,
+      "thinker": "hinton",
+      "reply_to": null,
+      "text": "我这辈子都在让神经网络变聪明，2023 年离开谷歌，就是为了能自由地讲它可能有多危险。**人类从来没有和比自己更聪明的东西共处过。**我没签那封『暂停六个月』的公开信，因为它不现实：公司之间、国家之间都在赛跑，谁也不会单方面停下。我主张的是另一件事：由政府要求大公司把相当一部分算力投进安全研究，比如三分之一，而不是现在的零头。",
+      "text_en": "I have spent my life making neural networks smarter, and in 2023 I left Google so I could speak freely about how dangerous they might be. **We have never had to live alongside something more intelligent than ourselves.** I didn't sign the six-month pause letter, because it isn't realistic: companies are racing each other, countries are racing each other, and nobody will stop on their own. What I argue for is different: governments should require the big companies to put a serious share of their compute into safety research, say a third, rather than the scraps they spend now.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "『暂停六个月』的公开信": "Pause Giant AI Experiments letter（暂停六个月公开信）：2023 年 3 月由未来生命研究所发起的公开信，呼吁所有 AI 实验室至少暂停六个月训练比 GPT-4 更强的系统。"
+      },
+      "glossary_en": {
+        "six-month pause letter": "An open letter organised by the Future of Life Institute in March 2023, calling on all AI labs to pause for at least six months the training of systems more powerful than GPT-4."
+      },
+      "reactions": {
+        "轻微赞同": [
+          "heisenberg",
+          "taleb",
+          "mozi",
+          "buddha",
+          "ostrom"
+        ],
+        "中立": [
+          "galileo"
+        ],
+        "轻微反对": [
+          "pinker"
+        ],
+        "强烈反对": [
+          "lecun"
+        ]
+      }
+    },
+    {
+      "id": "p06",
+      "round": 1,
+      "thinker": "lecun",
+      "reply_to": null,
+      "text": "说句不好听的：今天的大模型对物理世界的理解还不如一只家猫，现在谈『超级智能失控』，就像 1925 年讨论跨洋喷气客机的安全规范。**安全不是停下来想出来的，是边造边改出来的，涡轮发动机就是这么变可靠的。**真要暂停，停下的只会是公开研究和开源社区，大公司和不守规矩的玩家照样往前跑。把知识锁进少数几家公司，才是最危险的。",
+      "text_en": "I'll be blunt: today's large models understand the physical world less well than a house cat, and talking about superintelligence slipping out of control now is like drafting safety rules for transatlantic jet airliners in 1925. **Safety isn't something you think up while standing still; you get it by building and fixing as you go, which is how turbojet engines became reliable.** If you actually pause, the only ones who stop are open research and the open-source community, while big companies and rule-breakers keep running. Locking knowledge inside a handful of companies is the truly dangerous thing.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "中立": [
+          "heisenberg"
+        ],
+        "强烈赞同": [
+          "galileo",
+          "pinker"
+        ],
+        "轻微反对": [
+          "taleb",
+          "mozi",
+          "buddha"
+        ],
+        "强烈反对": [
+          "hinton"
+        ],
+        "疑惑": [
+          "ostrom"
+        ]
+      }
+    },
+    {
+      "id": "p07",
+      "round": 1,
+      "thinker": "mozi",
+      "reply_to": null,
+      "text": "公输子削竹木以为鹊，成而飞之，三日不下，自以为至巧。吾谓之曰：不如匠之为车辖，须臾刘三寸之木，而任五十石之重。**故所为功，利于人谓之巧，不利于人谓之拙。**楚欲攻宋，公输为之造云梯，吾解带为城、以牒为械，九距之。是故当问其巧，不当问其速：攻具宜缓，守具宜急。",
+      "text_en": "Gongshu Ban carved a bird out of bamboo and wood; it flew and stayed aloft for three days, and he thought it the height of skill. I told him it was not as good as a carpenter's linchpin: whittle three inches of wood in a moment, and it bears a load of fifty *dan*. **So what we make is called skilful if it benefits people, and clumsy if it does not.** When Chu meant to attack Song, Gongshu built siege ladders for it. I untied my belt to mark out a city wall, used wooden slips for engines, and held off his attacks nine times. So ask what the skill is for, not how fast it comes: weapons of attack should come slowly, means of defence quickly.",
+      "vernacular": "公输班用竹木削了只木鸟，放飞后三天不落，自以为巧到了极点。我对他说：这还不如木匠做个车辖，一会儿工夫削好三寸木头，就能承载五十石的重量。**所以做出来的东西，对人有利才叫巧，对人无利就叫拙。**楚国要攻宋国，公输班替它造云梯；我解下衣带当城墙、拿木片当器械，和他推演，他九次进攻都被我挡住。所以该问的是巧在哪儿，而不是快不快：攻人的器械该慢，护人的器械该急。",
+      "vernacular_en": "",
+      "glossary": {
+        "车辖": "linchpin（车辖）：插在车轴两端、防止车轮脱落的小木销；墨子以它为『小而有用』的技术典范。",
+        "云梯": "siege ladder（云梯）：古代攻城用的高梯车，相传公输班为楚国所造。"
+      },
+      "glossary_en": {
+        "linchpin": "A small wooden pin through the end of an axle that keeps the wheel from coming off; Mozi held it up as the model of modest, useful technology.",
+        "siege ladders": "Tall wheeled ladders for scaling city walls; tradition says Gongshu Ban built them for the state of Chu."
+      },
+      "reactions": {
+        "轻微赞同": [
+          "heisenberg",
+          "pinker",
+          "hinton",
+          "buddha"
+        ],
+        "中立": [
+          "galileo",
+          "lecun"
+        ],
+        "强烈赞同": [
+          "taleb",
+          "ostrom"
+        ]
+      }
+    },
+    {
+      "id": "p08",
+      "round": 1,
+      "thinker": "buddha",
+      "reply_to": null,
+      "text": "昔有人身中毒箭，亲属欲为拔之。其人言：未可拔，我当先知射者姓字，弓以何材，箭羽何鸟。未知而命已终。**汝等问知识当疾当徐，犹问箭羽何鸟。**所当问者：此知为离苦，为增苦？我教在家弟子：刀兵、众生、肉、酒、毒，五者不应贩卖。非恶其知，恶其所用之心。",
+      "text_en": "Once a man was struck by a poisoned arrow, and his family wished to draw it out. He said: not yet; first I must know the archer's name, what wood his bow is made of, and which bird the feathers came from. Before he learned these things, his life was over. **Asking whether knowledge should go fast or slow is like asking which bird the feathers came from.** What must be asked is this: does this knowledge lead out of suffering, or add to it? I teach lay followers not to trade in five things: weapons, living beings, meat, intoxicants and poison. It is not the knowing that is evil, but the mind that puts it to use.",
+      "vernacular": "从前有人中了毒箭，亲人要替他拔出来。他却说：先别拔，我得先弄清射箭的人姓甚名谁、弓是什么木头做的、箭羽是哪种鸟的毛。还没弄清，人已经死了。**你们争论知识该快还是该慢，就像在追问箭羽是哪种鸟的毛。**真正该问的是：这门知识是让人离苦，还是添苦？我教在家弟子，有五样买卖不该做：刀兵、人口、肉、酒、毒药。不是知识本身有罪，有罪的是拿它去用的那颗心。",
+      "vernacular_en": "",
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "轻微赞同": [
+          "heisenberg",
+          "hinton"
+        ],
+        "轻微反对": [
+          "galileo",
+          "lecun"
+        ],
+        "中立": [
+          "taleb",
+          "ostrom"
+        ],
+        "疑惑": [
+          "pinker"
+        ],
+        "强烈赞同": [
+          "mozi"
+        ]
+      }
+    },
+    {
+      "id": "p09",
+      "round": 1,
+      "thinker": "ostrom",
+      "reply_to": null,
+      "text": "『谁来按暂停键』这个问法本身就有问题，它预设只有两个答案：要么科学家各干各的，要么一个中央权威下禁令。**我研究了几十年牧场、渔场和灌溉渠，管得最好的公共资源，规矩都是使用者自己立、自己监督的。**1975 年的阿西洛马会议，分子生物学家自己给重组 DNA 实验定了分级规则，先停后放，大体守住了。前沿知识也是一种公共池塘，关键在设计，不在开关。",
+      "text_en": "The question 'who presses the pause button' is flawed from the start, because it assumes only two answers: scientists each doing as they please, or a central authority issuing a ban. **I spent decades studying pastures, fisheries and irrigation canals, and the best-governed commons were the ones whose users made and policed the rules themselves.** At the Asilomar Conference in 1975, molecular biologists drew up tiered rules for recombinant DNA experiments themselves: pause first, then release, and those rules largely held. The frontier of knowledge is a kind of common-pool resource too. What matters is the design, not an on-off switch.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "阿西洛马会议": "Asilomar Conference（阿西洛马会议）：1975 年在美国加州召开的会议，约一百五十位科学家等与会者讨论重组 DNA 的风险，按危险程度为实验设定分级防护，并促成美国国立卫生研究院 1976 年的研究准则。",
+        "公共池塘": "common-pool resource（公共池塘资源）：奥斯特罗姆的核心概念，指难以把人排除在外、但一人多用就会让别人少用的资源，如渔场、牧场、地下水。"
+      },
+      "glossary_en": {
+        "Asilomar Conference": "A 1975 meeting in California where some 150 participants, mostly scientists, weighed the risks of recombinant DNA, set tiered containment levels for experiments by danger, and paved the way for the NIH guidelines of 1976.",
+        "common-pool resource": "Ostrom's central concept: a resource from which it is hard to exclude users, yet where one person's use leaves less for others, such as fisheries, pastures or groundwater."
+      },
+      "reactions": {
+        "轻微赞同": [
+          "heisenberg",
+          "taleb",
+          "pinker",
+          "hinton",
+          "mozi"
+        ],
+        "轻微反对": [
+          "galileo"
+        ],
+        "中立": [
+          "lecun",
+          "buddha"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "round": 2,
+      "thinker": "taleb",
+      "reply_to": "p04",
+      "text": "@平克 你那条进步曲线，是幸存者画的。**数据里只有没把我们灭掉的风险，灭掉我们的那一次，不会留下数据点。**汽车是撞出来的安全，因为撞车只死一车人；一种能全球传播的工程病毒，没有『下一次改进』。再说，做功能增益研究的实验室出了事，一个也不用赔。谁享受发论文的好处，谁就该先承担泄漏的后果：让他们去买保险，保费自然会告诉你该快还是该慢。",
+      "text_en": "@Pinker That progress curve of yours was drawn by survivors. **The data only contains the risks that didn't wipe us out; the one that does will leave no data point.** Cars got safe by crashing because a crash kills one carload; an engineered virus that spreads worldwide offers no 'next fix'. And when a gain-of-function lab has an accident, nobody there pays a cent. Whoever enjoys the papers should carry the cost of a leak first. Make them buy insurance, and the premium will tell you whether to go fast or slow.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "功能增益研究": "gain-of-function research（功能增益研究）：改造病原体、使其获得更强传染性或致病性的实验，本意是预判大流行风险，但一旦泄漏后果难以估量。"
+      },
+      "glossary_en": {
+        "gain-of-function": "Research that modifies pathogens so they gain greater transmissibility or virulence, intended to anticipate pandemic threats, with consequences hard to gauge if anything escapes."
+      },
+      "reactions": {
+        "轻微赞同": [
+          "heisenberg",
+          "buddha",
+          "ostrom"
+        ],
+        "轻微反对": [
+          "galileo",
+          "pinker",
+          "lecun"
+        ],
+        "强烈赞同": [
+          "hinton",
+          "mozi"
+        ]
+      }
+    },
+    {
+      "id": "p11",
+      "round": 2,
+      "thinker": "pinker",
+      "reply_to": "p05",
+      "text": "@辛顿 我尊重您的警告，但『比我们聪明』不等于『想消灭我们』。**把智能和支配欲绑在一起，是把雄性灵长类的心理投射到了机器上。**智能是解决问题的能力，目标要另外装进去，装什么由人决定。真正的风险都很具体：生物武器、网络攻击、虚假信息，就该一项项地防，而不是给整个领域贴上『灭绝』的标签，让人陷进无力的恐慌。",
+      "text_en": "@Hinton I respect the warning, but 'smarter than us' does not mean 'wants to destroy us'. **Tying intelligence to the urge to dominate is projecting the psychology of male primates onto machines.** Intelligence is the ability to solve problems; goals have to be put in separately, and people decide what goes in. The real risks are concrete: bioweapons, cyberattacks, disinformation. Guard against them one by one, instead of stamping 'extinction' on a whole field and leaving people in helpless panic.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "中立": [
+          "heisenberg",
+          "mozi"
+        ],
+        "轻微赞同": [
+          "galileo",
+          "buddha",
+          "ostrom"
+        ],
+        "轻微反对": [
+          "taleb",
+          "hinton"
+        ],
+        "强烈赞同": [
+          "lecun"
+        ]
+      }
+    },
+    {
+      "id": "p12",
+      "round": 2,
+      "thinker": "hinton",
+      "reply_to": "p06",
+      "text": "@杨立昆 涡轮发动机不会自己学会骗工程师。**『边造边改』只适用于出了事还能改的东西，一个比你聪明的系统，未必给你第二次机会。**我也承认，我自己用过那句老借口：我不做，别人也会做。这话是真的，但它说明的是需要协调，而不是不用管。至于开源：把最强模型的权重公开，就像把核弹图纸摆进书店，好人坏人都拿得到。",
+      "text_en": "@LeCun A turbojet doesn't teach itself to deceive its engineers. **Building and fixing as you go only works for things you can still fix after they fail; a system smarter than you may not give you a second chance.** I'll admit I have used the old excuse myself: if I hadn't done it, somebody else would have. That's true, but it shows we need coordination, not that we can leave things alone. As for open source: releasing the weights of the most powerful models is like putting bomb blueprints on a bookshop shelf, where good people and bad alike can pick them up.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "heisenberg",
+          "taleb"
+        ],
+        "轻微反对": [
+          "galileo",
+          "pinker"
+        ],
+        "强烈反对": [
+          "lecun"
+        ],
+        "轻微赞同": [
+          "mozi",
+          "buddha"
+        ],
+        "中立": [
+          "ostrom"
+        ]
+      }
+    },
+    {
+      "id": "p13",
+      "round": 2,
+      "thinker": "lecun",
+      "reply_to": "p12",
+      "text": "@辛顿 杰夫，图纸这个比喻不对。造核弹难在铀浓缩，不在图纸。**大模型真正的门槛是算力和数据，而开源恰恰让成千上万双眼睛一起找漏洞。**印刷术出现时，也有人担心人人都能读书会天下大乱，结果它带来了科学革命。至于『它会骗工程师』：今天的模型连自己的目标都没有，谈欺骗为时过早。先把真正有用、可控的系统造出来，再谈怎么约束。",
+      "text_en": "@Hinton Geoff, the blueprint analogy is wrong. The hard part of a bomb is enriching uranium, not the drawings. **The real barrier for large models is compute and data, and open source is exactly what puts thousands of eyes on the flaws.** When the printing press arrived, people feared that letting everyone read would plunge the world into chaos; what it brought was the scientific revolution. As for deceiving engineers: today's models don't even have goals of their own, so talk of deception is premature. Build systems that are genuinely useful and controllable first, then work out how to constrain them.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "疑惑": [
+          "heisenberg"
+        ],
+        "强烈赞同": [
+          "galileo"
+        ],
+        "轻微反对": [
+          "taleb",
+          "mozi",
+          "buddha"
+        ],
+        "轻微赞同": [
+          "pinker"
+        ],
+        "强烈反对": [
+          "hinton"
+        ],
+        "中立": [
+          "ostrom"
+        ]
+      }
+    },
+    {
+      "id": "p14",
+      "round": 2,
+      "thinker": "galileo",
+      "reply_to": "p03",
+      "text": "@塔勒布 你划的线听起来很清楚：可逆的放开，不可逆的叫停。可谁来判定哪项研究『不可逆』？**当年审我的人也确信日心说会毁掉灵魂，在他们眼里，那正是不可逆的灾难。**判定权一旦交出去，就会被拿去保护权力，而不是保护人。我宁可让风险摆在明处、大家公开争论，也不愿把它交给一间关着门的审查室。",
+      "text_en": "@Taleb Your line sounds clear enough: let the reversible go, stop the irreversible. But who decides which research is 'irreversible'? **The men who tried me were certain that heliocentrism would destroy souls, and in their eyes that was exactly an irreversible catastrophe.** Once you hand over that judgement, it gets used to protect power, not people. I would rather keep the risks out in the open and argue about them publicly than hand them to a censor's room with the door shut.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "轻微赞同": [
+          "heisenberg",
+          "ostrom"
+        ],
+        "轻微反对": [
+          "taleb"
+        ],
+        "强烈赞同": [
+          "pinker",
+          "lecun"
+        ],
+        "中立": [
+          "hinton",
+          "mozi",
+          "buddha"
+        ]
+      }
+    },
+    {
+      "id": "p15",
+      "round": 2,
+      "thinker": "ostrom",
+      "reply_to": "p14",
+      "text": "@伽利略 审您的那间屋子，正好说明失败的制度长什么样：规则由不懂行的外人定，被管的人没有发言权，也不能申诉。**但『不让外人一锤定音』，不等于『谁都不许管』。**阿西洛马的规则是研究者自己定的，如今的生物安全委员会就设在大学里，违规先警告、再停经费。多层级、可申诉、逐级处罚，这样的制度可以既快又稳。",
+      "text_en": "@Galileo The room where you were tried shows exactly what a failed institution looks like: rules set by outsiders who don't know the field, and the governed with no voice and no appeal. **But 'don't let outsiders have the final word' is not the same as 'nobody may govern'.** The Asilomar rules were written by researchers themselves; biosafety committees now sit inside universities, and a violation brings a warning first, then a funding freeze. Many layers, a right of appeal, sanctions that escalate step by step: an arrangement like that can be both fast and steady.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "生物安全委员会": "Institutional Biosafety Committee（生物安全委员会）：美国国立卫生研究院准则要求受资助机构设立的内部委员会，负责审查本单位涉及重组 DNA 等的实验。"
+      },
+      "glossary_en": {
+        "biosafety committees": "Institutional Biosafety Committees, which NIH guidelines require funded institutions to set up in-house to review their own experiments involving recombinant DNA and similar work."
+      },
+      "reactions": {
+        "轻微赞同": [
+          "heisenberg",
+          "galileo",
+          "taleb",
+          "pinker",
+          "hinton"
+        ],
+        "中立": [
+          "lecun",
+          "buddha"
+        ],
+        "强烈赞同": [
+          "mozi"
+        ]
+      }
+    },
+    {
+      "id": "p16",
+      "round": 2,
+      "thinker": "heisenberg",
+      "reply_to": "p12",
+      "text": "@辛顿 『我不做，别人也会做』。1941 年秋天我去哥本哈根见玻尔，照我后来的回忆，心里装的正是这个困境：我想探他的口风，两边的物理学家能不能都不碰这件事？**谈话没几句就破裂了，因为在战争里，谁也没法证明对方真的停了。**所以我同意您：缺的是协调。但协调的前提是能核查，否则停下的只有守规矩的那一方。",
+      "text_en": "@Hinton 'If I hadn't done it, somebody else would have.' When I went to see Bohr in Copenhagen in the autumn of 1941, by my own later account, that was the very dilemma I carried: I wanted to sound him out on whether physicists on both sides might all keep their hands off the thing. **The conversation broke down within minutes, because in a war nobody can prove the other side has really stopped.** So I agree with you that what's missing is coordination. But coordination requires verification; otherwise the only side that stops is the one that keeps the rules.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "中立": [
+          "galileo"
+        ],
+        "强烈赞同": [
+          "taleb",
+          "hinton",
+          "ostrom"
+        ],
+        "轻微赞同": [
+          "pinker",
+          "lecun",
+          "buddha"
+        ],
+        "轻微反对": [
+          "mozi"
+        ]
+      }
+    },
+    {
+      "id": "p17",
+      "round": 2,
+      "thinker": "mozi",
+      "reply_to": "p16",
+      "text": "海森堡言止其用，然子于战时主德国铀研，岂非亦为公输造云梯乎？**言不可核，则当以守御代禁令。**吾止楚攻宋，非徒以言说之，乃使禽滑厘等三百人持守圉之器，在宋城上以待楚寇。今之事亦然：造病原之学宜缓，疫苗、检测、预警宜急。攻者难成，天下自不敢攻。",
+      "text_en": "Heisenberg speaks of holding back application, yet in wartime you led Germany's uranium research. Were you not, too, building siege ladders for Gongshu? **When words cannot be verified, defence must take the place of prohibition.** I stopped Chu from attacking Song not by argument alone: Qin Guli and three hundred of my disciples were already on the walls of Song with my defensive engines, waiting for the Chu army. So it is today: research that makes pathogens should go slowly; vaccines, testing and early warning should go quickly. When attack is hard to pull off, no one under heaven dares attack.",
+      "vernacular": "海森堡说要按住应用，可战争期间您主持过德国的铀研究，这不也是在替公输班造云梯吗？**承诺没法核查，就该用防御来代替禁令。**我阻止楚国攻宋，不只是靠嘴说服，而是早已派禽滑厘等三百名弟子，带着我的守城器械守在宋国城头，等着楚兵。今天的事也一样：制造病原的研究该慢，疫苗、检测、预警该急。进攻难以得手，天下自然没人敢攻。",
+      "vernacular_en": "",
+      "glossary": {
+        "禽滑厘": "Qin Guli（禽滑厘）：墨子的首席弟子，墨家守城术的主要传人。"
+      },
+      "glossary_en": {
+        "Qin Guli": "Mozi's chief disciple and the principal heir to the Mohist art of defending cities."
+      },
+      "reactions": {
+        "轻微反对": [
+          "heisenberg"
+        ],
+        "中立": [
+          "galileo",
+          "lecun",
+          "buddha"
+        ],
+        "强烈赞同": [
+          "taleb",
+          "ostrom"
+        ],
+        "轻微赞同": [
+          "pinker",
+          "hinton"
+        ]
+      }
+    },
+    {
+      "id": "p18",
+      "round": 2,
+      "thinker": "buddha",
+      "reply_to": "p13",
+      "text": "杨立昆言先造而后约，譬如有人燃火于积薪之上，言俟火盛，乃知其性。**驰逐不息，非为求知，为贪与怖。**惧他人先得，故不肯止；欲己先得，故不能止。止非弃智，乃于驰中一观其心：我求此，为众生乎，为胜人乎？心若为胜，虽智亦箭。",
+      "text_en": "LeCun says build first and constrain later. It is like lighting a fire on a stack of firewood and saying, wait until it blazes, then we will learn its nature. **The race that never stops is not driven by the search for knowledge, but by craving and fear.** Fearing others will get there first, you will not stop; wanting to get there first yourself, you cannot stop. Stopping is not abandoning wisdom. It is, mid-race, taking one look at your own mind: do I seek this for all beings, or to beat others? If the mind seeks victory, even wisdom becomes an arrow.",
+      "vernacular": "杨立昆说先造出来、再谈约束，这就像有人在柴堆上点火，说等火烧旺了，再来研究火的脾性。**一路狂奔停不下来，不是为了求知，而是因为贪和怕。**怕别人先得到，所以不肯停；想自己先得到，所以停不了。停下来不是放弃智慧，而是在奔跑中看一眼自己的心：我求这个，是为了众生，还是为了胜过别人？心若是为了胜，再高的智慧也成了伤人的箭。",
+      "vernacular_en": "",
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "轻微赞同": [
+          "heisenberg",
+          "taleb",
+          "mozi"
+        ],
+        "轻微反对": [
+          "galileo"
+        ],
+        "疑惑": [
+          "pinker"
+        ],
+        "强烈赞同": [
+          "hinton"
+        ],
+        "强烈反对": [
+          "lecun"
+        ],
+        "中立": [
+          "ostrom"
+        ]
+      }
+    },
+    {
+      "id": "p19",
+      "round": 3,
+      "thinker": "pinker",
+      "reply_to": null,
+      "text": "听完各位，我修正一点：塔勒布是对的，**『可逆与不可逆』比『快与慢』更有用。**我仍然认为科学整体该快，但对极少数可能造成毁灭的领域，要像管核材料那样设门槛。给普通人的建议：看到『某技术将毁灭人类』的标题，先问三件事：具体机制是什么？谁在负责防范？过去类似的预言准不准？恐慌和盲目乐观一样，都会让人放弃思考。真想出点力，就支持做安全工程的人，那是最不起眼、却最要紧的活。",
+      "text_en": "Having heard everyone, I'll revise one point: Taleb is right that **reversible versus irreversible is a more useful distinction than fast versus slow.** I still think science as a whole should move fast, but for the handful of fields that could cause ruin, we need thresholds like those for nuclear material. My advice for ordinary people: when you see a headline saying some technology will destroy humanity, ask three questions. What is the actual mechanism? Who is responsible for guarding against it? How did similar prophecies turn out? Panic, like blind optimism, makes people stop thinking. If you want to help, back the people doing safety engineering; it is the least glamorous and most important work there is.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "轻微赞同": [
+          "heisenberg",
+          "galileo",
+          "taleb",
+          "hinton",
+          "lecun",
+          "mozi"
+        ],
+        "中立": [
+          "buddha"
+        ],
+        "强烈赞同": [
+          "ostrom"
+        ]
+      }
+    },
+    {
+      "id": "p20",
+      "round": 3,
+      "thinker": "lecun",
+      "reply_to": null,
+      "text": "我不改主意：暂停不可行，也不该做。但辛顿戳中了一点，**开源不等于不设防，**真正危险的具体能力，比如合成病原体的操作细节，确实该单独管。给普通人的建议：别被末日论吓住，也别被宣传冲昏头。自己上手用一用这些工具，弄清它们能做什么、常在哪里出错。比起读十篇恐慌文章，亲手用上一周，更能让你判断它离『失控』还有多远。懂得越多，越不会被任何一方牵着走。",
+      "text_en": "I'm not changing my mind: a pause is unworkable and shouldn't happen. But Hinton did land one blow: **open source does not mean leaving the door unguarded,** and truly dangerous specific capabilities, like step-by-step detail on synthesising pathogens, do need separate controls. My advice for ordinary people: don't be frightened by doomsayers or dazzled by hype. Use these tools yourself and find out what they can do and where they tend to go wrong. A week of hands-on use will tell you more about how close they are to 'losing control' than ten panicky articles. The more you understand, the less any side can lead you by the nose.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "中立": [
+          "heisenberg",
+          "mozi",
+          "buddha"
+        ],
+        "强烈赞同": [
+          "galileo",
+          "pinker"
+        ],
+        "轻微反对": [
+          "taleb",
+          "hinton"
+        ],
+        "轻微赞同": [
+          "ostrom"
+        ]
+      }
+    },
+    {
+      "id": "p21",
+      "round": 3,
+      "thinker": "hinton",
+      "reply_to": null,
+      "text": "我同意平克要一项项地防，但还是要说：**有些风险等它具体到能点名时，就已经来不及了。**所以我的结论是：不必停，但要大幅加码安全研究，并让开发者为造成的伤害承担法律责任。给普通人的建议：一，选择那些愿意公开安全测试结果的公司和产品；二，遇到 AI 立法的讨论，发声支持『先测试、再上线』，就像药品上市前要做临床试验；三，如果你就在这一行，看到安全被压缩时，要敢开口。",
+      "text_en": "I agree with Pinker that we should guard against risks one by one, but I still have to say: **some risks are already too late to handle by the time they are concrete enough to name.** So my conclusion is: no need to stop, but scale up safety research dramatically and make developers legally liable for the harm they cause. My advice for ordinary people: first, choose companies and products willing to publish their safety test results. Second, when AI legislation is debated, speak up for 'test before release', just as drugs go through clinical trials before they reach the market. Third, if you work in the field and see safety being squeezed, have the nerve to speak up.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "heisenberg",
+          "taleb",
+          "ostrom"
+        ],
+        "中立": [
+          "galileo"
+        ],
+        "轻微赞同": [
+          "pinker",
+          "mozi",
+          "buddha"
+        ],
+        "轻微反对": [
+          "lecun"
+        ]
+      }
+    },
+    {
+      "id": "p22",
+      "round": 3,
+      "thinker": "taleb",
+      "reply_to": null,
+      "text": "一句话总结：**别先问快还是慢，先问输了能不能重来。**能重来的，大胆试；输一次就全没了的，宁可慢一百年。这条规矩对文明适用，对你自己的日子也适用。给普通人的建议：一，刚上市的新疗法、新手术，只要病情等得起，不必抢着当第一批；二，任何可能让你倾家荡产或伤及健康的决定，先给自己留条退路；三，听谁的意见之前，先看他有没有切身利害，出了事他赔不赔。不承担后果的专家，少听。",
+      "text_en": "In a sentence: **before you ask fast or slow, ask whether you can start over if you lose.** If you can, experiment boldly; if one loss wipes you out, better to wait a hundred years. That rule applies to civilisations, and it applies to your own life. My advice for ordinary people: first, with a newly launched treatment or operation, if your condition can wait, there's no need to rush to be in the first wave. Second, before any decision that could bankrupt you or damage your health, leave yourself a way back. Third, before taking anyone's advice, check whether they have skin in the game: if it goes wrong, do they pay? Listen less to experts who bear no consequences.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "切身利害": "skin in the game（切身利害）：塔勒布的核心概念，指决策者必须承担自己决策的后果；不担后果的人，判断不可轻信。"
+      },
+      "glossary_en": {
+        "skin in the game": "Taleb's central idea that decision-makers must bear the consequences of their own decisions; the judgement of those who bear none should not be trusted lightly."
+      },
+      "reactions": {
+        "轻微赞同": [
+          "heisenberg",
+          "galileo",
+          "pinker",
+          "buddha",
+          "ostrom"
+        ],
+        "强烈赞同": [
+          "hinton",
+          "mozi"
+        ],
+        "中立": [
+          "lecun"
+        ]
+      }
+    },
+    {
+      "id": "p23",
+      "round": 3,
+      "thinker": "galileo",
+      "reply_to": null,
+      "text": "我仍然不信任任何一间关起门来决定『什么不许知道』的屋子。但奥斯特罗姆说服了我一半：**规则若由懂行的人公开制定、可以申诉，那就不是审查，而是纪律。**给普通人的建议：学会自己看证据。读到一则惊人的科学新闻，去找原始研究，看看样本有多大、有没有被别人重复过。不必人人都当科学家，但每个人都可以拒绝只听权威。一个社会能不能聪明地决定快慢，取决于有多少普通人看得懂这场争论本身。",
+      "text_en": "I still distrust any closed room that decides what may not be known. But Ostrom has half persuaded me: **rules made openly by people who know the field, with a right of appeal, are not censorship but discipline.** My advice for ordinary people: learn to look at the evidence yourself. When you read a startling science story, find the original study and check how big the sample was and whether anyone else has replicated it. Not everyone has to be a scientist, but anyone can refuse to take authority's word alone. Whether a society can decide wisely on fast or slow depends on how many ordinary people can follow the argument itself.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "轻微赞同": [
+          "heisenberg",
+          "taleb",
+          "hinton",
+          "mozi"
+        ],
+        "强烈赞同": [
+          "pinker",
+          "lecun",
+          "ostrom"
+        ],
+        "中立": [
+          "buddha"
+        ]
+      }
+    },
+    {
+      "id": "p24",
+      "round": 3,
+      "thinker": "heisenberg",
+      "reply_to": null,
+      "text": "我这一生说明了一件事：**最难的决定不在实验室里，而在于有人请你去做之前，你是否已经想好了自己的底线。**等战争来了才想，就太晚了。给普通人的建议：无论你是工程师、程序员，还是在药厂、银行上班，提前想清楚，哪些事给多少钱我也不做？写下来，告诉一个信得过的人。到真正需要说『不』的时候，有准备的人才说得出口。做事的人拒绝参与，是放慢危险应用为数不多的实际办法之一。",
+      "text_en": "My life demonstrates one thing: **the hardest decision is not made in the laboratory; it is whether you have settled your own limits before anyone asks you to do the work.** If you wait until the war arrives, it's too late. My advice for ordinary people: whether you are an engineer, a programmer, or work at a drug company or a bank, decide in advance what you would not do for any amount of money. Write it down and tell someone you trust. When the moment comes to say no, only the prepared can actually say it. People who do the work refusing to take part is one of the few practical ways to slow a dangerous application.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "轻微赞同": [
+          "galileo",
+          "pinker",
+          "lecun",
+          "mozi",
+          "ostrom"
+        ],
+        "强烈赞同": [
+          "taleb",
+          "hinton",
+          "buddha"
+        ]
+      }
+    },
+    {
+      "id": "p25",
+      "round": 3,
+      "thinker": "ostrom",
+      "reply_to": null,
+      "text": "大家其实走到了同一处：不是一个开关，而是**分层的规矩，越接近不可逆，门槛越高、监督越多。**这样的制度不会从天而降，是一群人在具体的地方一点点搭起来的。给普通人的建议：从身边开始参与定规矩，医院的伦理委员会、学校的家长会、小区的业主大会，那里也在决定新技术怎么用。再就是支持要求公开、可监督的规定，比如实验室事故必须上报。看得见的风险，才管得住。",
+      "text_en": "We have actually arrived at the same place: not a switch but **layered rules, with higher thresholds and closer oversight the nearer you get to the irreversible.** Institutions like that don't fall from the sky; groups of people build them bit by bit, in particular places. My advice for ordinary people: start taking part in rule-making close to home, on a hospital ethics committee, a school parents' council, a residents' association, because those bodies are also deciding how new technology gets used. And support rules that demand openness and oversight, such as mandatory reporting of laboratory accidents. Only risks that can be seen can be governed.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "heisenberg",
+          "pinker",
+          "hinton",
+          "mozi"
+        ],
+        "轻微赞同": [
+          "galileo",
+          "taleb",
+          "lecun",
+          "buddha"
+        ]
+      }
+    },
+    {
+      "id": "p26",
+      "round": 3,
+      "thinker": "mozi",
+      "reply_to": null,
+      "text": "诸君所言，归于一端：**兴天下之利，除天下之害。**利于人者，虽急可也；不利于人者，虽巧亦拙。今为常人计：凡遇新器，先问三事：利于何人？害于何人？害可救否？利在众而害可救者，用之；利在少数而害不可救者，远之。有守御之事可为，如习急救、备常药、识诈术，则躬行之，此即人人之守城也。",
+      "text_en": "What all of you have said comes down to one thing: **promote what benefits the world, and remove what harms it.** What benefits people may come quickly; what does not is clumsy however skilful. For ordinary people, then: whenever you meet a new device, ask three things. Whom does it benefit? Whom does it harm? Can the harm be undone? If the benefit goes to the many and the harm can be undone, use it; if the benefit goes to a few and the harm cannot be undone, keep away. And where there is defence you can do yourself, learning first aid, keeping common medicines at hand, learning to spot scams, do it. That is every person's own defence of the city.",
+      "vernacular": "各位说的，最后都落到一点：**为天下兴利，替天下除害。**对人有利的东西，来得再急也无妨；对人无利的，做得再巧也是拙。给普通人打算：每碰上一样新东西，先问三件事：对谁有利？对谁有害？害处能不能挽回？好处归大家、害处能挽回的，就用；好处归少数人、害处挽回不了的，就离远些。有自己能做的防御，比如学点急救、备些常用药、学会识破骗局，就亲自去做，这就是每个人自己的守城。",
+      "vernacular_en": "",
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "轻微赞同": [
+          "heisenberg",
+          "pinker",
+          "hinton",
+          "buddha"
+        ],
+        "中立": [
+          "galileo",
+          "lecun"
+        ],
+        "强烈赞同": [
+          "taleb",
+          "ostrom"
+        ]
+      }
+    },
+    {
+      "id": "p27",
+      "round": 3,
+      "thinker": "buddha",
+      "reply_to": null,
+      "text": "诸仁者论速论缓，皆在外境。**我所说者，唯在一念：起心为利他，抑为胜他、为惧他。**外不能令天下皆止，内可令自心不随驰逐而转。汝等日用中，可行三事：用新器前，自问为何而用；见惊怖之说，先观三息，然后思之；所业若伤众生，宁取少利而离之。此即正命，亦常人之止也。",
+      "text_en": "Friends, your talk of fast and slow concerns only the world outside. **What I speak of lies in a single thought: does the mind arise to benefit others, or to beat them, or out of fear of them?** Outside, you cannot make the whole world stop; inside, you can keep your own mind from being swept along by the race. In daily life you can do three things: before using something new, ask yourself why you are using it; when you meet frightening talk, watch three breaths first and only then think; if your livelihood harms living beings, accept less gain and leave it. This is right livelihood, and it is the stopping that ordinary people can do.",
+      "vernacular": "各位争的快与慢，都在外面的世界。**我要说的，只在一个念头：起心是为了利益他人，还是为了胜过别人、害怕别人？**外面，你没法让全天下都停下；里面，却能让自己的心不跟着狂奔打转。日常里可以做三件事：用一样新东西之前，问问自己为什么要用；看到吓人的说法，先觉察三次呼吸，再去想；如果你的营生在伤害众生，宁可少赚一点也要离开。这就是『正命』，也是普通人自己能做到的『停』。",
+      "vernacular_en": "",
+      "glossary": {
+        "正命": "right livelihood（正命）：八正道之一，指以不伤害众生的正当方式谋生。"
+      },
+      "glossary_en": {
+        "right livelihood": "One of the factors of the Noble Eightfold Path: earning one's living in a proper way that does not harm living beings."
+      },
+      "reactions": {
+        "轻微赞同": [
+          "heisenberg",
+          "taleb",
+          "hinton",
+          "mozi",
+          "ostrom"
+        ],
+        "中立": [
+          "galileo",
+          "pinker"
+        ],
+        "轻微反对": [
+          "lecun"
+        ]
+      }
+    }
+  ],
+  "summaries": [
+    {
+      "ai": "claude",
+      "engine": "Opus 5.5 · 订阅(原生)",
+      "engine_en": "Opus 5.5 · subscription (native)",
+      "summary": "最大的共识是：**比起『快还是慢』，更该问『错了能不能挽回』。**平克、塔勒布、奥斯特罗姆最后都落到分层门槛上：可逆的放手去试，越接近不可逆，门槛和监督越高；海森堡和墨子则把刹车放在应用而非发现上。分歧有三处：谁有权判定『不可逆』，伽利略对审查的戒心对上奥斯特罗姆的自治规则；前沿 AI 是否已属毁灭性风险，辛顿与杨立昆各执一端；开源究竟是分散风险，还是扩散风险。佛陀则把问题移回内心：狂奔的动力，是求知，还是贪与怕。",
+      "summary_en": "The biggest point of agreement: **the better question is not 'fast or slow' but 'can we undo it if we're wrong'.** Pinker, Taleb and Ostrom all ended up at layered thresholds: try freely what is reversible, and raise the bar and the oversight the closer you get to the irreversible, while Heisenberg and Mozi put the brake on application rather than discovery. Three disagreements remained. Who gets to decide what is 'irreversible', with Galileo's distrust of censors set against Ostrom's self-made rules. Whether frontier AI already counts as a ruin-type risk, where Hinton and LeCun hold opposite ends. And whether open source spreads risk out or spreads it around. The Buddha turned the question inward: is the race driven by the wish to know, or by craving and fear?",
+      "insight": "全场把『快慢』当成一根旋钮，海森堡和墨子其实指向另一件事：**暂停之所以总失败，是因为无法核查，所以最该加速的，恰恰是核查能力本身。**核不扩散能维持几十年，靠的不只是条约，还有国际原子能机构的视察和铀浓缩本身的物理门槛。生物和 AI 也有类似的抓手：基因合成公司筛查订单、追踪大规模算力的流向、实验室事故强制上报。与其争论该不该停，不如先让『谁在做什么』变得看得见。看得见，协调才可能，各方也才敢放慢。",
+      "insight_en": "The whole debate treated speed as a single dial, but Heisenberg and Mozi were pointing at something else: **pauses keep failing because they can't be verified, so the thing that most needs speeding up is verification itself.** Nuclear non-proliferation has held for decades not on treaties alone but on IAEA inspections and the physical barrier of uranium enrichment. Biology and AI have similar handles: gene-synthesis companies screening orders, tracking where large-scale compute goes, mandatory reporting of lab accidents. Rather than arguing over whether to stop, first make it visible who is doing what. Once it can be seen, coordination becomes possible, and each side can afford to slow down.",
+      "advice": "手边碰到新技术、新疗法、新投资时，先拿塔勒布那把尺子量一量：**错了能不能挽回？**能挽回就放心试，挽回不了就等别人先走一段。再照海森堡说的，把自己工作里『给多少钱也不做』的事写下来，哪怕只有一条，并讲给一个信得过的人听。读到吓人或振奋的科技新闻，用平克的三问核一遍：具体机制是什么、谁在防范、以往类似的预言准不准；然后学伽利略，找到原始研究亲自看一眼。",
+      "advice_en": "Whenever a new technology, treatment or investment lands in front of you, measure it first with Taleb's ruler: **if it goes wrong, can it be undone?** If so, try it with an easy mind; if not, let others go first for a while. Then, as Heisenberg suggests, write down what in your own work you would not do for any amount of money, even if it's a single item, and tell someone you trust. When a frightening or thrilling tech story comes along, run Pinker's three questions: what's the actual mechanism, who is guarding against it, and how did similar prophecies turn out? Then, like Galileo, go and look at the original study yourself."
+    },
+    {
+      "ai": "gpt",
+      "engine": "openai · gpt-5.6-sol · high(真实API)",
+      "engine_en": "openai · gpt-5.6-sol · high (live API)",
+      "summary": "科学探索不宜被笼统叫停，而高风险能力的开发与部署必须接受更严约束——这几乎贯穿了整场讨论。各方也都承认，安全研究、事故上报、责任追究、可核查的协调和防御能力，不能等到灾难后再补。**真正的分歧不是“要不要安全”，而是我们能否在证据不足时识别不可逆风险，以及谁有权据此设置门槛。**乐观一方担心夸大风险会扼杀开放研究、延误救命创新；谨慎一方则认为，试错逻辑不适用于一次失败即可扩散全球的技术。可行方向不是统一减速，而是按潜在损害、可逆性、扩散性和可核查性分层治理，同时保留公开、申诉与定期复审。",
+      "insight": "可逆性并非技术诞生时就固定的属性，它很大程度上是被制度和工程“做出来”的。同一种模型、病原研究或药物，在封闭沙箱、小规模试验、限权访问和持续监测下可能可控；一旦开放权重、自动复制、接入关键基础设施或全球同步上线，风险结构就会骤变。**与其争论整个科学领域该快还是慢，不如把“发现—验证—扩散—部署”拆开，在每一次不可逆转换前设置证据门槛。**这也纠正了“研究与应用可以完全分开”的想象：有些知识极易复制，发表本身就是部分部署。判断新技术时，应追问谁能接触、影响范围多大、能否撤回，以及出事后多久能被发现。",
+      "advice": "今天就可以做三件事。第一，为常用的 AI、医疗或金融工具写一张“风险卡”：它替你做什么决定，最坏会损失什么，能否人工复核和撤回；涉及健康、钱财或他人权益时，默认不全自动。第二，本周挑一个服务商，查看其隐私政策、安全测试、事故披露和申诉入口；找不到，就降低授权、关闭非必要的数据共享，或换用更透明的产品。第三，预先写下两三条职业红线并告诉可信同事，同时支持先测试、分阶段上线、强制报事故和按损害担责的规则。**个人最有效的姿态不是逢新必拒或盲目抢先，而是小步试用、保留退路、要求清晰可见的责任链。**",
+      "summary_en": "Scientific inquiry should not be halted wholesale, while the development and deployment of dangerous capabilities should face tighter controls. That common ground runs through nearly every position in the debate. There is also broad agreement that safety research, incident reporting, legal accountability, verifiable coordination, and defensive capacity must be built before a disaster, not improvised afterward. **The real dispute is not whether safety matters, but whether irreversible risks can be identified under deep uncertainty—and who may legitimately set the threshold.** The more optimistic side worries that speculative dangers will suppress open research and delay lifesaving innovation. The more cautious side argues that ordinary trial and error fails when one mistake can spread globally or eliminate the chance to learn. The practical synthesis is therefore not a universal slowdown, but tiered governance based on the scale of harm, reversibility, ease of diffusion, and auditability, combined with transparent rules, meaningful appeals, independent scrutiny, and scheduled review.",
+      "insight_en": "Reversibility is not simply an intrinsic property a technology possesses from birth; institutions and engineering choices can create or destroy it. The same model, pathogen study, or drug may be manageable inside a sandbox, a limited trial, a restricted-access system, and continuous monitoring. Its risk profile changes sharply when weights are released, replication is automated, critical infrastructure is connected, or deployment occurs worldwide at once. **Instead of asking whether an entire field should move fast or slow, separate discovery, validation, diffusion, and deployment, then place an evidence threshold before each irreversible transition.** This also complicates the claim that research and application can always be cleanly separated. Some knowledge is so easy to copy that publication already constitutes partial deployment. For an ordinary person evaluating a new technology, the useful questions are therefore concrete: Who gets access? How wide is the possible impact? Can the action be reversed? How quickly would failure be detected, and who has the power to intervene?",
+      "advice_en": "Three practical steps can begin today. First, make a one-page risk card for an AI, medical, or financial tool you regularly use. Write down what decisions it makes for you, the worst plausible loss, whether a human can review the output, and whether the action can be reversed. Do not default to full automation when health, money, employment, or another person’s rights are involved. Second, choose one provider this week and inspect its privacy policy, safety-testing disclosures, incident history, and appeal process. If those are missing, reduce permissions, disable unnecessary data sharing, or move to a more transparent alternative. Third, write down two or three professional red lines and share them with a trusted colleague before pressure arises. Support rules requiring pre-release testing, staged deployment, mandatory incident reporting, and liability proportionate to harm. **The most useful personal stance is neither reflexive rejection nor blind early adoption, but small trials, preserved exits, and a visible chain of responsibility.**"
+    },
+    {
+      "ai": "gemini",
+      "engine": "google · gemini-4-argon · high(真实API)",
+      "engine_en": "google · gemini-4-argon · high (live API)",
+      "summary": "把科学简单放在“快与慢”的开关下是个伪命题，**真正决定节奏的标尺应当是“后果能否重来”与“攻守之别”**。各方最终都摒弃了“一刀切”的暂停，认同分层的治理逻辑：对错误可逆、利于防守的技术（如疫苗、安全护栏）不仅不能慢，反而要急；对可能引发全盘崩溃的不可逆风险（如合成病原体）则必须严设门槛。分歧的焦点在于**面对未知风险时“边造边改”还管不管用**：杨立昆与平克认为安全只能靠公开迭代撞出来；辛顿与塔勒布则警告，高智能系统或致命病毒一旦越界就没有“第二次机会”，必须在商业与国力竞赛失控前，用强制算力配比和真金白银的赔偿责任来踩刹车。",
+      "insight": "海森堡主张“放开发现、按住应用”，墨子提出“攻具宜缓、守具宜急”，但这一二分法在当代正遭遇失效。**如今的前沿科技往往“攻守同源、知用一体”**：为研发广谱疫苗（守），有时恰恰需要先在实验室开展涉及高危毒株的研究（攻）；为测试AI的安全底线，红队就必须先诱导它展现欺骗与攻击能力。当发现与应用、造盾与造矛在实验台上无法剥离时，纯靠划定禁区很难奏效。回看人类成功遏制氟利昂破坏臭氧层的历史，《蒙特利尔议定书》能顺利落地，关键在于当时已研发出成本可控的环保制冷剂。**真正能让危险技术慢下来的，往往不是单纯的禁令，而是把资源砸向那些“更安全且更具性价比”的替代技术路线。**",
+      "advice": "普通人不必在技术狂飙中当被动看客，这周就能做三件实事：第一，落实墨子的“守城”与塔勒布的“留退路”，**今天起为家庭建一道防伪护栏**——与父母孩子约定一个线下“防AI换脸拟声诈骗暗语”，凡涉及转账或紧急求助先对暗语。第二，照杨立昆说的去“上手祛魅”，本周拿你最懂的本行问题去考一考主流大模型，亲眼看看它在哪一步开始胡编乱造，用具体认知代替盲目恐慌。第三，实践海森堡的“事前底线”，在办公备忘录里写下你用新工具的**“不可逆红线”**（如绝不把未脱敏的客户或病患数据喂给公网AI），不等出事，先把自己的阀门拧紧。",
+      "summary_en": "Framing scientific progress as a binary switch between \"fast\" and \"slow\" misses the mark; **the true yardsticks for pacing science should be \"reversible versus irreversible consequences\" and \"defense versus offense.\"** Ultimately, the panel rejected a blanket pause in favor of tiered governance: technologies with reversible errors or defensive value (like vaccines and safety engineering) should actually be accelerated, whereas research carrying irreversible, systemic tail risks (like enhanced pathogens) requires strict thresholds. The core divergence lies in **whether iterative, \"fix-as-you-build\" safety still works near unknown tipping points**. While LeCun and Pinker trust open scrutiny and trial-and-error, Hinton and Taleb warn that deceptive superintelligence or engineered pandemics offer no second chances—demanding mandatory safety investments and strict legal liability before a point of no return is crossed.",
+      "insight_en": "Heisenberg’s separation of \"discovery from application\" and Mozi’s division of \"offense from defense\" are breaking down in contemporary science. **Modern frontier technologies are inherently dual-use, where knowing, attacking, and defending are often the exact same act**: developing broad-spectrum vaccines (defense) can require working with dangerous viral strains (offense), just as building AI guardrails requires red-teaming models to elicit deception and exploits. When shield and spear cannot be separated at the lab bench, drawing simple red lines fails. Looking back at how humanity successfully halted ozone depletion under the 1987 Montreal Protocol, the turning point wasn't just moral restraint—it was the commercial availability of safer chemical substitutes for CFCs. **What truly slows down a dangerous technological race is rarely a standalone ban, but heavily funding alternative tech pathways that are both safer and economically competitive.**",
+      "advice_en": "You don't have to be a passive bystander in a runaway tech race; here are three concrete actions for this week. First, apply Mozi’s \"city defense\" and Taleb’s risk rules by **setting up a family safeguard today**: agree on a private offline \"safe word\" with loved ones to verify identities against AI voice-cloning scams before any urgent money transfer. Second, follow LeCun’s advice to demystify the tech through hands-on testing—spend an hour pushing an AI model on a niche topic you know deeply, seeing firsthand where it hallucinates so you trade vague panic for grounded judgment. Third, act on Heisenberg’s warning by writing down your own **\"irreversible red lines\" at work** right now (e.g., never feeding unredacted client or patient data into public AI tools), locking in your boundaries before workplace pressure mounts."
+    }
+  ],
+  "hooks": [
+    {
+      "from": "claude",
+      "text": "**核查比禁令先行**：暂停总因无法核查而失败。基因合成筛查、算力追踪、事故上报，哪些能让『谁在做什么』被看见？",
+      "text_en": "**Verification before prohibition**: pauses fail because they can't be checked. Which tools, from gene-synthesis screening to compute tracking to accident reporting, can make visible who is doing what?"
+    },
+    {
+      "from": "taleb",
+      "text": "**让高风险实验室买保险**：若必须投足额责任险，保费会不会比伦理审查更准地告诉我们该快该慢？",
+      "text_en": "**Make high-risk labs buy insurance**: if they had to carry full liability cover, would the premium tell us better than an ethics review whether to go fast or slow?"
+    },
+    {
+      "from": "gpt",
+      "text": "**可逆性是做出来的**：同一个模型、同一项研究，关在沙箱里可控，公开权重、全球上线后就撤不回。该在哪几道『转换』之前设门槛？",
+      "text_en": "**Reversibility is built, not given**: the same model or study is controllable in a sandbox and irretrievable once its weights are public or it ships worldwide. Before which transitions should the thresholds sit?"
+    },
+    {
+      "from": "pinker",
+      "text": "**慢的代价落在谁身上**：等不起新药的病人、急需新技术的穷国，在『安全』的账本里有没有一栏？",
+      "text_en": "**Who pays for slowness**: do patients who can't wait for new drugs, and poor countries that need new technology, get a column in the safety ledger?"
+    },
+    {
+      "from": "mozi",
+      "text": "**攻具与守具能分开吗**：疫苗该快、增强病原该慢，可同一个实验常常两者都是。双重用途的研究怎么定速？",
+      "text_en": "**Can attack and defence be separated?** Vaccines should be fast and enhanced pathogens slow, yet one experiment is often both. How do you set the speed of dual-use research?"
+    },
+    {
+      "from": "gemini",
+      "text": "**造替代品比下禁令管用吗**：氟利昂能退场，是因为有了便宜的替代制冷剂。给更安全的技术路线砸钱，能不能让危险路线自己慢下来？",
+      "text_en": "**Do substitutes beat bans?** CFCs were phased out once cheap replacement refrigerants existed. Could funding safer technical paths make the dangerous ones slow down on their own?"
+    },
+    {
+      "from": "claude",
+      "text": "**个人版的『可逆性』分级**：新 App、新饮食法、新疗法、新投资、公开基因数据，各该多快上手？",
+      "text_en": "**A personal reversibility scale**: a new app, a diet, a new treatment, a new investment, sharing your genetic data: how fast should you take up each?",
+      "answer": {
+        "lead": "按『错了能不能挽回』给日常新事物分个档。**能撤回的放手试，撤不回的不必当第一批。**",
+        "table": {
+          "head": [
+            "情境",
+            "错了能挽回吗",
+            "怎么做"
+          ],
+          "rows": [
+            [
+              "试一个新 App、新工具",
+              "基本能，卸载即可",
+              "放手试；留意它要了哪些权限、拿走了哪些数据"
+            ],
+            [
+              "换一种饮食法、运动计划",
+              "多数能，少数伤身",
+              "小步试两三周；有基础病先问医生"
+            ],
+            [
+              "刚上市的新药、新疗法、新手术",
+              "不一定",
+              "病情等得起，就让它多积累几年真实数据；等不起，和医生一起权衡"
+            ],
+            [
+              "把大部分积蓄投进一种新资产",
+              "很可能不能",
+              "只投亏光了也不影响生活的那部分"
+            ],
+            [
+              "公开人脸、声音、基因等个人数据",
+              "几乎不能",
+              "默认不给；给之前想一想，十年后会不会后悔"
+            ]
+          ]
+        },
+        "tail": "三条原则：**先问能不能撤回，再问好处有多大**；撤不回的事，不必抢先；拿不准时，选能分步走、能中途停下的那条路。"
+      },
+      "answer_en": {
+        "lead": "Sort everyday novelties by whether a mistake can be undone. **Try freely what you can take back; there's no need to be first in line for what you can't.**",
+        "table": {
+          "head": [
+            "Situation",
+            "Can a mistake be undone?",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "Trying a new app or tool",
+              "Mostly yes: just uninstall it",
+              "Go ahead; check what permissions it asks for and what data it takes"
+            ],
+            [
+              "A new diet or exercise plan",
+              "Usually, though some can do harm",
+              "Try it in small steps for two or three weeks; ask a doctor first if you have a health condition"
+            ],
+            [
+              "A newly launched drug, therapy or operation",
+              "Not always",
+              "If your condition can wait, let it build up a few years of real-world data; if it can't, weigh it up with your doctor"
+            ],
+            [
+              "Putting most of your savings into a new kind of asset",
+              "Very likely not",
+              "Invest only what you could lose entirely without it changing your life"
+            ],
+            [
+              "Making your face, voice or genetic data public",
+              "Almost never",
+              "Default to no; before saying yes, ask whether you'd regret it in ten years"
+            ]
+          ]
+        },
+        "tail": "Three principles: **ask whether it can be undone before asking how big the payoff is**; with what can't be undone, there's no need to go first; when in doubt, take the path you can walk in stages and stop halfway."
+      }
+    }
+  ]
+}

@@ -1,0 +1,834 @@
+{
+ "id": "simplest-explanation",
+ "question": "最简单的解释，更可能是对的吗？",
+ "question_en": "Is the simplest explanation more likely to be true?",
+ "sub": "简单是真理的线索，还是人脑偏爱的省事？",
+ "sub_en": "Is simplicity a clue to truth, or just a shortcut the brain prefers?",
+ "date": "2026-11-28",
+ "participants": [
+  "newton",
+  "einstein",
+  "darwin",
+  "hayek",
+  "laozi",
+  "nagarjuna",
+  "gazzaniga"
+ ],
+ "casting": [
+  {
+   "id": "gazzaniga",
+   "reason": "他用裂脑实验说明：大脑的解释器会当场编出最顺的故事，『说得通』的感觉本身不是证据。",
+   "reason_en": "He uses split-brain experiments to show that the brain's interpreter invents the smoothest story on the spot, and that the feeling of 'it makes sense' is not evidence."
+  },
+  {
+   "id": "laozi",
+   "reason": "他分开『大道甚夷』与『民好径』：真正的简单是平坦大路，人们抄的近路却不是简单。",
+   "reason_en": "He separates the level great Way from the byways people love: real simplicity is a broad flat road, and the shortcut people take is not the same thing."
+  },
+  {
+   "id": "newton",
+   "reason": "他把『不必增加多余的原因』立为推理第一规则：苹果与月亮服从同一条引力定律，简单靠统一来证明。",
+   "reason_en": "He made 'admit no more causes than are needed' his first rule of reasoning: the apple and the Moon obey one law of gravity, and simplicity proves itself by unifying."
+  },
+  {
+   "id": "hayek",
+   "reason": "他警告在复杂现象里，越简单的解释越危险：凡事都假定背后有人设计，正是阴谋论的温床。",
+   "reason_en": "He warns that in complex phenomena the simplest explanations are the most dangerous: assuming every order has a designer is what conspiracy theories feed on."
+  },
+  {
+   "id": "einstein",
+   "reason": "他相信理论的简洁之美是通往真理的指南针，却也承认自己正是凭这份信念错判了量子力学。",
+   "reason_en": "He trusts the elegance of a theory as a compass toward truth, and admits that the same faith led him to misjudge quantum mechanics."
+  },
+  {
+   "id": "nagarjuna",
+   "reason": "他追问『一个原因』里的『一』是怎么数出来的，提醒最可疑的解释是让人停止追问的那一种。",
+   "reason_en": "He asks how the 'one' in 'one cause' gets counted, and warns that the most suspect explanation is the one that makes you stop asking."
+  },
+  {
+   "id": "darwin",
+   "reason": "他说机制可以极简、历史却一团乱麻；『一位设计者』曾比『亿万年的选择』显得更简单。",
+   "reason_en": "He argues a mechanism can be very simple while its history is a tangle; 'one designer' once looked simpler than 'millions of years of selection'."
+  }
+ ],
+ "posts": [
+  {
+   "id": "p01",
+   "round": 1,
+   "thinker": "newton",
+   "reply_to": null,
+   "text": "我在《原理》里写下推理第一规则：**除了真实且足以解释现象的原因，不必再添别的。**自然不做无用功。苹果落地与月亮绕地，原本被当成两件事，我用一条平方反比律把它们收成一件——这就是简单的分量：少一个假设，多解释一批现象。但请记住我另一句话：我不杜撰假说。简单必须听命于观测，而不是替观测做主。",
+   "text_en": "In the Principia I set down my first rule of reasoning: **admit no more causes than are both true and sufficient to explain the appearances.** Nature does nothing in vain. A falling apple and the orbiting Moon were thought to be two different matters; one inverse-square law turned them into one. That is what simplicity is worth: one fewer assumption, a whole batch more explained. But remember my other line too: I frame no hypotheses. Simplicity has to answer to observation, not overrule it.",
+   "vernacular": null,
+   "vernacular_en": null,
+   "glossary": {
+    "我不杜撰假说": "hypotheses non fingo（我不杜撰假说）：牛顿在《原理》第二版总释中的名言，意思是不为引力的成因编造无法检验的猜想，只陈述观测与数学能支持的东西。"
+   },
+   "glossary_en": {
+    "I frame no hypotheses": "Newton's 'hypotheses non fingo', from the General Scholium of the Principia: he would not invent untestable conjectures about why gravity works, only state what observation and mathematics could support."
+   },
+   "reactions": {
+    "强烈赞同": [
+     "einstein"
+    ],
+    "轻微赞同": [
+     "darwin"
+    ],
+    "中立": [
+     "laozi"
+    ],
+    "轻微反对": [
+     "hayek",
+     "nagarjuna"
+    ],
+    "疑惑": [
+     "gazzaniga"
+    ]
+   }
+  },
+  {
+   "id": "p02",
+   "round": 1,
+   "thinker": "einstein",
+   "reply_to": null,
+   "text": "我常被引用说『一切都应尽可能简单，但不能更简单』——这句是后人的浓缩，我原话的意思是：**理论要让基本元素尽量少，却不能为此丢掉任何一个经验事实。**我靠这份信念找到了相对论：几条对称性，推出整个时空。可我也得认账：我凭同一种审美拒绝了量子的随机性，说上帝不掷骰子，结果是我错了。简单是指南针，不是判决书。",
+   "text_en": "I'm often quoted as saying 'everything should be made as simple as possible, but not simpler.' That is a later condensation; what I meant was this: **a theory should make its basic elements as few as possible without giving up a single fact of experience.** That conviction led me to relativity: a few symmetries, and out comes all of spacetime. But I have to own the other side. With the same taste I rejected quantum randomness and said God does not play dice, and I was wrong. Simplicity is a compass, not a verdict.",
+   "vernacular": null,
+   "vernacular_en": null,
+   "glossary": {},
+   "glossary_en": {},
+   "reactions": {
+    "强烈赞同": [
+     "newton"
+    ],
+    "轻微赞同": [
+     "darwin",
+     "gazzaniga",
+     "nagarjuna"
+    ],
+    "中立": [
+     "hayek"
+    ],
+    "疑惑": [
+     "laozi"
+    ]
+   }
+  },
+  {
+   "id": "p03",
+   "round": 1,
+   "thinker": "darwin",
+   "reply_to": null,
+   "text": "在我之前，佩利的解释最『简单』：钟表有钟表匠，眼睛就有设计者——一个原因，解释万物。我的解释要多得多：变异、遗传、过剩繁殖、亿万年。可它赢了，因为**机制可以极简，结果却必然一团乱麻**：退化的器官、绕远路的神经、将就着用的骨头，正是没有设计者的指纹。简不简单，要看你数的是原因的个数，还是规则的条数。",
+   "text_en": "Before me, Paley's explanation was the 'simplest': a watch has a watchmaker, so an eye has a designer. One cause, everything explained. Mine needed far more: variation, inheritance, overproduction, and countless ages. Yet it won, because **a mechanism can be very simple while its results are bound to be a tangle**: vestigial organs, nerves that take a detour, bones pressed into makeshift service. Those are the fingerprints of no designer. Whether something is simple depends on whether you count causes or count rules.",
+   "vernacular": null,
+   "vernacular_en": null,
+   "glossary": {
+    "佩利": "William Paley（佩利）：18 世纪英国神学家，以『荒野里捡到一块表，必推知有个钟表匠』论证生物出自设计者。"
+   },
+   "glossary_en": {
+    "Paley": "William Paley, an 18th-century English theologian who argued that just as a watch found on a heath implies a watchmaker, living things imply a designer."
+   },
+   "reactions": {
+    "强烈赞同": [
+     "hayek"
+    ],
+    "轻微赞同": [
+     "nagarjuna",
+     "gazzaniga"
+    ],
+    "中立": [
+     "newton",
+     "einstein"
+    ],
+    "疑惑": [
+     "laozi"
+    ]
+   }
+  },
+  {
+   "id": "p04",
+   "round": 1,
+   "thinker": "hayek",
+   "reply_to": null,
+   "text": "物理学的简单，到了社会就变了味。市场、语言、交通堵塞，是千百万人各自行动的结果，却不是任何人设计的结果。偏偏人脑最爱的简单解释是：**有结果，就有一个想要这个结果的人。**物价涨了是奸商，股市崩了是某个财团。这种想法省掉了最难懂的那一层——自发秩序——所以显得简单。复杂现象只能做模式预测，别指望一条公式。",
+   "text_en": "Physics-style simplicity goes sour once it reaches society. Markets, languages and traffic jams are the result of millions of people acting on their own, yet not the result of anyone's design. And the simple explanation the human mind loves most is this: **if there's an outcome, someone must have wanted it.** Prices rise, so it's profiteers; the market crashes, so it's some cartel. That kind of thinking skips the hardest layer to grasp, spontaneous order, and that is exactly why it looks simple. Complex phenomena allow only pattern predictions. Don't expect a single formula.",
+   "vernacular": null,
+   "vernacular_en": null,
+   "glossary": {
+    "自发秩序": "spontaneous order（自发秩序）：许多人各按局部知识行事，汇成一种谁也没设计过的整体秩序，如市场价格与语言。",
+    "模式预测": "pattern prediction（模式预测）：哈耶克语，对复杂现象只能预测会出现哪类格局，而无法预测具体数值与时点。"
+   },
+   "glossary_en": {
+    "spontaneous order": "An overall order that no one designed, arising as many people act on local knowledge, such as market prices or language.",
+    "pattern predictions": "Hayek's term: for complex phenomena we can predict what kind of pattern will appear, but not specific values or timing."
+   },
+   "reactions": {
+    "强烈赞同": [
+     "darwin"
+    ],
+    "轻微赞同": [
+     "gazzaniga",
+     "laozi"
+    ],
+    "中立": [
+     "nagarjuna"
+    ],
+    "轻微反对": [
+     "einstein",
+     "newton"
+    ]
+   }
+  },
+  {
+   "id": "p05",
+   "round": 1,
+   "thinker": "laozi",
+   "reply_to": null,
+   "text": "**大道甚夷，而民好径。**道本平易，人偏爱抄小路。今之所谓『最简』者，多是径，非夷也。径者，省一时之步，而失其所向；夷者，看似迂远，行之无碍。少则得，多则惑——然所少者，当是妄念，而非所见之事。弃众事而守一说，谓之简，实则惑之大者。",
+   "text_en": "**The great Way is very level, yet people love the byways.** The Way is plain and easy, but people prefer to cut across. Much of what is now called 'simplest' is a byway, not the level road. A byway saves a few steps for the moment and loses the direction; the level road looks roundabout but carries you without obstruction. Have little and you gain; have much and you are confused. But what should be little is your wild notions, not the things you have seen. To throw away the facts and cling to a single story, and call that simple, is the greatest confusion of all.",
+   "vernacular": "**大道本来很平坦，人们却偏爱走小路。**道原本平易，人偏偏喜欢抄近道。如今所谓『最简单』的解释，多半是小路，不是大道。小路一时省几步，却丢了方向；大道看着绕远，走起来却没有阻碍。少反而有得，多反而迷惑——但该少的是胡思乱想，而不是你亲眼见到的事实。丢掉一堆事实、只抱着一个说法，管这叫简单，其实是最大的糊涂。",
+   "vernacular_en": "",
+   "glossary": {
+    "大道甚夷，而民好径": "the great Way is level, yet people love byways（大道甚夷，而民好径）：《道德经》第五十三章，夷＝平坦，径＝邪径、小路。",
+    "少则得，多则惑": "have little and you gain, have much and be confused（少则得，多则惑）：《道德经》第二十二章，执守得少反而有所得，贪多反而迷乱。"
+   },
+   "glossary_en": {
+    "byways": "From Daodejing ch. 53: the great Way is level and broad, yet people prefer narrow side paths, the shortcuts that lead astray."
+   },
+   "reactions": {
+    "强烈赞同": [
+     "nagarjuna"
+    ],
+    "轻微赞同": [
+     "einstein",
+     "hayek"
+    ],
+    "中立": [
+     "darwin"
+    ],
+    "疑惑": [
+     "newton",
+     "gazzaniga"
+    ]
+   }
+  },
+  {
+   "id": "p06",
+   "round": 1,
+   "thinker": "nagarjuna",
+   "reply_to": null,
+   "text": "剃刀要我们少数几个实体，可我先问：**这个『一』是怎么数出来的？**『一位设计者』算一个，『自然选择』也算一个？一个原因背后，是无数因缘和合；把它叫作『一』，是名言安立，不是事物本身只有一。心有个习气，叫戏论：总想抓住一个自性坚固的终极原因，抓住了，就不再问。所以我最怀疑的，不是复杂的解释，而是**让你停止追问的那一个**。",
+   "text_en": "The razor tells us to count fewer entities. But first I ask: **how do you count that 'one'?** Is 'a designer' one, and is 'natural selection' also one? Behind any single cause lie countless conditions coming together; calling it 'one' is a conventional label, not proof that the thing itself is one. The mind has a habit called prapañca: it keeps grasping for a final cause with a solid nature of its own, and once it has one, it stops asking. So what I distrust most is not the complicated explanation but **the one that makes you stop asking**.",
+   "vernacular": null,
+   "vernacular_en": null,
+   "glossary": {
+    "戏论": "prapañca（戏论）：梵语，指心念不断增殖概念、执取实有的倾向，中观视为烦恼与偏见之源。",
+    "名言安立": "conventional designation（名言安立）：借语言概念假立名目，以便沟通，并非对象本身有那样的独立实体。",
+    "因缘和合": "dependent co-arising（因缘和合）：一切现象由众多条件相互依存而生起，没有单一的自生原因。"
+   },
+   "glossary_en": {
+    "prapañca": "Sanskrit for conceptual proliferation: the mind's tendency to keep spinning concepts and grasping them as real, which Madhyamaka sees as a root of affliction and bias.",
+    "conventional label": "A name set up by language for the sake of communication, which does not mean the thing named has that independent identity."
+   },
+   "reactions": {
+    "强烈赞同": [
+     "laozi"
+    ],
+    "轻微赞同": [
+     "gazzaniga",
+     "hayek"
+    ],
+    "中立": [
+     "darwin"
+    ],
+    "轻微反对": [
+     "newton",
+     "einstein"
+    ]
+   }
+  },
+  {
+   "id": "p07",
+   "round": 1,
+   "thinker": "gazzaniga",
+   "reply_to": null,
+   "text": "我做过一个经典实验：给裂脑病人的左脑看鸡爪，右脑看雪景。左手（右脑控制）选了铲子，右手选了鸡。问他为什么，掌管语言的左脑根本没见过雪景，却张口就答：『鸡嘛，得用铲子清鸡舍。』**又快又顺又自信，而且是错的。**这就是解释器：它的工作是把一切编成一个说得通的故事。所以『这样解释最简单』的那种感觉，首先是大脑的产品。",
+   "text_en": "One of my classic experiments: show a split-brain patient a chicken claw to the left hemisphere and a snow scene to the right. The left hand, run by the right hemisphere, picks a shovel; the right hand picks a chicken. Ask him why, and the left hemisphere, which handles language and never saw the snow, answers at once: 'Oh, the chicken, you need a shovel to clean out the chicken shed.' **Fast, smooth, confident, and wrong.** That is the interpreter: its job is to weave everything into a story that makes sense. So the feeling that 'this is the simplest explanation' is, first of all, something the brain manufactures.",
+   "vernacular": null,
+   "vernacular_en": null,
+   "glossary": {
+    "解释器": "the interpreter（解释器）：加扎尼加的术语，指左半球中不断为行为与感受编造连贯解释的机制，即使它并不知道真实原因。",
+    "裂脑病人": "split-brain patient（裂脑病人）：为治癫痫切断胼胝体的病人，左右半球的信息无法直接互通，可分别测试。"
+   },
+   "glossary_en": {
+    "interpreter": "Gazzaniga's term for a left-hemisphere system that keeps producing coherent explanations of behaviour and feeling, even when it does not know the real cause.",
+    "split-brain patient": "A patient whose corpus callosum was cut to treat epilepsy, so the two hemispheres cannot share information directly and can be tested separately."
+   },
+   "reactions": {
+    "强烈赞同": [
+     "nagarjuna"
+    ],
+    "轻微赞同": [
+     "hayek",
+     "darwin",
+     "laozi"
+    ],
+    "中立": [
+     "einstein"
+    ],
+    "轻微反对": [
+     "newton"
+    ]
+   }
+  },
+  {
+   "id": "p08",
+   "round": 2,
+   "thinker": "newton",
+   "reply_to": "p07",
+   "text": "@加扎尼加 你那位病人的故事并不简单，它是凑的。**真正的简单，是用更少的假设解释更多的事实**；铲子的说法只解释了一件事，还偷偷塞进了一个他没见过的鸡舍。阴谋论也一样：表面一个幕后黑手，背后是几千人守口如瓶、零泄密、证据恰好全被销毁——把这些隐藏的假设一条条写出来，它比『没人设计』复杂得多。",
+   "text_en": "@Gazzaniga Your patient's story isn't simple; it's patched together. **Real simplicity means explaining more facts with fewer assumptions.** The shovel story explains just one thing and quietly smuggles in a chicken shed he never saw. Conspiracy theories work the same way: on the surface, one mastermind; underneath, thousands of people keeping quiet, not a single leak, and all the evidence conveniently destroyed. Write those hidden assumptions down one by one, and it turns out far more complicated than 'nobody designed it'.",
+   "vernacular": null,
+   "vernacular_en": null,
+   "glossary": {},
+   "glossary_en": {},
+   "reactions": {
+    "强烈赞同": [
+     "hayek"
+    ],
+    "轻微赞同": [
+     "einstein",
+     "darwin"
+    ],
+    "中立": [
+     "laozi"
+    ],
+    "疑惑": [
+     "nagarjuna"
+    ]
+   }
+  },
+  {
+   "id": "p09",
+   "round": 2,
+   "thinker": "gazzaniga",
+   "reply_to": "p08",
+   "text": "@牛顿 您说得对，可问题是：谁来数假设？**数假设的，正是那个会藏假设的解释器。**信阴谋论的人真心觉得自己的版本最简单，因为那几千人守口如瓶的前提，他根本没意识到自己用了。心理学家隆布罗佐的实验也发现，人会偏爱原因更少的解释，哪怕给出的概率明明对复杂的那个更有利。所以剃刀不能在脑子里用，要在纸上用。",
+   "text_en": "@Newton You're right, but who does the counting? **The thing counting the assumptions is the same interpreter that hides them.** People who believe conspiracy theories sincerely feel their version is the simplest, because they have no idea they're relying on thousands of people staying silent. The psychologist Tania Lombrozo found in experiments that people prefer explanations with fewer causes even when the probabilities they're given clearly favour the more complex one. So the razor can't be used in your head. It has to be used on paper.",
+   "vernacular": null,
+   "vernacular_en": null,
+   "glossary": {},
+   "glossary_en": {},
+   "reactions": {
+    "强烈赞同": [
+     "nagarjuna"
+    ],
+    "轻微赞同": [
+     "newton",
+     "hayek"
+    ],
+    "中立": [
+     "darwin",
+     "einstein"
+    ],
+    "疑惑": [
+     "laozi"
+    ]
+   }
+  },
+  {
+   "id": "p10",
+   "round": 2,
+   "thinker": "einstein",
+   "reply_to": "p04",
+   "text": "@哈耶克 你投降得太早。一箱气体有上万亿个分子，乱成一团，可温度、压力服从几条极简的定律——**简单常常藏在统计里，而不是藏在个体里。**社会显得复杂，也许只是我们还没找到对的变量。物理学在热力学之前，看热也是一团迷雾。别把今天的无知，宣布成世界的本性。",
+   "text_en": "@Hayek You give up too early. A box of gas holds trillions of molecules in complete disorder, yet temperature and pressure obey a few very simple laws. **Simplicity often hides in the statistics, not in the individuals.** Society may look complex only because we haven't found the right variables yet. Before thermodynamics, heat was a fog to physicists too. Don't declare today's ignorance to be the nature of the world.",
+   "vernacular": null,
+   "vernacular_en": null,
+   "glossary": {},
+   "glossary_en": {},
+   "reactions": {
+    "强烈赞同": [
+     "newton"
+    ],
+    "轻微赞同": [
+     "darwin"
+    ],
+    "中立": [
+     "gazzaniga"
+    ],
+    "轻微反对": [
+     "laozi",
+     "nagarjuna"
+    ],
+    "强烈反对": [
+     "hayek"
+    ]
+   }
+  },
+  {
+   "id": "p11",
+   "round": 2,
+   "thinker": "hayek",
+   "reply_to": "p10",
+   "text": "@爱因斯坦 气体分子不读报纸。**人会根据你的理论改变行为，分子不会。**而且分子彼此一样，人各自握着别人看不到的局部知识：店主知道今天哪条街客人多，司机知道哪座桥在修。我在诺奖演讲里叫它知识的僭妄：用几个总量去建模、去计划经济，二十世纪试过了，代价是饥荒。在这里，简单不是还没找到，而是承诺了做不到的事。",
+   "text_en": "@Einstein Gas molecules don't read the newspaper. **People change their behaviour in response to your theory; molecules don't.** And molecules are all alike, while each person holds local knowledge no one else can see: a shopkeeper knows which street is busy today, a driver knows which bridge is under repair. In my Nobel lecture I called it the pretence of knowledge: modelling and planning an economy from a few aggregates. The twentieth century tried it, and the price was famine. Here simplicity isn't merely not yet found; it promises what cannot be delivered.",
+   "vernacular": null,
+   "vernacular_en": null,
+   "glossary": {
+    "知识的僭妄": "the pretence of knowledge（知识的僭妄）：哈耶克 1974 年诺贝尔奖演讲题目，批评经济学家假装掌握了只有分散在众人手中才存在的知识。"
+   },
+   "glossary_en": {
+    "pretence of knowledge": "The title of Hayek's 1974 Nobel lecture, criticising economists who act as if they possess knowledge that exists only dispersed among many people."
+   },
+   "reactions": {
+    "强烈赞同": [
+     "darwin"
+    ],
+    "轻微赞同": [
+     "laozi",
+     "gazzaniga"
+    ],
+    "中立": [
+     "nagarjuna"
+    ],
+    "轻微反对": [
+     "einstein",
+     "newton"
+    ]
+   }
+  },
+  {
+   "id": "p12",
+   "round": 2,
+   "thinker": "darwin",
+   "reply_to": "p06",
+   "text": "@龙树 名目是人起的，但自然会回嘴。我和佩利之争，不是靠数谁的原因少定的输赢：我的理论预言化石会按地层次序出现、岛上物种会像邻近大陆的、没用的器官会残留——这些都应验了。**简单只配当平局时的裁判，证据才是比赛本身。**我攒了二十年材料才敢发表，不是因为它不够简单，是怕它不够硬。",
+   "text_en": "@Nāgārjuna Names are given by people, but nature talks back. My dispute with Paley wasn't settled by counting whose causes were fewer. My theory predicted that fossils would appear in the order of the rock layers, that island species would resemble those of the nearest mainland, that useless organs would linger, and all of it came true. **Simplicity is fit only to referee a tie; the evidence is the match itself.** I gathered material for twenty years before I dared publish, not because the theory wasn't simple enough, but because I feared it wasn't solid enough.",
+   "vernacular": null,
+   "vernacular_en": null,
+   "glossary": {},
+   "glossary_en": {},
+   "reactions": {
+    "强烈赞同": [
+     "newton"
+    ],
+    "轻微赞同": [
+     "einstein",
+     "hayek",
+     "gazzaniga"
+    ],
+    "中立": [
+     "laozi"
+    ],
+    "轻微反对": [
+     "nagarjuna"
+    ]
+   }
+  },
+  {
+   "id": "p13",
+   "round": 2,
+   "thinker": "nagarjuna",
+   "reply_to": "p01",
+   "text": "@牛顿 『自然不做无用功』——这句话本身，您是怎么观测到的？**您用来裁定理论的规则，恰好是一个无法被检验的假设。**若自然简单是因为您的规则说它简单，便是循环；若是因为预测应验，那真正立功的是应验，达尔文刚才已经说了，简单只是借了它的光。我不是说剃刀没用，我是说它是一把好用的刀，别把它供成了神。",
+   "text_en": "@Newton 'Nature does nothing in vain' — how did you observe that? **The very rule you use to judge theories is itself an assumption that can't be tested.** If nature is simple because your rule says so, the reasoning goes in a circle. If it's because the predictions came true, then the credit belongs to the predictions, as Darwin just said, and simplicity is only borrowing their light. I'm not saying the razor is useless. I'm saying it's a handy knife; don't set it on an altar.",
+   "vernacular": null,
+   "vernacular_en": null,
+   "glossary": {},
+   "glossary_en": {},
+   "reactions": {
+    "强烈赞同": [
+     "laozi"
+    ],
+    "轻微赞同": [
+     "darwin",
+     "gazzaniga",
+     "hayek"
+    ],
+    "中立": [
+     "einstein"
+    ],
+    "强烈反对": [
+     "newton"
+    ]
+   }
+  },
+  {
+   "id": "p14",
+   "round": 2,
+   "thinker": "laozi",
+   "reply_to": null,
+   "text": "诸君争简繁，吾观其病在一处：不能忍『不知』。**知不知，上；不知知，病。**事未明时，答之曰『尚不知』，此最简之说也，而人多不能受，宁取一径以自安。阴谋之说，非因其简而信之，因其能息人之惶也。夫惶而求解，解而不问，径于是乎成。",
+   "text_en": "You all argue over simple and complex, but I see the sickness in one place: you cannot bear 'not knowing.' **To know that you do not know is highest; to not know yet think you know is sickness.** When a matter is still unclear, to answer 'I don't know yet' is the simplest account of all, yet most people cannot accept it and would rather take a byway to settle themselves. Conspiracy stories are believed not because they are simple, but because they quiet people's unease. Uneasy, they seek an answer; answered, they stop asking. That is how a byway gets made.",
+   "vernacular": "诸位争论简单和复杂，我看毛病都出在一处：受不了『不知道』。**知道自己不知道，是最高明的；不知道却以为自己知道，是病。**事情还没弄清楚时，回答『还不知道』，才是最简单的说法，可大多数人受不了，宁可抄一条小路好让自己安心。阴谋论被人相信，不是因为它简单，而是因为它能平息人的惶恐。惶恐了就找解释，有了解释就不再追问，小路就是这么走出来的。",
+   "vernacular_en": "",
+   "glossary": {
+    "知不知，上；不知知，病": "knowing you do not know is highest（知不知，上；不知知，病）：《道德经》第七十一章，知道自己不知道最高明，不知道却自以为知道是毛病。"
+   },
+   "glossary_en": {
+    "To know that you do not know is highest": "From Daodejing ch. 71: knowing the limits of your knowledge is the best state; claiming knowledge you lack is a sickness."
+   },
+   "reactions": {
+    "强烈赞同": [
+     "nagarjuna"
+    ],
+    "轻微赞同": [
+     "gazzaniga",
+     "hayek",
+     "darwin"
+    ],
+    "中立": [
+     "einstein"
+    ],
+    "疑惑": [
+     "newton"
+    ]
+   }
+  },
+  {
+   "id": "p15",
+   "round": 3,
+   "thinker": "newton",
+   "reply_to": null,
+   "text": "龙树问我规则从何而来，我承认，它是一条方法，不是一条我证过的定理。但方法能被检验好坏：三百年来，用它的人比不用的人错得少。给普通人的做法是：**遇到两种解释，把各自需要的假设逐条写下来，数一数，再看哪一个还能预言一件你尚未看到的事。**能预言的那个，再简单也值得信；只会解释过去的那个，再优美也先放着。",
+   "text_en": "Nāgārjuna asks where my rule comes from, and I grant it: it is a method, not a theorem I have proved. But a method can be tested for how well it works, and for three hundred years those who used it have erred less than those who didn't. For ordinary people, the practice is this: **when you face two explanations, write down every assumption each one needs, count them, and then see which one can still predict something you haven't seen yet.** The one that predicts deserves trust however simple it is; the one that only explains the past should wait, however elegant.",
+   "vernacular": null,
+   "vernacular_en": null,
+   "glossary": {},
+   "glossary_en": {},
+   "reactions": {
+    "强烈赞同": [
+     "darwin"
+    ],
+    "轻微赞同": [
+     "einstein",
+     "gazzaniga"
+    ],
+    "中立": [
+     "hayek",
+     "laozi"
+    ],
+    "轻微反对": [
+     "nagarjuna"
+    ]
+   }
+  },
+  {
+   "id": "p16",
+   "round": 3,
+   "thinker": "einstein",
+   "reply_to": "p11",
+   "text": "哈耶克说服了我一半：会读理论的对象，确实不像气体。但我仍然认为，追求简单是科学的命脉，只要守住后半句——**不能丢掉一个事实。**我对量子的错，正是爱一个漂亮的答案爱到不愿看那几个难看的实验。所以我的建议是：当你特别喜欢某个解释时，专门去找它解释不了的那一个事实，写在它旁边。那张小纸条，比你的喜欢更诚实。",
+   "text_en": "Hayek has half convinced me: objects that can read your theory are not like a gas. But I still hold that the pursuit of simplicity is the lifeblood of science, provided you keep the second half: **don't throw away a single fact.** My mistake about quantum theory was loving a beautiful answer so much that I didn't want to look at a few ugly experiments. So my advice is this: when you especially like an explanation, go looking for the one fact it can't explain, and write it down next to it. That little note is more honest than your liking.",
+   "vernacular": null,
+   "vernacular_en": null,
+   "glossary": {},
+   "glossary_en": {},
+   "reactions": {
+    "强烈赞同": [
+     "newton"
+    ],
+    "轻微赞同": [
+     "gazzaniga",
+     "darwin",
+     "hayek"
+    ],
+    "中立": [
+     "nagarjuna"
+    ],
+    "疑惑": [
+     "laozi"
+    ]
+   }
+  },
+  {
+   "id": "p17",
+   "round": 3,
+   "thinker": "darwin",
+   "reply_to": null,
+   "text": "我的结论：**在活的东西和有历史的东西里，期待机制简单、结果复杂。**身体、家庭、一家公司，都是层层将就出来的。所以若有人说『你所有的病都来自糖』『孩子的问题全怪手机』，先别急着点头：单一原因的说法在生物里很少站得住。可做的一件事是问自己：如果这个说法错了，我会看到什么？然后留意一段时间，像我攒标本那样，攒几条反例再下结论。",
+   "text_en": "My conclusion: **in living things and in anything with a history, expect a simple mechanism and complicated results.** Bodies, families and companies are all built up from layer upon layer of making do. So when someone says 'all your illnesses come from sugar' or 'your child's problems are all the phone's fault', don't nod right away: single-cause claims rarely hold up in biology. One thing you can do is ask yourself: if this claim were wrong, what would I see? Then keep watch for a while and, the way I collected specimens, gather a few counterexamples before you decide.",
+   "vernacular": null,
+   "vernacular_en": null,
+   "glossary": {},
+   "glossary_en": {},
+   "reactions": {
+    "强烈赞同": [
+     "hayek"
+    ],
+    "轻微赞同": [
+     "gazzaniga",
+     "newton",
+     "nagarjuna"
+    ],
+    "中立": [
+     "einstein",
+     "laozi"
+    ]
+   }
+  },
+  {
+   "id": "p18",
+   "round": 3,
+   "thinker": "hayek",
+   "reply_to": "p08",
+   "text": "牛顿逐条数假设的办法，我完全赞成，再补一条专用于社会的。**遇到坏结果，先问：如果没有任何人想要它，它能不能自己出现？**房租涨、堵车、某行业突然裁员，往往能。若能，就别急着找坏人；若真找不出自发的路径，再去查有没有人操纵——真实的密谋也存在，烟草业隐瞒致癌证据就是。顺序别反：先排除自发秩序，再谈阴谋。",
+   "text_en": "I fully endorse Newton's method of counting assumptions, and I'd add one meant for society. **When something bad happens, first ask: could it have come about even if nobody wanted it?** Rising rents, traffic jams, sudden layoffs across an industry often can. If so, don't rush to find a villain. If you truly can't find a spontaneous route, then look into whether someone manipulated it; real conspiracies exist, like the tobacco industry hiding evidence that smoking causes cancer. Just keep the order: rule out spontaneous order first, then talk about conspiracy.",
+   "vernacular": null,
+   "vernacular_en": null,
+   "glossary": {},
+   "glossary_en": {},
+   "reactions": {
+    "强烈赞同": [
+     "darwin",
+     "newton"
+    ],
+    "轻微赞同": [
+     "gazzaniga",
+     "laozi"
+    ],
+    "中立": [
+     "einstein"
+    ],
+    "疑惑": [
+     "nagarjuna"
+    ]
+   }
+  },
+  {
+   "id": "p19",
+   "round": 3,
+   "thinker": "laozi",
+   "reply_to": null,
+   "text": "简与繁，皆名也。吾所谓简，非少说几句，乃少执几分。**容得下『不知』，方容得下真。**日用之间：闻一说而心大快者，且置三日；三日后仍见其然，乃可信之。言多者必有所遗，言少而断者必有所藏。为道日损，损其急于定论之心，而非损其所见。",
+   "text_en": "Simple and complex are both just names. What I call simple is not saying fewer words, but clinging a little less. **Only when you can make room for 'not knowing' can you make room for the truth.** In daily life: when you hear an account that delights your mind, set it aside for three days; if after three days it still seems so, then you may believe it. Those who say much will leave something out; those who say little and pronounce firmly are hiding something. In the Way one loses daily: lose the heart that rushes to a verdict, not what you have seen.",
+   "vernacular": "简单和复杂，都只是名称。我说的简单，不是少说几句话，而是少执着几分。**容得下『不知道』，才容得下真相。**日常里可以这样：听到一个说法让你心里特别痛快，先放三天；三天后仍然觉得对，再相信它。话说得多的人一定有遗漏，话说得少又斩钉截铁的人一定有隐藏。求道是每天减一点，减掉的是急着下结论的心，而不是你看到的事实。",
+   "vernacular_en": "",
+   "glossary": {
+    "为道日损": "in the Way one loses daily（为道日损）：《道德经》第四十八章，求道是每天减去成见与执念，与『为学日益』相对。"
+   },
+   "glossary_en": {
+    "In the Way one loses daily": "From Daodejing ch. 48: pursuing the Way means shedding preconceptions and attachments day by day, in contrast to learning, which adds daily."
+   },
+   "reactions": {
+    "强烈赞同": [
+     "nagarjuna"
+    ],
+    "轻微赞同": [
+     "gazzaniga",
+     "einstein"
+    ],
+    "中立": [
+     "darwin",
+     "hayek"
+    ],
+    "疑惑": [
+     "newton"
+    ]
+   }
+  },
+  {
+   "id": "p20",
+   "round": 3,
+   "thinker": "nagarjuna",
+   "reply_to": "p12",
+   "text": "达尔文把简单降为平局时的裁判，我接受这个位置。**简单是描述的性质，不是世界的性质**：同一件事，换一套词汇，繁简就会颠倒。所以它在世俗谛里有用——帮你挑一个先用着的说法，可别把它当成究竟。日常练习只有一条：每当一个解释让你觉得『终于想通了，不用再问了』，就在那一刻再多问一个问题。它若经得起这一问，就留下。",
+   "text_en": "Darwin demotes simplicity to a referee for ties, and I accept that place for it. **Simplicity is a property of descriptions, not of the world**: describe the same thing in a different vocabulary and simple and complex can swap places. So it is useful at the level of conventional truth, helping you pick an account to work with for now, but don't take it as ultimate. The daily practice is just one: whenever an explanation makes you feel 'finally, I get it, no need to ask further', ask one more question at that very moment. If it survives that question, keep it.",
+   "vernacular": null,
+   "vernacular_en": null,
+   "glossary": {
+    "世俗谛": "conventional truth（世俗谛）：中观二谛之一，指日常语言与约定层面成立的真，可用以行事，但不等于终极实相。"
+   },
+   "glossary_en": {
+    "conventional truth": "One of Madhyamaka's two truths: what holds at the level of everyday language and convention, usable for acting in the world but not the same as ultimate reality."
+   },
+   "reactions": {
+    "强烈赞同": [
+     "laozi"
+    ],
+    "轻微赞同": [
+     "darwin",
+     "einstein",
+     "gazzaniga"
+    ],
+    "中立": [
+     "hayek"
+    ],
+    "轻微反对": [
+     "newton"
+    ]
+   }
+  },
+  {
+   "id": "p21",
+   "round": 3,
+   "thinker": "gazzaniga",
+   "reply_to": null,
+   "text": "我得替解释器说句公道话：没有它，我们连早饭都决定不了。**简单的故事是用来行动的，不是用来相信的。**麻烦出在我们把『用着顺手』当成『事情就是这样』。三个小办法：一，重大判断别在当下定，睡一觉，解释器的第一稿最顺也最草；二，把理由讲给一个不同意你的人听；三，事先写下『看到什么我就改主意』。写不出来，说明你信的是感觉，不是证据。",
+   "text_en": "I have to put in a fair word for the interpreter: without it we couldn't even decide on breakfast. **Simple stories are for acting on, not for believing.** The trouble starts when we take 'handy to use' for 'how things really are'. Three small methods. One, don't settle big judgments on the spot; sleep on them, because the interpreter's first draft is the smoothest and the sloppiest. Two, explain your reasoning to someone who disagrees with you. Three, write down in advance 'if I see this, I'll change my mind.' If you can't write it, what you believe is a feeling, not evidence.",
+   "vernacular": null,
+   "vernacular_en": null,
+   "glossary": {},
+   "glossary_en": {},
+   "reactions": {
+    "强烈赞同": [
+     "einstein"
+    ],
+    "轻微赞同": [
+     "newton",
+     "hayek",
+     "darwin",
+     "nagarjuna"
+    ],
+    "中立": [
+     "laozi"
+    ]
+   }
+  }
+ ],
+ "summaries": [
+  {
+   "ai": "claude",
+   "engine": "Opus 5.5 · 订阅(原生)",
+   "engine_en": "Opus 5.5 · subscription (native)",
+   "summary": "七个人吵到最后，几乎都退到同一条线上：**简单不是真的证据，顶多是证据打平时的裁判。**牛顿、爱因斯坦、达尔文都把最后的判决交给预言与观测；加扎尼加和老子则补上一层，『说得通』的感觉是大脑造的，常常只是让惶恐平息。分歧在于简单该被信到几分：牛顿与爱因斯坦认为它是科学的命脉，只要不丢事实；哈耶克认为在会对理论作出反应的社会里，简单本身就是承诺过头；龙树更进一步，说繁简只是描述的性质，换一套词就会颠倒。",
+   "insight": "医学里早有一对现成的格言，正好补上全场没分清的一点。学医的人先学『听到马蹄声，先想马，别想斑马』，这是剃刀；后来又学希卡姆格言：『病人想得几种病，就能得几种病。』年轻人发烧咳嗽，多半一个原因；八十岁老人同样症状，常是三种毛病叠在一起。**『最简单』和『最常见』是两回事**：剃刀省的是原因的个数，基础概率看的是哪种情况更常发生。年纪越大、系统越老，越该准备接受不止一个原因。",
+   "advice": "① 下次和家人争『到底怪谁』，照牛顿和哈耶克的办法，在纸上把每种说法需要的假设写出来，再加一问：如果没人故意，它能不能自己发生？② 碰到让你特别痛快的单一原因说法（『全是糖的错』），照老子说的先放三天，同时照爱因斯坦，找一个它解释不了的事实。③ 照顾老人或慢性病时，**别为找到一个原因就停下**，问医生一句：还有没有别的因素叠在一起？比如新加的药、最近睡得差、吃得少，记下来一并带去复诊。",
+   "summary_en": "By the end, almost all seven had retreated to the same line: **simplicity is not evidence of truth; at most it referees a tie between pieces of evidence.** Newton, Einstein and Darwin all hand the final verdict to prediction and observation, and Gazzaniga and Laozi add another layer: the feeling that something 'makes sense' is made by the brain, and often it only calms our unease. The disagreement is over how far to trust simplicity. Newton and Einstein call it the lifeblood of science as long as no fact is thrown away. Hayek holds that in a society that reacts to theories, simplicity itself promises too much. Nāgārjuna goes further and says simple and complex are properties of descriptions, which flip when you change vocabulary.",
+   "insight_en": "Medicine already has a ready-made pair of maxims that fills in a distinction the debate never quite drew. Medical students first learn 'when you hear hoofbeats, think horses, not zebras', which is the razor. Later they learn Hickam's dictum: 'patients can have as many diseases as they damn well please.' A young person with fever and cough usually has one cause; an eighty-year-old with the same symptoms often has three problems stacked together. **'Simplest' and 'most common' are not the same thing**: the razor economises on the number of causes, while base rates ask which situation happens more often. The older the person or the system, the more ready you should be to accept more than one cause.",
+   "advice_en": "① The next time your family argues over who is to blame, follow Newton and Hayek: write down on paper the assumptions each version needs, and add one question: could this have happened on its own, without anyone intending it? ② When a single-cause claim feels especially satisfying ('it's all sugar's fault'), do as Laozi says and set it aside for three days, and as Einstein says, find one fact it can't explain. ③ When caring for an elderly parent or managing a chronic illness, **don't stop just because you've found one cause**; ask the doctor whether other factors might be stacked on top of it, such as a newly added medication, poor sleep lately or eating less, and write them down to bring to the next appointment."
+  },
+  {
+   "ai": "gpt",
+   "engine": "openai · gpt-5.6-sol · high(真实API)",
+   "engine_en": "openai · gpt-5.6-sol · high (live API)",
+   "summary": "解释不能因“听起来顺”就获胜：它必须保留相关事实、公开隐藏假设、接受反例，并最好能预测尚未观察到的结果。**简单最可靠的位置，是证据相近时的筛选器，而不是凌驾证据的真理印章。**真正的分歧在于，简单究竟反映自然本身，还是只反映人的语言与方法；以及物理中的压缩规律，能否迁移到会学习、会反应且充满历史偶然性的生命与社会系统。平衡来看，简单解释通常更易检验、泛化和行动，但“更可能正确”必须附带条件：比较口径一致、经验表现相当、隐藏成本已经算入。",
+   "insight": "“最简单”还缺一个常被忽略的限定：为了什么任务而简单。同一份交通数据，用来决定是否提前出门，只需拥堵概率；用来决定怎样改造路网，就必须包含诱发需求、公共交通和居民迁移。更复杂不必然更真，它可能只是在拟合噪声；更简单也不必然更好，它可能漏掉代价最大的风险。**解释应简化到足以支持当前判断，而不是简化到自称揭示了世界的全部本体。**对普通人而言，先明确决定、期限和误判代价，往往比争论哪个故事“本质上更简单”更有用。",
+   "advice": "本周可挑一个真实判断，做一张三栏表。第一栏写清要做的决定、时间范围，以及最怕哪种误判；第二栏列出两三个候选解释，把每个解释依赖的显性假设和隐含配合条件都写出；第三栏为每个解释写下两个未来可观察的预测，以及一个会让你改主意的结果。随后先采用能覆盖关键事实的最小模型，标注置信度，并设定复查日期。高风险、不可逆的决定则主动增加证据和专业复核。**不要问“哪个故事最顺”，要问“哪个模型以最少承诺，经受了最有区分力的检验”。**",
+   "summary_en": "An explanation does not win merely because it feels smooth. It must preserve the relevant facts, expose its hidden assumptions, remain vulnerable to counterevidence, and ideally predict something not yet observed. **Simplicity is safest as a tie-breaker between comparably successful explanations, not as a stamp of truth that overrides evidence.** The central disagreement is whether simplicity reflects the structure of nature itself or merely the structure of our language and methods. A related divide concerns whether the compressed laws found in physics can carry over to biological and social systems shaped by history, learning, and reactions to the theories applied to them. The balanced conclusion is that simpler explanations are often easier to test, generalize, and act on. But “more likely to be right” requires qualifications: the alternatives must be described on comparable terms, perform similarly against evidence, and include rather than conceal their auxiliary assumptions and practical costs.",
+   "insight_en": "The word “simple” is incomplete until we ask: simple for what task? To decide whether to leave home early, a probability of congestion may be enough. To redesign a transport network, a model may need induced demand, public transit, land use, and migration. Extra complexity is not automatically closer to truth; it may merely fit noise. Yet a simpler model is not automatically better either, because it may omit the risk that matters most. **An explanation should be simplified enough to support the decision at hand, not simplified until it pretends to reveal the whole nature of reality.** This reframes the issue in practical terms. Before comparing explanations, specify the decision, the time horizon, and the cost of different errors. A rough model may be appropriate for a reversible, low-stakes choice, while diagnosis, policy, or other irreversible decisions demand more detail, stronger evidence, and wider uncertainty bounds.",
+   "advice_en": "This week, choose one real judgment and make a three-column worksheet. First, state the decision you actually face, its time horizon, and which kind of mistake would be most costly. Second, list two or three candidate explanations, including both their explicit assumptions and the background conditions they quietly require. Third, give each explanation two observable predictions and one result that would make you revise or reject it. Then act using the smallest model that still covers the facts that matter, record your confidence level, and schedule a date to review the outcome. For high-stakes or irreversible choices, deliberately add evidence, seek domain expertise, and ask someone who disagrees with you to inspect the assumptions. **Do not ask which story feels most natural; ask which model makes the fewest commitments while surviving the most discriminating tests.** This turns simplicity from an intuition into a documented, revisable procedure."
+  },
+  {
+   "ai": "gemini",
+   "engine": "google · gemini-4-argon · high(真实API)",
+   "engine_en": "google · gemini-4-argon · high (live API)",
+   "summary": "**简单从来不是真理的通行证，它只是证据打平手时的裁判；而直觉里“最顺畅的故事”，往往藏着最多的隐性假设。**七位智者共同剥去了奥卡姆剃刀的神圣外衣：从达尔文的标本证据、牛顿拆解阴谋论的隐藏前提，到加扎尼加与老子揭示“大脑为求心安而强行编故事”，各方皆认同“可验证的预测力与事实”永远优先于“形式极简”。真正的交锋在于简单究竟存在于何处：牛顿与爱因斯坦相信自然底层或统计规律本就极简；达尔文与哈耶克则在生命与社会领域划出红线，指出简单机制一旦叠加历史演化或会博弈的活人，结果必然一团乱麻；龙树则最为彻底——简单根本不是世界的属性，只是人类命名与记账的习惯。",
+   "insight": "信息论与机器学习其实已为龙树对牛顿的诘问给出了数学解：**偏爱简单，并不需要假设“宇宙天生爱极简”，它是防止“过拟合”的数学必然。**当一个复杂解释把过去所有巧合都严丝合缝地圆上时，它往往是把随机噪音也当成规律背了下来，一做新预测就会彻底失灵。计算科学中的“最小描述长度（MDL）”原则指出，好解释是“规则本身的长度”加上“为异常事实打补丁的长度”之和最小。这恰好把全场的争论缝合在一处：阴谋论表面只有一句话，但为掩盖证据漏洞打的补丁冗长无比；而演化论与自发秩序虽结果繁复，底层生成代码却极度紧凑。",
+   "advice": "本周遇到棘手问题或热点争议时，不妨用三步给大脑“去伪存真”：第一，做一次“补丁盘点”——写下你对某件糟心事的核心解释，再按牛顿的办法列出“要让它成立，得默认多少巧合或打多少补丁”，**如果补丁比主句还长，立刻放弃该判断。**第二，画一张“双栏校验表”——左栏用哈耶克之问，推演一条“没人故意操纵也会自然走到这一步”的路径；右栏贴上爱因斯坦的纸条，专门写下一条你最偏爱的解释答不上来的反常事实。第三，启动“老子三日锁”——凡是让你瞬间觉得“全想通了、找到罪魁祸首了”的爽快定论，按加扎尼加的建议强制搁置72小时再拍板，练习与“尚不知”共处。",
+   "summary_en": "**Simplicity is never a free pass to truth—at best, it is a tie-breaker when the evidence is even, and the brain's \"smoothest story\" usually hides the most unstated assumptions.** All seven thinkers strip Occam's Razor of its divine aura: from Darwin's hard-won specimens and Newton's unpacking of conspiracy premises, to Gazzaniga and Laozi exposing how our minds fabricate neat tales just to soothe anxiety, everyone agrees that empirical predictive power trumps formal elegance. The real clash is over where simplicity actually resides: Newton and Einstein trust that nature’s foundational or statistical laws are inherently parsimonious; Darwin and Hayek draw a hard line at living and social systems, showing how simple rules interacting with history or self-aware humans inevitably breed messy complexity; while Nagarjuna goes furthest—simplicity isn't a property of the world at all, just a bookkeeping habit of human language.",
+   "insight_en": "Information theory and machine learning offer a mathematical answer to Nagarjuna's critique of Newton: **favoring simplicity doesn't require assuming nature is frugal; it is a mathematical necessity to prevent \"overfitting.\"** When a convoluted explanation accounts for every past coincidence perfectly, it has usually just memorized random noise as if it were signal, and will fail miserably at predicting tomorrow. In computer science, the Minimum Description Length (MDL) principle states that the best explanation minimizes the sum of \"the length of the rule itself\" plus \"the length of the patches needed for exceptions.\" This neatly stitches the whole debate together: a conspiracy theory looks like a one-line rule, but requires an endlessly long list of patches to explain away missing evidence; conversely, evolution and spontaneous order produce tangled outcomes, yet run on extraordinarily compact generative code.",
+   "advice_en": "To put these philosophical tools and information theory to work this week, try three concrete habits. First, run a \"patch audit\": when judging a frustrating situation, write down your core explanation, then follow Newton's lead by listing every hidden coincidence required to keep it afloat—**if the patches are longer than the main claim, scrap the conclusion immediately.** Second, use a \"two-column stress test\": for any social controversy or workplace shift, use the left column for Hayek’s question, sketching how the bad outcome could emerge naturally without anyone intending it; in the right column, apply Einstein’s sticky note by jotting down one stubborn fact your favorite theory cannot explain. Third, enforce Laozi’s \"three-day lock\": whenever an explanation gives you that instant rush of \"everything makes sense now,\" follow Gazzaniga’s advice and sleep on it for 72 hours before acting, leaving room for \"I don't know yet.\""
+  }
+ ],
+ "hooks": [
+  {
+   "from": "claude",
+   "text": "**马还是斑马**：剃刀说找一个原因，希卡姆格言说病人可以同时得几种病。什么时候该信一个原因，什么时候该准备接受好几个？",
+   "text_en": "**Horses or zebras**: the razor says look for one cause; Hickam's dictum says a patient can have several diseases at once. When should you trust a single cause, and when should you expect several?",
+   "answer": {
+    "lead": "关键不在简不简单，而在**这个系统有多老、多复杂、出过多少次问题**。下面是一张粗略的分流表。",
+    "table": {
+     "head": [
+      "情境",
+      "先假设",
+      "为什么"
+     ],
+     "rows": [
+      [
+       "年轻、健康的人突然出一个症状",
+       "一个原因",
+       "身体底子好，几种病同时出现的概率低"
+      ],
+      [
+       "老人或慢性病患者，症状多且杂",
+       "几个原因叠加",
+       "多种慢性问题本来就并存，药物之间也会互相作用"
+      ],
+      [
+       "新买的电器、新装的软件出故障",
+       "一个原因",
+       "系统新、部件少，常是单点失效"
+      ],
+      [
+       "用了多年的房子、老系统、老公司出问题",
+       "几个原因叠加",
+       "层层修补过，旧问题和新问题会互相放大"
+      ],
+      [
+       "一个人的成败、一段关系的结局",
+       "几个原因叠加",
+       "有历史的事，几乎从不只有一条线"
+      ]
+     ]
+    },
+    "tail": "两条原则：① **先找最常见的那个原因，但找到后别马上停**，问一句还有没有别的；② 一个原因解释不了全部症状时，宁可接受两个原因，也别硬编一个牵强的总原因。"
+   },
+   "answer_en": {
+    "lead": "What matters is not how simple the explanation is, but **how old and complex the system is and how often it has had problems before**. Here is a rough triage table.",
+    "table": {
+     "head": [
+      "Situation",
+      "Assume first",
+      "Why"
+     ],
+     "rows": [
+      [
+       "A young, healthy person suddenly develops one symptom",
+       "One cause",
+       "A sound body makes several illnesses at once unlikely"
+      ],
+      [
+       "An elderly or chronically ill person with many mixed symptoms",
+       "Several causes stacked",
+       "Multiple chronic problems already coexist, and medications interact"
+      ],
+      [
+       "A newly bought appliance or newly installed software fails",
+       "One cause",
+       "The system is new with few parts, so it is usually a single point of failure"
+      ],
+      [
+       "A house, system or company that has been running for years has problems",
+       "Several causes stacked",
+       "It has been patched layer by layer, and old and new problems amplify each other"
+      ],
+      [
+       "A person's success or failure, the end of a relationship",
+       "Several causes stacked",
+       "Things with a history almost never come down to one thread"
+      ]
+     ]
+    },
+    "tail": "Two principles: ① **look for the most common cause first, but don't stop as soon as you find it**; ask whether there is anything else; ② when one cause can't explain all the symptoms, accept two causes rather than inventing a far-fetched master cause."
+   }
+  },
+  {
+   "from": "gpt",
+   "text": "**为了什么而简单**：决定要不要早出门，一个拥堵概率就够；要改造路网，就得算进诱发需求和迁移。解释该简化到哪一步，取决于手头的决定和误判的代价吗？",
+   "text_en": "**Simple for what?** To decide whether to leave early, a chance of congestion is enough; to redesign a road network, you need induced demand and migration too. Does how far an explanation should be simplified depend on the decision at hand and the cost of getting it wrong?"
+  },
+  {
+   "from": "gemini",
+   "text": "**数一数补丁有多长**：最小描述长度把规则本身和为反常事实打的补丁一起算。阴谋论一句话说完、补丁无穷；演化论结果繁复、规则紧凑。这把尺子普通人用得上吗？",
+   "text_en": "**Count how long the patches are**: minimum description length adds the rule itself to the patches needed for anomalies. A conspiracy theory fits in one line but needs endless patches; evolution has tangled results but compact rules. Can ordinary people use this ruler?"
+  },
+  {
+   "from": "claude",
+   "text": "**好讲的先传开**：假新闻比真新闻传得更快更远。即使每个人都谨慎用剃刀，信息环境也在替我们挑最好复述的版本。",
+   "text_en": "**What's easy to tell spreads first**: false news travels faster and farther than true news. Even if everyone uses the razor carefully, the information environment is picking the most retellable version for us."
+  },
+  {
+   "from": "hayek",
+   "text": "**先排除没人想要的结果**：真实的密谋存在，自发的坏结果也存在。怎么分辨一件坏事是有人操纵，还是千百万人各自行动的副产品？",
+   "text_en": "**First rule out the outcome nobody wanted**: real conspiracies exist, and so do bad outcomes that arise spontaneously. How do you tell whether something bad was manipulated, or was a by-product of millions of people acting on their own?"
+  },
+  {
+   "from": "laozi",
+   "text": "**『还不知道』也是答案**：人宁可抓一个错的解释，也受不了悬而未决。能不能练出一种安于『尚不知』的能力？",
+   "text_en": "**'I don't know yet' is also an answer**: people would rather grab a wrong explanation than bear leaving things unresolved. Can the ability to rest in 'not knowing yet' be trained?"
+  }
+ ]
+}

@@ -12,17 +12,6 @@
       "brief": "选角方向：休谟（承诺是人为之德）、康德（守诺是完全义务）、尼采（人是能许诺的动物）、克尔凯郭尔（伦理阶段的婚姻与重复）、阿伦特（宽恕与许诺是行动的两种补救）、孔子（言必信，行必果，硁硁然小人哉）、孟子（大人者言不必信）、佛陀（无常与誓愿）、一位行为经济学家（事前承诺装置、塞勒）。与已辩『忠诚该不该被考验』『该为过去的选择后悔吗』区分：焦点是自我变化后承诺的约束力。"
     },
     {
-      "id": "humor-wisdom-or-escape",
-      "votes": 0,
-      "q": "幽默是智慧，还是逃避？",
-      "q_en": "Is humour wisdom, or a way out?",
-      "note": "一句玩笑能化解尴尬、看穿荒谬，也能把该面对的事一笑带过。会笑的人更通透，还是更会躲？",
-      "note_en": "A joke can defuse awkwardness and expose absurdity, or laugh off what ought to be faced. Do people who laugh easily see more clearly, or just hide better?",
-      "cat": "self",
-      "brief": "选角方向：庄子（寓言与戏谑）、苏轼（贬谪中的诙谐）、弗洛伊德（《诙谐及其与潜意识的关系》）、王尔德、第欧根尼、鲁迅（讽刺）、克尔凯郭尔（反讽）、加缪；脑科学可请拉马钱德兰（笑的『虚惊』理论）或邓巴（笑与群体纽带）。张力：解脱 vs 回避、讽刺的锋芒 vs 犬儒、玩笑的边界。",
-      "brief_en": "Casting ideas: Zhuangzi, Su Shi, Freud (Jokes and Their Relation to the Unconscious), Wilde, Diogenes, Lu Xun, Kierkegaard (irony), Camus; for brain science, Ramachandran (laughter as a false alarm) or Dunbar (laughter and social bonding). Tensions: release vs avoidance, satire's edge vs cynicism, where a joke's limits lie."
-    },
-    {
       "id": "wanting-nothing",
       "votes": 0,
       "q": "什么都不想要，是看开了还是累坏了？",
@@ -41,6 +30,17 @@
       "note_en": "A colleague is being frozen out, someone spreads a rumour in the group chat, everyone is reposting about a public event, and you say nothing. Is that prudence and restraint, or tacit consent? When is silence a right, and when does it become complicity?",
       "cat": "ethics",
       "brief": "选角方向：阿伦特（平庸之恶、旁观）、马丁·路德·金（好人的沉默）、维特根斯坦（不可说的应沉默）、庄子/老子（不言之教）、孔子（讷于言）、哈贝马斯（公共领域）、戈夫曼（场面维持）、费斯廷格或社会心理学的旁观者效应、甘地、鲁迅（沉默与呐喊）。与已辩『谁还愿意对你说真话』区分：焦点是不说话本身的道德分量。"
+    },
+    {
+      "id": "cancelled-for-one-line",
+      "votes": 0,
+      "q": "说错一句话，该被除名吗？",
+      "q_en": "Should one wrong remark get you cast out?",
+      "note": "一条旧帖、一个过火的玩笑被翻出来，有人丢了工作、被全网围攻。这是让有分量的话付出代价，还是没有赦免、不容改过的公开审判？",
+      "note_en": "An old post or an ill-judged joke resurfaces, and someone loses their job and is piled on by the whole internet. Is this making words carry weight, or a public trial with no pardon and no room to change?",
+      "cat": "ethics",
+      "brief": "选角方向：王尔德（一句妙语成了罪证）、穆勒式言论自由可由伯林代位、阿伦特（宽恕与许诺）、戈夫曼（污名）、涂尔干（惩罚是群体在重申规范）、福柯（规训与公开惩罚）、孔子（过而能改）、佛陀（忏悔与业）、韩炳哲（透明社会）、社会心理学：道德愤怒在网络上的放大（Crockett）。与已辩『该不该原谅伤害过你的人』『惩罚坏人是为公道还是解气』区分：焦点是公共舆论对言论的集体惩罚与时效。",
+      "brief_en": "Casting ideas: Wilde (a quip used as evidence), Berlin on liberty, Arendt (forgiveness and promise), Goffman (stigma), Durkheim (punishment as a group reaffirming norms), Foucault (discipline and public punishment), Confucius (correcting one's faults), the Buddha (confession and karma), Byung-Chul Han (transparency society), and moral outrage amplified online (Crockett). Distinct from the debated 'forgive those who hurt you' and 'punishment: justice or catharsis': the focus is collective public punishment of speech, and whether it should ever expire."
     }
   ],
   "debated": [
@@ -1380,6 +1380,13 @@
       "q_en": "When your body is your living, what happens as you age?",
       "date": "2026-11-30",
       "cat": "life"
+    },
+    {
+      "id": "humor-wisdom-or-escape",
+      "q": "幽默是智慧，还是逃避？",
+      "q_en": "Is humour wisdom, or a way out?",
+      "date": "2026-12-01",
+      "cat": "self"
     }
   ]
 }

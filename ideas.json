@@ -2,16 +2,6 @@
   "_comment": "议题投票数据。candidates=未辩候选(供投票)，debated=已辩(链到辩论)。投票免 GitHub 登录，存于自建后端(Cloudflare Worker + D1，见 ~/Desktop/cissy0802.github.io/engage-backend/)：每候选一个 poll，key='topic:'+id，choice up/down，净票=👍−👎。votes 字段由 routine 每次跑 `python3 refresh_votes.py`(读后端 /votes-net) 回写；页面 ideas.js 也会实时拉取覆盖显示。观众自提议题在评论 page='thinker-open-questions'，各候选下讨论 page='topic:'+id——routine 读这些把好提案提炼成新 candidates。新候选加进 candidates 即可。",
   "candidates": [
     {
-      "id": "promises-after-change",
-      "votes": 0,
-      "q": "人变了，当初的诺言还算数吗？",
-      "q_en": "If you've changed, do your old promises still count?",
-      "note": "婚誓、对父母的承诺、年轻时立下的志愿，都是过去的自己替现在的自己签的字。人变了，是该守住信用，还是承认那个许诺的人已经不在？",
-      "note_en": "Wedding vows, promises to parents, the goals you swore to in your twenties: all were signed by a past self on behalf of the present one. If you've changed, should you keep faith, or admit the person who made the promise is gone?",
-      "cat": "ethics",
-      "brief": "选角方向：休谟（承诺是人为之德）、康德（守诺是完全义务）、尼采（人是能许诺的动物）、克尔凯郭尔（伦理阶段的婚姻与重复）、阿伦特（宽恕与许诺是行动的两种补救）、孔子（言必信，行必果，硁硁然小人哉）、孟子（大人者言不必信）、佛陀（无常与誓愿）、一位行为经济学家（事前承诺装置、塞勒）。与已辩『忠诚该不该被考验』『该为过去的选择后悔吗』区分：焦点是自我变化后承诺的约束力。"
-    },
-    {
       "id": "wanting-nothing",
       "votes": 0,
       "q": "什么都不想要，是看开了还是累坏了？",
@@ -1387,6 +1377,13 @@
       "q_en": "Is humour wisdom, or a way out?",
       "date": "2026-12-01",
       "cat": "self"
+    },
+    {
+      "id": "promises-after-change",
+      "q": "人变了，当初的诺言还算数吗？",
+      "q_en": "If you've changed, do your old promises still count?",
+      "date": "2026-12-02",
+      "cat": "ethics"
     }
   ]
 }

@@ -2,16 +2,6 @@
   "_comment": "议题投票数据。candidates=未辩候选(供投票)，debated=已辩(链到辩论)。投票免 GitHub 登录，存于自建后端(Cloudflare Worker + D1，见 ~/Desktop/cissy0802.github.io/engage-backend/)：每候选一个 poll，key='topic:'+id，choice up/down，净票=👍−👎。votes 字段由 routine 每次跑 `python3 refresh_votes.py`(读后端 /votes-net) 回写；页面 ideas.js 也会实时拉取覆盖显示。观众自提议题在评论 page='thinker-open-questions'，各候选下讨论 page='topic:'+id——routine 读这些把好提案提炼成新 candidates。新候选加进 candidates 即可。",
   "candidates": [
     {
-      "id": "wanting-nothing",
-      "votes": 0,
-      "q": "什么都不想要，是看开了还是累坏了？",
-      "q_en": "Wanting nothing: have you let go, or burnt out?",
-      "note": "少欲常被当成修养，可过劳、慢性压力和抑郁也会让人什么都提不起劲。平静与麻木该怎么分辨？没有想要的人，该被劝『放下』还是被拉一把？",
-      "note_en": "Wanting little is often treated as a virtue, but overwork, chronic stress and depression can also leave people unable to care about anything. How do we tell calm from numbness? Should someone with no wants be told to let go, or be helped back up?",
-      "cat": "self",
-      "brief": "引子：贝里奇实验里多巴胺清空后守着食物饿死的大鼠；临床上『动机缺失』与『快感缺失』之分；佛教的舍（upekkhā）与『顽空』之辨；斯多葛的 apatheia 常被误读为冷漠。选角方向：佛教一位（铃木俊隆/慧能/龙树轮换）、萨斯或蒙克里夫（质疑把低落病理化）、马斯拉奇（倦怠）、麦克尤恩（慢性压力）、塞内卡或马可·奥勒留、韩炳哲（倦怠社会）、伦布克。与已辩『极简/少欲』区分：那是主动选择少要，这里是想要不起来。"
-    },
-    {
       "id": "silence-as-stance",
       "votes": 0,
       "q": "沉默，算不算一种表态？",
@@ -31,6 +21,15 @@
       "cat": "ethics",
       "brief": "选角方向：王尔德（一句妙语成了罪证）、穆勒式言论自由可由伯林代位、阿伦特（宽恕与许诺）、戈夫曼（污名）、涂尔干（惩罚是群体在重申规范）、福柯（规训与公开惩罚）、孔子（过而能改）、佛陀（忏悔与业）、韩炳哲（透明社会）、社会心理学：道德愤怒在网络上的放大（Crockett）。与已辩『该不该原谅伤害过你的人』『惩罚坏人是为公道还是解气』区分：焦点是公共舆论对言论的集体惩罚与时效。",
       "brief_en": "Casting ideas: Wilde (a quip used as evidence), Berlin on liberty, Arendt (forgiveness and promise), Goffman (stigma), Durkheim (punishment as a group reaffirming norms), Foucault (discipline and public punishment), Confucius (correcting one's faults), the Buddha (confession and karma), Byung-Chul Han (transparency society), and moral outrage amplified online (Crockett). Distinct from the debated 'forgive those who hurt you' and 'punishment: justice or catharsis': the focus is collective public punishment of speech, and whether it should ever expire."
+    },
+    {
+      "id": "covering-for-a-colleague",
+      "q": "同事撑不住了，该替他扛吗？",
+      "q_en": "When a colleague is going under, should you carry their load?",
+      "note": "替人分担是情义，也可能让问题被掩盖、让自己也垮掉；不替又像见死不救。替同事扛到什么程度算仗义，什么时候该把问题摆到台面上？",
+      "note_en": "Picking up the slack is loyalty, but it can also hide the problem and wear you down too; refusing feels like abandoning them. How far is covering for a colleague decent, and when should the problem be put on the table?",
+      "cat": "work",
+      "votes": 0
     }
   ],
   "debated": [
@@ -1384,6 +1383,13 @@
       "q_en": "If you've changed, do your old promises still count?",
       "date": "2026-12-02",
       "cat": "ethics"
+    },
+    {
+      "id": "wanting-nothing",
+      "q": "什么都不想要，是看开了还是累坏了？",
+      "q_en": "Wanting nothing: have you let go, or burnt out?",
+      "date": "2026-12-03",
+      "cat": "self"
     }
   ]
 }

@@ -216,6 +216,18 @@
 - [ ] 沉默，算不算一种表态？  <!--silence-as-stance-->
 - [x] 靠身体吃饭的人，老了怎么办？ — 2026-11-30  <!--when-the-body-wears-out-->
 - [ ] 说错一句话，该被除名吗？  <!--cancelled-for-one-line-->
+- [ ] 无聊，是该赶走的空虚，还是该守住的空白？  <!--is-boredom-bad-->
+- [ ] 坚持到底，还是及时止损？  <!--grit-or-quit-->
+- [ ] 兄弟姐妹长大后，还欠彼此什么？  <!--siblings-as-adults-->
+- [ ] 一辈子只爱一个人，是天性还是规矩？  <!--monogamy-nature-or-norm-->
+- [ ] 为了孩子，该维持一段不幸的婚姻吗？  <!--stay-for-the-kids-->
+- [ ] 逝者的遗愿，活人一定要照办吗？  <!--wishes-of-the-dead-->
+- [ ] 判案该讲情理，还是只认条文？  <!--mercy-in-judgment-->
+- [ ] 富豪做慈善，该被感谢还是被追问？  <!--philanthropy-gift-or-power-->
+- [ ] 世上还有真正的原创吗？  <!--is-anything-original-->
+- [ ] 科学能告诉我们『应该』怎么做吗？  <!--science-and-ought-->
+- [ ] 工资，该不该公开？  <!--pay-transparency-->
+- [ ] 公司是一个家，还是一支球队？  <!--company-as-family-->
 
 ---
 

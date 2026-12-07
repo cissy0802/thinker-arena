@@ -2,16 +2,6 @@
   "_comment": "议题投票数据。candidates=未辩候选(供投票)，debated=已辩(链到辩论)。投票免 GitHub 登录，存于自建后端(Cloudflare Worker + D1，见 ~/Desktop/cissy0802.github.io/engage-backend/)：每候选一个 poll，key='topic:'+id，choice up/down，净票=👍−👎。votes 字段由 routine 每次跑 `python3 refresh_votes.py`(读后端 /votes-net) 回写；页面 ideas.js 也会实时拉取覆盖显示。观众自提议题在评论 page='thinker-open-questions'，各候选下讨论 page='topic:'+id——routine 读这些把好提案提炼成新 candidates。新候选加进 candidates 即可。",
   "candidates": [
     {
-      "id": "silence-as-stance",
-      "votes": 0,
-      "q": "沉默，算不算一种表态？",
-      "q_en": "Is staying silent a way of taking a side?",
-      "note": "同事被排挤、群里有人造谣、公共事件人人转发，你选择不说话。这是谨慎和分寸，还是默许？什么时候沉默是权利，什么时候成了共谋？",
-      "note_en": "A colleague is being frozen out, someone spreads a rumour in the group chat, everyone is reposting about a public event, and you say nothing. Is that prudence and restraint, or tacit consent? When is silence a right, and when does it become complicity?",
-      "cat": "ethics",
-      "brief": "选角方向：阿伦特（平庸之恶、旁观）、马丁·路德·金（好人的沉默）、维特根斯坦（不可说的应沉默）、庄子/老子（不言之教）、孔子（讷于言）、哈贝马斯（公共领域）、戈夫曼（场面维持）、费斯廷格或社会心理学的旁观者效应、甘地、鲁迅（沉默与呐喊）。与已辩『谁还愿意对你说真话』区分：焦点是不说话本身的道德分量。"
-    },
-    {
       "id": "cancelled-for-one-line",
       "votes": 0,
       "q": "说错一句话，该被除名吗？",
@@ -1431,6 +1421,13 @@
       "q_en": "Is our elders' experience still worth hearing?",
       "date": "2026-12-06",
       "cat": "life"
+    },
+    {
+      "id": "silence-as-stance",
+      "q": "沉默，算不算一种表态？",
+      "q_en": "Is staying silent a way of taking a side?",
+      "date": "2026-12-07",
+      "cat": "ethics"
     }
   ]
 }

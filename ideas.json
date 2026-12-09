@@ -2,26 +2,6 @@
   "_comment": "议题投票数据。candidates=未辩候选(供投票)，debated=已辩(链到辩论)。投票免 GitHub 登录，存于自建后端(Cloudflare Worker + D1，见 ~/Desktop/cissy0802.github.io/engage-backend/)：每候选一个 poll，key='topic:'+id，choice up/down，净票=👍−👎。votes 字段由 routine 每次跑 `python3 refresh_votes.py`(读后端 /votes-net) 回写；页面 ideas.js 也会实时拉取覆盖显示。观众自提议题在评论 page='thinker-open-questions'，各候选下讨论 page='topic:'+id——routine 读这些把好提案提炼成新 candidates。新候选加进 candidates 即可。",
   "candidates": [
     {
-      "id": "wanting-nothing",
-      "votes": 0,
-      "q": "什么都不想要，是看开了还是累坏了？",
-      "q_en": "Wanting nothing: have you let go, or burnt out?",
-      "note": "少欲常被当成修养，可过劳、慢性压力和抑郁也会让人什么都提不起劲。平静与麻木该怎么分辨？没有想要的人，该被劝『放下』还是被拉一把？",
-      "note_en": "Wanting little is often treated as a virtue, but overwork, chronic stress and depression can also leave people unable to care about anything. How do we tell calm from numbness? Should someone with no wants be told to let go, or be helped back up?",
-      "cat": "self",
-      "brief": "引子：贝里奇实验里多巴胺清空后守着食物饿死的大鼠；临床上『动机缺失』与『快感缺失』之分；佛教的舍（upekkhā）与『顽空』之辨；斯多葛的 apatheia 常被误读为冷漠。选角方向：佛教一位（铃木俊隆/慧能/龙树轮换）、萨斯或蒙克里夫（质疑把低落病理化）、马斯拉奇（倦怠）、麦克尤恩（慢性压力）、塞内卡或马可·奥勒留、韩炳哲（倦怠社会）、伦布克。与已辩『极简/少欲』区分：那是主动选择少要，这里是想要不起来。"
-    },
-    {
-      "id": "silence-as-stance",
-      "votes": 0,
-      "q": "沉默，算不算一种表态？",
-      "q_en": "Is staying silent a way of taking a side?",
-      "note": "同事被排挤、群里有人造谣、公共事件人人转发，你选择不说话。这是谨慎和分寸，还是默许？什么时候沉默是权利，什么时候成了共谋？",
-      "note_en": "A colleague is being frozen out, someone spreads a rumour in the group chat, everyone is reposting about a public event, and you say nothing. Is that prudence and restraint, or tacit consent? When is silence a right, and when does it become complicity?",
-      "cat": "ethics",
-      "brief": "选角方向：阿伦特（平庸之恶、旁观）、马丁·路德·金（好人的沉默）、维特根斯坦（不可说的应沉默）、庄子/老子（不言之教）、孔子（讷于言）、哈贝马斯（公共领域）、戈夫曼（场面维持）、费斯廷格或社会心理学的旁观者效应、甘地、鲁迅（沉默与呐喊）。与已辩『谁还愿意对你说真话』区分：焦点是不说话本身的道德分量。"
-    },
-    {
       "id": "cancelled-for-one-line",
       "votes": 0,
       "q": "说错一句话，该被除名吗？",
@@ -33,14 +13,40 @@
       "brief_en": "Casting ideas: Wilde (a quip used as evidence), Berlin on liberty, Arendt (forgiveness and promise), Goffman (stigma), Durkheim (punishment as a group reaffirming norms), Foucault (discipline and public punishment), Confucius (correcting one's faults), the Buddha (confession and karma), Byung-Chul Han (transparency society), and moral outrage amplified online (Crockett). Distinct from the debated 'forgive those who hurt you' and 'punishment: justice or catharsis': the focus is collective public punishment of speech, and whether it should ever expire."
     },
     {
-      "id": "is-boredom-bad",
-      "votes": 0,
-      "q": "无聊，是该赶走的空虚，还是该守住的空白？",
-      "q_en": "Is boredom an emptiness to chase away, or a blank worth keeping?",
-      "note": "手机让人几乎不再无聊，可不少人说创意、反省和真正想做的事，恰恰是从发呆里冒出来的。无聊是在提醒我们哪里不对，还是心智必需的留白？",
-      "note_en": "Phones mean we are almost never bored, yet many say creativity, reflection and knowing what we really want come precisely from idle time. Is boredom a warning that something is wrong, or a blank space the mind needs?",
+      "id": "labels-that-come-true",
+      "q": "被贴上的标签，会变成真的吗？",
+      "q_en": "Do the labels people give us come true?",
+      "note": "『你就是不擅长数学』『他这人靠不住』——别人怎么说你，会不会慢慢把你变成那样？标签是在描述一个人，还是在塑造他？",
+      "note_en": "'You're just bad at maths.' 'He's unreliable.' Can what others say about you slowly turn you into it? Does a label describe a person, or shape them?",
       "cat": "self",
-      "brief": "选角方向：叔本华（痛苦与无聊的钟摆）、帕斯卡（人不能安静待在房间里）、海德格尔（深度无聊）、罗素（《幸福之路》论无聊之必要）、韩炳哲（深度注意的消失）、克尔凯郭尔（无聊是万恶之源）、契克森米哈伊（心流的反面）、梭罗。与已辩『AI 时代如何夺回注意力』区分：焦点是无聊本身的价值，而非技术如何抢走注意力。"
+      "votes": 0
+    },
+    {
+      "id": "money-with-strings",
+      "q": "父母出了钱，就能替你做主吗？",
+      "q_en": "If your parents paid, do they get to decide?",
+      "note": "首付、婚礼、带娃，父母出钱出力之后，建议常常变成条件。领了这份情，还能不能说『这件事我自己定』？",
+      "note_en": "Once parents have paid for the deposit, the wedding or the childcare, their advice often turns into conditions. Having accepted the help, can you still say 'I'll decide this one myself'?",
+      "cat": "life",
+      "votes": 0
+    },
+    {
+      "id": "secrets-between-close",
+      "q": "亲密的人之间，该不该有秘密？",
+      "q_en": "Should people who are close keep secrets from each other?",
+      "note": "伴侣查手机、父母翻日记，说是关心；可人总需要一块只属于自己的地方。亲密是彼此透明，还是彼此留白？",
+      "note_en": "Partners check phones, parents read diaries, all in the name of caring; yet everyone needs some ground that is theirs alone. Is intimacy about being transparent to each other, or leaving each other room?",
+      "cat": "life",
+      "votes": 0
+    },
+    {
+      "id": "back-to-hometown",
+      "q": "回老家，算不算认输？",
+      "q_en": "Is moving back home admitting defeat?",
+      "note": "大城市房租高、机会多、人情薄；老家安稳、熟人多、天花板低。离开大城市回到小地方，是看清了，还是放弃了？",
+      "note_en": "The big city has high rents, more opportunity and thinner ties; home is stable and familiar, with a lower ceiling. Is leaving the city for a small town clear-sightedness, or giving up?",
+      "cat": "work",
+      "votes": 0
     },
     {
       "id": "grit-or-quit",
@@ -151,6 +157,16 @@
       "note_en": "Some bosses say 'we're a family'; some companies say outright 'we're a team, not a family'. Does treating a company as family bring belonging and loyalty, or unpaid overtime and layoffs no one can talk about? What is the relationship between employee and company, really?",
       "cat": "work",
       "brief": "选角方向：里德·霍夫曼（《联盟》：任期制）、涂尔干（机械团结与有机团结）、韦伯（科层制）、马克思（异化）、日式终身雇用观可由段永平对位、德鲁克、亚当·格兰特、费斯廷格、戴明。与已辩『同事之间该交朋友吗』『该频繁跳槽还是深耕』区分：焦点是组织与成员关系的根本隐喻。"
+    },
+    {
+      "id": "forget-in-rivers-and-lakes",
+      "votes": 0,
+      "q": "相濡以沫，真的不如相忘于江湖吗？",
+      "q_en": "Is it really better to forget each other in the open waters than to keep each other alive in a drying pool?",
+      "note": "庄子说，泉水干了，鱼才吐沫相濡；回到江湖，就不必彼此记挂。患难中的相守是最珍贵的情分，还是处境出了问题的症状？好的关系，是离不开对方，还是不需要对方？",
+      "note_en": "Zhuangzi says fish only moisten each other with spit when the spring runs dry; back in the rivers and lakes, they need not think of each other. Is sticking together through hardship the most precious bond, or a symptom that something has gone wrong? Is a good relationship one where you can't do without each other, or one where you don't need to?",
+      "cat": "life",
+      "brief": "引子：《庄子·大宗师》『泉涸……不如相忘于江湖。与其誉尧而非桀也，不如两忘而化其道』——后半句把比喻引向道德：被大力表彰的美德，往往标志着失序（《老子》『大道废，有仁义』）。今人常把它读成分手语录，原意重点在换环境而非分开。选角方向：庄子、老子、孟子（恻隐与患难相恤）、克鲁泡特金（互助论）、加缪（《鼠疫》里的团结）、弗洛姆（依赖与成熟的爱）、塔勒布（反脆弱）、邓巴、卢梭、高普尼克或蕾切尔·耶胡达（共同创伤造就的联结）。与已辩『该给关系做减法吗』『能一个人待着』『战争让人类更会合作了吗』区分：焦点是困境中生出的联结本身有没有价值，以及好的关系是否以『不必相依』为归宿。"
     }
   ],
   "debated": [
@@ -1504,6 +1520,48 @@
       "q_en": "If you've changed, do your old promises still count?",
       "date": "2026-12-02",
       "cat": "ethics"
+    },
+    {
+      "id": "wanting-nothing",
+      "q": "什么都不想要，是看开了还是累坏了？",
+      "q_en": "Wanting nothing: have you let go, or burnt out?",
+      "date": "2026-12-03",
+      "cat": "self"
+    },
+    {
+      "id": "covering-for-a-colleague",
+      "q": "同事撑不住了，该替他扛吗？",
+      "q_en": "When a colleague is going under, should you carry their load?",
+      "date": "2026-12-04",
+      "cat": "work"
+    },
+    {
+      "id": "why-we-need-stories",
+      "q": "人为什么离不开故事？",
+      "q_en": "Why can't we live without stories?",
+      "date": "2026-12-05",
+      "cat": "meta"
+    },
+    {
+      "id": "elders-experience-worth-hearing",
+      "q": "长辈的经验，还值得听吗？",
+      "q_en": "Is our elders' experience still worth hearing?",
+      "date": "2026-12-06",
+      "cat": "life"
+    },
+    {
+      "id": "silence-as-stance",
+      "q": "沉默，算不算一种表态？",
+      "q_en": "Is staying silent a way of taking a side?",
+      "date": "2026-12-07",
+      "cat": "ethics"
+    },
+    {
+      "id": "being-alone",
+      "q": "能一个人待着，是本事还是逃避？",
+      "q_en": "Being good at solitude: a strength, or a place to hide?",
+      "date": "2026-12-08",
+      "cat": "self"
     }
   ]
 }

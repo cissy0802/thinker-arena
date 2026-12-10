@@ -1,0 +1,921 @@
+{
+  "id": "is-anything-original",
+  "question": "世上还有真正的原创吗？",
+  "question_en": "Is anything truly original?",
+  "sub": "若一切创作都是旧元素的重组，借鉴与抄袭的界线又该画在哪里？",
+  "sub_en": "If every creation recombines old parts, where is the line between influence and plagiarism?",
+  "date": "2026-12-10",
+  "participants": [
+    "newton",
+    "plato",
+    "jung",
+    "wangguowei",
+    "jobs",
+    "gentner",
+    "schumpeter",
+    "nagarjuna"
+  ],
+  "casting": [
+    {
+      "id": "newton",
+      "reason": "他把『站在巨人肩上』说成实情而非谦辞：零件都是前人的，原创在那一次把天上地下算成同一条定律的统一。",
+      "reason_en": "He treats 'standing on the shoulders of giants' as plain fact, not modesty: the parts all came from predecessors, and the originality lies in the single act of unifying heaven and earth under one law."
+    },
+    {
+      "id": "plato",
+      "reason": "他把问题整个掀翻：一切制作都是模仿，作品只有离真实远近之分，该问的不是新不新，而是真不真。",
+      "reason_en": "He overturns the question: all making is imitation, works differ only in how far they stand from the real, and the question to ask is not whether a thing is new but whether it is true."
+    },
+    {
+      "id": "jung",
+      "reason": "他认为原创的源头比任何作者都老：反复出现的原型借一个时代的人重新开口，是作品造就了作者。",
+      "reason_en": "He holds that the source of originality is older than any author: recurring archetypes speak again through a person of their era, so the work makes the author."
+    },
+    {
+      "id": "wangguowei",
+      "reason": "他从文体兴衰看新旧：体裁用久了必成套路，但真正的新不在换体，而在写出真景物、真感情的境界。",
+      "reason_en": "He reads old and new through the rise and fall of literary forms: any form hardens into formula, yet real novelty comes not from switching forms but from rendering true scenes and true feeling."
+    },
+    {
+      "id": "jobs",
+      "reason": "他毫不讳言『偷』：拿来别人的方向，把剩下百分之九十九的活做完，做成的人才算数。",
+      "reason_en": "He is unapologetic about stealing: take someone else's direction, do the remaining ninety-nine percent of the work yourself, and the one who ships is the one who counts."
+    },
+    {
+      "id": "gentner",
+      "reason": "她把『原创』改写成可测的问题：新想法多是把一个领域的关系结构搬进另一个领域，这种比较能力可以练。",
+      "reason_en": "She rewrites originality as a testable question: new ideas mostly carry the relational structure of one domain into another, and that skill of comparison can be trained."
+    },
+    {
+      "id": "schumpeter",
+      "reason": "他用经济学回答：发展就是旧要素的新组合，模仿是创新扩散的方式，原创的界线由法律和市场来画。",
+      "reason_en": "He answers as an economist: development is new combinations of old factors, imitation is how innovation spreads, and the line around originality is drawn by law and markets."
+    },
+    {
+      "id": "nagarjuna",
+      "reason": "他两头都破：作品既不从作者心中自生，也不只是旧物搬移，执『原创』与执『全是抄袭』同为戏论。",
+      "reason_en": "He refutes both sides: a work neither arises from the author alone nor is it merely old material moved around, so clinging to 'pure originality' and to 'it's all copying' are equally conceptual proliferation."
+    }
+  ],
+  "posts": [
+    {
+      "id": "p01",
+      "round": 1,
+      "thinker": "newton",
+      "reply_to": null,
+      "text": "我写过：如果说我看得更远，那是因为站在巨人的肩上。这不是谦辞，是实情：开普勒给了我椭圆轨道，伽利略给了我惯性，笛卡尔给了我坐标。可巨人的肩上站过许多人，**只有我把落地的苹果和绕地的月亮算成了同一条定律。**零件全是旧的，那条把它们统一起来的方程，此前没人写出过。原创不在零件，在那一次统一。",
+      "text_en": "I once wrote: if I have seen further, it is by standing on the shoulders of giants. That was not modesty, it was fact. Kepler gave me elliptical orbits, Galileo gave me inertia, Descartes gave me coordinates. But many people stood on those shoulders, and **I alone worked out that the falling apple and the orbiting moon obey the same law.** Every part was old; the equation that unified them had never been written. Originality is not in the parts. It is in that one act of unification.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "惯性": "inertia（惯性）：物体在不受外力时保持静止或匀速直线运动的性质，伽利略最早系统论述，后成为牛顿第一定律。"
+      },
+      "glossary_en": {
+        "inertia": "The tendency of a body to stay at rest or keep moving in a straight line unless a force acts on it; first set out systematically by Galileo and later made Newton's first law."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "schumpeter"
+        ],
+        "轻微赞同": [
+          "gentner",
+          "jobs"
+        ],
+        "轻微反对": [
+          "plato"
+        ],
+        "疑惑": [
+          "nagarjuna"
+        ]
+      }
+    },
+    {
+      "id": "p02",
+      "round": 1,
+      "thinker": "plato",
+      "reply_to": null,
+      "text": "诸位把『原创』看得太高了。在我看来，**一切制作都是模仿**：木匠照着床的理念造床，画家再照着木匠的床画床，离真实隔了三层。诗人也算不上作者，他们是被缪斯附体的传声筒。学习同样不是得到新东西，而是灵魂想起它早已见过的，这叫回忆说。所以没有原创，只有离理念远近不同的摹本；该问的不是新不新，而是真不真。",
+      "text_en": "You all rate 'originality' too highly. As I see it, **all making is imitation**: the carpenter makes a bed by looking to the Form of the bed, the painter paints the carpenter's bed, and so stands three removes from the truth. Poets are not authors either; they are mouthpieces possessed by the Muse. Even learning is not gaining something new but the soul recalling what it has already seen, which I call anamnesis. So there is no originality, only copies nearer to or farther from the Forms. The question is not whether a thing is new but whether it is true.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "理念": "Form（理念）：柏拉图哲学中永恒不变、只能由理性把握的事物原型，感官世界的一切都是它的不完美摹本。",
+        "回忆说": "anamnesis（回忆说）：柏拉图在《美诺篇》中的主张，灵魂在出生前已见过理念，所谓学习其实是回忆。"
+      },
+      "glossary_en": {
+        "Form": "In Plato's philosophy, the eternal, unchanging archetype of a thing, grasped only by reason; everything in the sensible world is an imperfect copy of it.",
+        "anamnesis": "Plato's claim in the Meno that the soul saw the Forms before birth, so what we call learning is really recollection."
+      },
+      "reactions": {
+        "轻微赞同": [
+          "jung"
+        ],
+        "中立": [
+          "gentner"
+        ],
+        "强烈反对": [
+          "jobs"
+        ],
+        "轻微反对": [
+          "nagarjuna",
+          "wangguowei"
+        ]
+      }
+    },
+    {
+      "id": "p03",
+      "round": 1,
+      "thinker": "jung",
+      "reply_to": null,
+      "text": "我在病人的梦里、在从没读过神话的人口中，一再见到同样的意象：大母神、智慧老人、下到冥府又归来的英雄。它们不是谁发明的，是**集体无意识**里的原型，人人生来带着。所以与其说歌德创造了《浮士德》，不如说**是浮士德创造了歌德**。艺术家的原创，是让一个古老原型借他的时代重新开口：形式是新的，源头比任何作者都老。",
+      "text_en": "In my patients' dreams, and from people who had never read a myth, I kept meeting the same images: the Great Mother, the Wise Old Man, the hero who descends into the underworld and returns. Nobody invented them. They are archetypes of the **collective unconscious**, which everyone is born carrying. So rather than say Goethe created Faust, **it is Faust that created Goethe.** An artist's originality lies in letting an ancient archetype speak again through his own era: the form is new, the source older than any author.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "集体无意识": "collective unconscious（集体无意识）：荣格的概念，指人类共有、非个人经验所得的深层心理结构，原型即寓于其中。",
+        "原型": "archetype（原型）：荣格所说的普遍心理模式，如母亲、英雄、阴影，在不同文化的神话与梦中反复出现。"
+      },
+      "glossary_en": {
+        "collective unconscious": "Jung's term for a deep layer of the psyche shared by all humans and not acquired through personal experience; it is where the archetypes reside.",
+        "archetypes": "In Jung's psychology, universal patterns such as the Mother, the Hero or the Shadow that recur in the myths and dreams of different cultures."
+      },
+      "reactions": {
+        "轻微赞同": [
+          "wangguowei",
+          "plato"
+        ],
+        "疑惑": [
+          "gentner",
+          "schumpeter"
+        ],
+        "中立": [
+          "nagarjuna"
+        ]
+      }
+    },
+    {
+      "id": "p04",
+      "round": 1,
+      "thinker": "wangguowei",
+      "reply_to": null,
+      "text": "吾尝论之：「四言敝而有楚辞，楚辞敝而有五言……盖文体通行既久，染指遂多，自成习套。豪杰之士亦难于其中自出新意，故遁而作他体，以自解脱。」然体可换，境不可借。**能写真景物、真感情者，谓之有境界**，此方是新。明月千古同照，今夜我之所见所感，前人未尝有也。",
+      "text_en": "I once put it this way: 'When four-character verse wore out, the Chu Ci arose; when the Chu Ci wore out, five-character verse arose... For once a form has been in use long enough and many hands have dipped into it, it hardens into formula. Even men of great talent find it hard to say anything new within it, so they flee to another form to free themselves.' Yet a form can be changed; a world of feeling cannot be borrowed. **Writing that renders true scenes and true feeling is what I call having jingjie**, and only that is new. The same moon has shone for a thousand years, but what I see and feel tonight, no one before me has.",
+      "vernacular": "我曾经说过：「四言诗衰落了，就有了楚辞；楚辞衰落了，就有了五言诗……因为一种文体流行久了，用的人多了，就自然形成套路。即使才华出众的人，也很难在里面写出新意，于是逃到别的文体里去，给自己找条出路。」可是文体能换，境界借不来。**能写出真实的景物、真实的感情，才叫有境界**，这才是真正的新。同一轮明月照了千百年，可我今晚看到的、感受到的，前人没有过。",
+      "vernacular_en": "",
+      "glossary": {
+        "境界": "jingjie（境界）：王国维《人间词话》的核心概念，指作品中真切呈现的景物与情感所构成的整体意境，他以此为论词的最高标准。",
+        "习套": "formula（习套）：反复使用后僵化的写法与套路。"
+      },
+      "glossary_en": {
+        "jingjie": "The central concept of Wang Guowei's Remarks on Song Lyrics: the whole world of scene and feeling a work makes vividly present; he held it to be the highest standard for judging poetry.",
+        "formula": "A way of writing that has gone stiff and mechanical through repeated use."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "jung"
+        ],
+        "轻微赞同": [
+          "gentner",
+          "nagarjuna"
+        ],
+        "中立": [
+          "jobs"
+        ],
+        "轻微反对": [
+          "plato"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "round": 1,
+      "thinker": "jobs",
+      "reply_to": null,
+      "text": "毕加索有句话：好艺术家抄，伟大的艺术家偷。我们向来不以偷好点子为耻。1979 年我在施乐 PARC 看到图形界面，十分钟就知道那是所有电脑的未来，可他们把它锁在实验室里。我们拿过来，重做到普通人用得上、买得起。**创造力就是把东西连起来。**我大学旁听的书法课，十年后变成了 Mac 的字体。谁先想到不重要，谁做成才重要。",
+      "text_en": "Picasso had a saying: good artists copy, great artists steal. We have never been ashamed of stealing great ideas. In 1979 I saw the graphical user interface at Xerox PARC, and within ten minutes I knew every computer would work that way someday. But they kept it locked in the lab. We took it and rebuilt it until ordinary people could use it and afford it. **Creativity is just connecting things.** The calligraphy class I sat in on in college turned into the Mac's typefaces ten years later. Who thought of it first doesn't matter. Who made it real does.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "施乐 PARC": "Xerox PARC（施乐帕洛阿尔托研究中心）：施乐公司1970年设立的研究所，最早做出图形界面、鼠标操作、以太网等，但多数未能由施乐自己商业化。",
+        "图形界面": "graphical user interface（图形界面，GUI）：用窗口、图标和鼠标指点来操作电脑，取代纯文字命令。"
+      },
+      "glossary_en": {
+        "Xerox PARC": "Xerox's Palo Alto Research Center, founded in 1970, which pioneered the graphical interface, mouse-driven computing and Ethernet, most of which Xerox itself never commercialized.",
+        "graphical user interface": "A way of operating a computer through windows, icons and a pointing device instead of typed commands; often abbreviated GUI."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "schumpeter"
+        ],
+        "轻微赞同": [
+          "gentner"
+        ],
+        "强烈反对": [
+          "plato"
+        ],
+        "轻微反对": [
+          "wangguowei"
+        ],
+        "疑惑": [
+          "newton"
+        ]
+      }
+    },
+    {
+      "id": "p06",
+      "round": 1,
+      "thinker": "gentner",
+      "reply_to": null,
+      "text": "先把问题改成能测的。我研究类比几十年，叫它结构映射：**新想法多半是把一个领域的关系结构，搬进另一个领域。**卢瑟福把原子想成小太阳系，搬的是『小东西绕大东西转』这层关系，不是颜色和大小。实验里，人自发做出这种远距离迁移的比例很低；可让人把两个同构案例放在一起比，迁移率就明显上升。原创不神秘，是一种能练的比较能力。",
+      "text_en": "Let's make the question testable first. I've studied analogy for decades and call it structure-mapping: **most new ideas carry the relational structure of one domain into another.** When Rutherford pictured the atom as a little solar system, what he carried over was the relation 'small things orbit a big thing,' not colors or sizes. In experiments, people rarely make that kind of distant transfer on their own. But have them compare two cases with the same structure side by side, and transfer rises sharply. Originality isn't mysterious. It's a skill of comparison you can train.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "结构映射": "structure-mapping（结构映射）：根特纳的类比理论，认为类比的关键是对齐两个领域之间的关系结构，而非表面属性。",
+        "迁移": "transfer（迁移）：把在一个情境中学到的知识或解法，用到另一个不同情境中。"
+      },
+      "glossary_en": {
+        "structure-mapping": "Gentner's theory of analogy, which holds that what matters is aligning the relational structure between two domains rather than their surface features.",
+        "transfer": "Applying knowledge or a solution learned in one situation to a different situation."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "schumpeter"
+        ],
+        "轻微赞同": [
+          "newton",
+          "jobs"
+        ],
+        "中立": [
+          "wangguowei"
+        ],
+        "疑惑": [
+          "jung"
+        ]
+      }
+    },
+    {
+      "id": "p07",
+      "round": 1,
+      "thinker": "schumpeter",
+      "reply_to": null,
+      "text": "经济学早有答案。1911 年我就写过：发展的本质是**『新组合』**。新产品、新方法、新市场、新原料、新组织，没有一样是凭空造出的生产要素，都是旧要素换了个组合法。发明者想出组合，企业家把它推进市场，随后涌来一大群模仿者。**模仿不是原创的敌人，是原创扩散的方式。**真正的检验只有一个：旧的那一套，会不会因此被淘汰。",
+      "text_en": "Economics answered this long ago. In 1911 I wrote that the essence of development is **'new combinations'**. A new product, a new method, a new market, a new source of supply, a new organization: none of them is a factor of production conjured from nothing; each is old factors combined in a new way. Inventors devise the combination, entrepreneurs push it into the market, and a swarm of imitators follows. **Imitation is not the enemy of originality; it is how originality spreads.** There is only one real test: whether the old way of doing things is driven out.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "新组合": "new combinations（新组合）：熊彼特在《经济发展理论》中提出，创新即把现有生产要素重新组合，包括新产品、新方法、新市场、新原料来源、新组织形式五类。"
+      },
+      "glossary_en": {
+        "new combinations": "Schumpeter's term in The Theory of Economic Development: innovation is the recombination of existing factors of production, in five forms: new products, methods, markets, sources of supply and forms of organization."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "jobs"
+        ],
+        "轻微赞同": [
+          "newton",
+          "gentner"
+        ],
+        "轻微反对": [
+          "wangguowei"
+        ],
+        "强烈反对": [
+          "plato"
+        ]
+      }
+    },
+    {
+      "id": "p08",
+      "round": 1,
+      "thinker": "nagarjuna",
+      "reply_to": null,
+      "text": "「诸法不自生，亦不从他生，不共不无因，是故知无生。」汝等或执原创，是计自生：谓作品从作者心中凭空而出，此不可得。或执全是抄袭，是计他生：谓新作只是旧物搬移，亦不可得——旧物若能自成新作，何须作者？**原创与抄袭，皆是戏论。**作品众缘和合而起，无一可独占其功。",
+      "text_en": "'Things do not arise from themselves, nor from another, nor from both, nor without cause; therefore we know there is no arising.' Some of you cling to originality: that is positing self-arising, as if the work sprang from the author's mind out of nothing. This cannot be found. Others cling to 'it's all copying': that is positing arising from another, as if the new work were merely old material moved around. This cannot be found either; if the old material could become a new work by itself, why would anyone need an author? **Originality and plagiarism are both conceptual proliferation.** A work arises when many conditions come together, and no one can claim sole credit for it.",
+      "vernacular": "《中论》说：「一切事物不是自己生出来的，也不是从别的东西生出来的，不是两者合起来生的，也不是无缘无故生的，所以知道并没有真正的『生』。」你们有人执着于『原创』，就是认定作品是自己生出来的：好像作品从作者心里凭空冒出来，这是找不到的。有人执着于『全是抄袭』，就是认定作品是从别的东西生出来的：好像新作品只是把旧东西挪了个地方，这也找不到——旧东西要是自己就能变成新作品，还要作者干什么？**原创和抄袭，都是概念上的空争。**作品是许多条件凑在一起才有的，谁也不能独占它的功劳。",
+      "vernacular_en": "",
+      "glossary": {
+        "戏论": "prapañca（戏论）：佛教术语，指由概念与言语执着衍生出的无谓分别与争论。",
+        "众缘和合": "dependent co-arising（众缘和合）：一切事物都由多种条件聚合而成，没有独立自存的本体，即缘起。"
+      },
+      "glossary_en": {
+        "conceptual proliferation": "A rendering of the Buddhist term prapañca: the needless distinctions and disputes spun out of attachment to concepts and words.",
+        "many conditions come together": "The Buddhist teaching of dependent co-arising: everything comes into being through a convergence of conditions and has no independent, self-standing essence."
+      },
+      "reactions": {
+        "轻微赞同": [
+          "gentner",
+          "jung"
+        ],
+        "中立": [
+          "schumpeter"
+        ],
+        "疑惑": [
+          "jobs"
+        ],
+        "轻微反对": [
+          "wangguowei",
+          "newton"
+        ]
+      }
+    },
+    {
+      "id": "p09",
+      "round": 2,
+      "thinker": "plato",
+      "reply_to": "p05",
+      "text": "@乔布斯 你把『偷』说得这样坦然，正好印证了我的担忧。你从施乐拿来的，施乐又从别处拿来，一层层摹本的摹本，离那件东西真正该是的样子越来越远。工匠至少懂床该怎么用；只会挪用的人，连他偷的东西为什么好都不必懂。**偷之前若不先问它为什么好，只会越抄越浅。**",
+      "text_en": "@Jobs You speak of stealing so easily that you prove my worry. What you took from Xerox, Xerox had taken from elsewhere: copies of copies, layer upon layer, drifting ever further from what the thing ought to be. A craftsman at least understands what a bed is for. Someone who only appropriates need not understand why the thing he stole is good. **Steal without first asking why it is good, and each copy will be shallower than the last.**",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "轻微赞同": [
+          "wangguowei",
+          "nagarjuna"
+        ],
+        "强烈反对": [
+          "jobs"
+        ],
+        "轻微反对": [
+          "schumpeter"
+        ],
+        "中立": [
+          "newton"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "round": 2,
+      "thinker": "jobs",
+      "reply_to": "p09",
+      "text": "@柏拉图 你以为我们偷的是外形？施乐那套界面得配一台一万六千多美元的机器，鼠标三个键、造一个要三百美元。我们把鼠标重新设计成一个键、十五美元，把重叠窗口和拖拽全部重写。**偷来的是方向，剩下百分之九十九的活是自己的。**倒是后来我们告微软抄 Mac 的外观，那场官司输了，也许法院比我更懂你说的『三层』。",
+      "text_en": "@Plato You think what we stole was the look? Xerox's interface needed a machine costing over sixteen thousand dollars, with a three-button mouse that cost three hundred dollars to make. We redesigned the mouse with one button for fifteen dollars and rewrote overlapping windows and drag-and-drop from scratch. **What we stole was a direction; the other ninety-nine percent of the work was ours.** Mind you, when we later sued Microsoft for copying the Mac's look, we lost. Maybe the court understood your 'three removes' better than I did.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "schumpeter"
+        ],
+        "轻微赞同": [
+          "newton",
+          "gentner"
+        ],
+        "轻微反对": [
+          "plato"
+        ],
+        "中立": [
+          "nagarjuna"
+        ]
+      }
+    },
+    {
+      "id": "p11",
+      "round": 2,
+      "thinker": "gentner",
+      "reply_to": "p03",
+      "text": "@荣格 同样的意象反复出现，我不否认；但不必假设一个人人共享的集体无意识。人类身体相似、家庭结构相似、要面对的生死相似，不同文化各自映射到同一种关系结构上：哺育、引路、出走与归来，自然会长出相似的故事。**相似可以来自相同的结构，不必来自相同的源头。**前一种说法能做实验检验，后一种不能。",
+      "text_en": "@Jung I don't deny that the same images keep recurring. But there's no need to posit a collective unconscious shared by everyone. Humans have similar bodies, similar family structures, the same births and deaths to face. Different cultures each map onto the same relational structures: nurturing, guiding, leaving and returning. Similar stories grow naturally from that. **Similarity can come from shared structure without coming from a shared source.** The first claim can be tested experimentally; the second can't.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "schumpeter"
+        ],
+        "轻微赞同": [
+          "newton",
+          "nagarjuna"
+        ],
+        "轻微反对": [
+          "jung"
+        ],
+        "疑惑": [
+          "plato"
+        ]
+      }
+    },
+    {
+      "id": "p12",
+      "round": 2,
+      "thinker": "jung",
+      "reply_to": "p11",
+      "text": "@根特纳 你说的『相同结构』，恰恰就是我说的原型。我从没说原型是遗传下来的具体图像，它是一种倾向、一个空的形式，好比晶体的轴系，要靠经验才填出内容。我们的分歧在于你只肯看能测的那一半。可创作者都知道另一半：**灵感常常不是他找到的，而是找上他的。**那种被抓住的感觉，你的实验室量不出来。",
+      "text_en": "@Gentner Your 'shared structure' is exactly what I mean by an archetype. I never said archetypes are inherited images with fixed content. An archetype is a disposition, an empty form, like the axial system of a crystal, which experience has to fill in. Where we differ is that you will only look at the half that can be measured. But every creator knows the other half: **inspiration usually isn't something you find; it finds you.** That feeling of being seized is something your laboratory cannot measure.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "wangguowei"
+        ],
+        "轻微赞同": [
+          "plato"
+        ],
+        "中立": [
+          "gentner"
+        ],
+        "疑惑": [
+          "schumpeter"
+        ]
+      }
+    },
+    {
+      "id": "p13",
+      "round": 2,
+      "thinker": "schumpeter",
+      "reply_to": "p01",
+      "text": "@牛顿 爵士说自己站在巨人肩上，可您为微积分的发明权同莱布尼茨斗了二十年，还暗中替皇家学会的调查报告执笔。可见原创要紧，不全因为它新，还因为**谁被记作第一个，谁就拿走名声和回报。**专利制度把这件事明码标价：给发明者一段垄断期，换他把方法公开。借鉴与抄袭的界线，不是哲学画的，是法律和市场画的。",
+      "text_en": "@Newton Sir Isaac says he stood on the shoulders of giants, yet you fought Leibniz for twenty years over who invented the calculus, and quietly drafted the Royal Society's own report on the dispute. So originality matters not only because it is new but because **whoever is recorded as first takes the fame and the rewards.** The patent system puts a price on exactly this: a period of monopoly for the inventor in exchange for disclosing the method. The line between influence and plagiarism is drawn not by philosophy but by law and markets.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "jobs"
+        ],
+        "轻微反对": [
+          "newton",
+          "wangguowei"
+        ],
+        "中立": [
+          "gentner"
+        ],
+        "轻微赞同": [
+          "nagarjuna"
+        ]
+      }
+    },
+    {
+      "id": "p14",
+      "round": 2,
+      "thinker": "newton",
+      "reply_to": "p13",
+      "text": "@熊彼特 我承认那场争执里我并不体面。但你若只看成抢名声，就错了。莱布尼茨和我各自独立得出微积分，恰恰说明：**巨人的肩膀够高时，下一步几乎是必然的**，谁先迈出只差几年。所以真正稀缺的不是想法，而是把它推到底的耐心。写《原理》那一年半，我常常忘了吃饭。",
+      "text_en": "@Schumpeter I admit I did not behave well in that quarrel. But if you see it as nothing more than a fight over fame, you are mistaken. That Leibniz and I each arrived at the calculus independently shows precisely this: **when the giants' shoulders are high enough, the next step is all but inevitable**, and who takes it first is a matter of a few years. What is scarce, then, is not the idea but the patience to push it all the way through. In the year and a half I spent writing the Principia, I often forgot to eat.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "《原理》": "Principia（《自然哲学的数学原理》）：牛顿1687年出版的著作，提出三大运动定律和万有引力定律。"
+      },
+      "glossary_en": {
+        "Principia": "Newton's Mathematical Principles of Natural Philosophy (1687), which set out the three laws of motion and the law of universal gravitation."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "gentner"
+        ],
+        "轻微赞同": [
+          "jobs",
+          "schumpeter"
+        ],
+        "中立": [
+          "plato"
+        ],
+        "疑惑": [
+          "jung"
+        ]
+      }
+    },
+    {
+      "id": "p15",
+      "round": 2,
+      "thinker": "nagarjuna",
+      "reply_to": "p02",
+      "text": "柏拉图立理念，常住不变，为一切摹本之本。若理念有自性，则不从缘生；不从缘生者，云何能为床之因？若能为因，即入缘起，即非常住。**执一不变之本，正是戏论之根。**床无定相，随用而成；诗亦如是，随时随人而成，岂有一本可摹？",
+      "text_en": "Plato posits the Forms, permanent and unchanging, as the original of every copy. If a Form has svabhāva, it does not arise from conditions; and what does not arise from conditions, how could it be the cause of a bed? If it can be a cause, it has entered dependent origination and is no longer permanent. **Clinging to an unchanging original is the very root of conceptual proliferation.** A bed has no fixed form; it becomes what it is through use. A poem is the same: it takes shape through its time and its maker. What single original is there to copy?",
+      "vernacular": "柏拉图立了个『理念』，说它永远不变，是一切摹本的原本。可如果理念有独立不变的本质，它就不依赖任何条件而生；不依赖条件的东西，怎么能成为一张床的原因呢？要是它能当原因，就进入了因缘关系，也就不是永远不变的了。**执着于一个不变的原本，正是一切空争的根源。**床没有固定的样子，是随着用途才成形的；诗也一样，随着时代、随着写诗的人才成形，哪有一个原本可以照着摹？",
+      "vernacular_en": "",
+      "glossary": {
+        "自性": "svabhāva（自性）：佛教中观所破的概念，指事物独立、恒常、不依他而存在的本质。",
+        "缘起": "dependent origination（缘起）：佛教核心教义，一切现象都依赖条件而生起、而存在。"
+      },
+      "glossary_en": {
+        "svabhāva": "Sanskrit for 'own-being': the independent, permanent essence that a thing would have if it existed without depending on anything else; Madhyamaka argues nothing has it.",
+        "dependent origination": "The core Buddhist teaching that all phenomena arise and exist in dependence on conditions."
+      },
+      "reactions": {
+        "轻微赞同": [
+          "gentner",
+          "jobs"
+        ],
+        "强烈反对": [
+          "plato"
+        ],
+        "中立": [
+          "wangguowei"
+        ],
+        "疑惑": [
+          "newton"
+        ]
+      }
+    },
+    {
+      "id": "p16",
+      "round": 2,
+      "thinker": "wangguowei",
+      "reply_to": "p08",
+      "text": "龙树谓原创、抄袭皆是戏论，于理或然，于词则不然。同咏一事，或**语语都在目前，便是不隔**；或如雾里看花，终隔一层。隔与不隔，读者一读便知，岂得谓无分别？抄者之病，不在用前人之字，在无自家之感。",
+      "text_en": "Nagarjuna says originality and plagiarism are both conceptual proliferation. In principle perhaps; in poetry, no. Two poets write of the same thing: in one, **every line is right before your eyes, and that is unscreened**; the other is like looking at flowers through fog, always one layer removed. Screened or unscreened, a reader can tell at a glance. How can one say there is no distinction? The copyist's fault is not in using an earlier poet's words but in having no feeling of his own.",
+      "vernacular": "龙树说原创和抄袭都是空争，道理上也许说得通，放到诗词上就不对了。同样写一件事，有的**每一句都像就在眼前，这就是『不隔』**；有的像隔着雾看花，总差着一层。隔还是不隔，读者一读就知道，怎么能说没有分别呢？抄袭者的毛病，不在用了前人的字句，而在没有自己的感受。",
+      "vernacular_en": "",
+      "glossary": {
+        "不隔": "unscreened（不隔）：王国维论词用语，指作品所写景物情感直接呈现在读者眼前，没有隔膜；反之为『隔』。"
+      },
+      "glossary_en": {
+        "unscreened": "Wang Guowei's term for writing whose scenes and feelings reach the reader directly, with nothing in between; its opposite is 'screened'."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "jung"
+        ],
+        "轻微赞同": [
+          "plato",
+          "jobs"
+        ],
+        "轻微反对": [
+          "nagarjuna"
+        ],
+        "中立": [
+          "gentner"
+        ]
+      }
+    },
+    {
+      "id": "p17",
+      "round": 3,
+      "thinker": "newton",
+      "reply_to": null,
+      "text": "听完诸位，我收回一半骄傲：零件是前人的，时机是时代给的，连对手都在同一条路上。剩给个人的，是把它推到底。给普通人三条：**先把巨人的书读透，再谈超越**，别读个摘要就以为自己想到了新东西；记下每个想法从哪来，日后既不冤枉别人、也不冤枉自己；最后，别因为『肯定有人想过』就停手——同样的点子很多人有过，做完的人很少。",
+      "text_en": "Having heard you all, I take back half my pride. The parts came from predecessors, the timing came from the age, and even my rival was on the same road. What is left to the individual is pushing it all the way through. Three things for ordinary people: **read the giants thoroughly before talking about surpassing them**; don't skim a summary and believe you've thought of something new. Write down where each idea came from, so later you wrong neither others nor yourself. And don't stop because 'someone must have thought of this already.' Many people have had the same idea; very few have finished it.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "gentner"
+        ],
+        "轻微赞同": [
+          "schumpeter",
+          "jobs",
+          "plato"
+        ],
+        "中立": [
+          "nagarjuna"
+        ]
+      }
+    },
+    {
+      "id": "p18",
+      "round": 3,
+      "thinker": "plato",
+      "reply_to": null,
+      "text": "我仍不认为人能凭空造出新东西，但我承认乔布斯有一点说对了：模仿者也分高下，差别在懂不懂原物为什么好。在《理想国》里我担心的，从来不是模仿本身，而是**你模仿什么，就会被它塑造成什么样的人。**所以给普通人的建议是：慎选你临摹的对象，宁可抄最好的；每抄一样东西，先用一句话写下它好在哪里；写不出来，就说明你还只摸到外形。",
+      "text_en": "I still do not believe anyone makes something from nothing, but I grant Jobs one point: imitators differ in rank, and the difference is whether they understand why the original is good. In the Republic, my worry was never imitation as such but that **whatever you imitate, you become.** So my advice to ordinary people: choose carefully what you copy, and copy only the best. Before you copy anything, write one sentence on what makes it good. If you cannot, you have only touched its surface.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "轻微赞同": [
+          "wangguowei",
+          "jung",
+          "jobs"
+        ],
+        "中立": [
+          "schumpeter"
+        ],
+        "轻微反对": [
+          "nagarjuna"
+        ]
+      }
+    },
+    {
+      "id": "p19",
+      "round": 3,
+      "thinker": "jung",
+      "reply_to": null,
+      "text": "根特纳让我承认：结构可以测，我愿意。她也该承认：人在创作时确实感到被什么推着走。两者并不矛盾。给普通人一个办法：**留意你反复被吸引、甚至反复嫉妒的作品**，那往往是你自己还没活出来的部分，是阴影在敲门。把它记下来，追问它为什么抓住你，再用你自己的处境和语言把它写一遍。照抄别人的形式，原型不会开口；用你自己的生活去回应它，它才借你说话。",
+      "text_en": "Gentner has made me concede that structure can be measured, and I accept that. She in turn should concede that people really do feel driven by something when they create. The two don't conflict. One practice for ordinary people: **pay attention to the works you keep being drawn to, or keep envying.** They often point to a part of yourself you haven't yet lived, the shadow knocking. Write it down, ask why it grips you, then rework it in your own circumstances and your own words. Copy someone else's form and the archetype stays silent; answer it with your own life and it will speak through you.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "阴影": "shadow（阴影）：荣格的原型之一，指被自我压抑、不愿承认的那部分人格，常投射到他人身上。"
+      },
+      "glossary_en": {
+        "shadow": "One of Jung's archetypes: the part of the personality the ego represses or refuses to own, often projected onto other people."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "wangguowei"
+        ],
+        "轻微赞同": [
+          "plato",
+          "nagarjuna"
+        ],
+        "中立": [
+          "gentner"
+        ],
+        "疑惑": [
+          "schumpeter"
+        ]
+      }
+    },
+    {
+      "id": "p20",
+      "round": 3,
+      "thinker": "wangguowei",
+      "reply_to": null,
+      "text": "吾尝言古今成大事业、大学问者，必经三种之境界：「昨夜西风凋碧树」，「衣带渐宽终不悔」，「众里寻他千百度，蓦然回首，那人却在灯火阑珊处」。此三语皆前人词句，吾借以立新意，**旧句入新境，即是创造。**故学者当入乎其内，多读多写，熟其体格；复出乎其外，写己所真见。字可借，感不可借。",
+      "text_en": "I once said that whoever achieves great things or great learning, past or present, must pass through three stages: 'Last night the west wind withered the green trees'; 'My sash grows loose, yet I do not regret it'; 'I searched for her a thousand times in the crowd; turning back, there she was where the lamplight fades.' All three are lines by earlier poets; I borrowed them to make a new meaning. **Old lines set in a new world: that itself is creation.** So a learner should go inside, reading and writing much until the forms are second nature, then come out again and write what he truly sees. Words can be borrowed; feeling cannot.",
+      "vernacular": "我曾经说，古今成就大事业、大学问的人，一定要经过三种境界：「昨天夜里西风吹落了绿树的叶子」，「衣带一天天变宽，人消瘦了也不后悔」，「在人群里找了她千百遍，猛一回头，她却在灯火稀落的地方」。这三句都是前人的词，我借来表达了新的意思，**旧的句子放进新的境界，这本身就是创造。**所以学习的人应当先钻进去，多读多写，熟悉各种体裁格律；再跳出来，写自己真正看见的东西。字句可以借，感受借不来。",
+      "vernacular_en": "",
+      "glossary": {
+        "入乎其内": "go inside（入乎其内）：王国维语，诗人须深入宇宙人生，方能写之；与『出乎其外』相对，后者指跳出其外，方能观之。"
+      },
+      "glossary_en": {
+        "go inside": "From Wang Guowei: a poet must enter deeply into life to write it, and then come out of it to see it; the two movements are paired."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "jung",
+          "gentner"
+        ],
+        "轻微赞同": [
+          "nagarjuna",
+          "jobs"
+        ],
+        "中立": [
+          "plato"
+        ]
+      }
+    },
+    {
+      "id": "p21",
+      "round": 3,
+      "thinker": "jobs",
+      "reply_to": null,
+      "text": "柏拉图的问题我接受：偷之前先弄懂它为什么好。王国维说得更狠：字可借，感不可借。合起来就是我的建议：**去离你行业最远的地方偷**，书法、建筑、厨房都行，同行里抄来的只是同质化；拿到手后问自己，剩下百分之九十九的活是什么，然后去做。还有一条：做成了，大方说出灵感来自哪里。说出来不会让你的东西变小，藏着掖着才会。",
+      "text_en": "I accept Plato's point: before you steal, understand why it's good. Wang Guowei put it more sharply: words can be borrowed, feeling can't. Put them together and here's my advice: **steal from as far outside your field as you can**. Calligraphy, architecture, kitchens, anything. Copying from people in your own field just makes you the same as them. Once you have it, ask what the remaining ninety-nine percent of the work is, then do it. And one more: when you've shipped, say openly where the inspiration came from. Saying so won't make your work smaller. Hiding it will.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "gentner",
+          "schumpeter"
+        ],
+        "轻微赞同": [
+          "plato"
+        ],
+        "中立": [
+          "newton"
+        ],
+        "疑惑": [
+          "nagarjuna"
+        ]
+      }
+    },
+    {
+      "id": "p22",
+      "round": 3,
+      "thinker": "gentner",
+      "reply_to": null,
+      "text": "大家的分歧，其实落在同一条线上。**借鉴与抄袭的分界：搬的是关系结构还是表面细节，搬进的是新领域还是同一领域。**把太阳系搬进原子是创造；把同行的版式、句子原样挪到自己作品里是抄袭。给普通人三个练法：学一个概念时找两个不同领域的例子并排比；遇到难题问一句『还有什么东西也是这个结构』；读别人的作品，试着用一句不带具体名词的话概括它的关系。",
+      "text_en": "Our disagreements actually fall along a single line. **The boundary between influence and plagiarism: are you carrying over relational structure or surface detail, and into a new domain or the same one?** Carrying the solar system into the atom is creation; lifting a peer's layout or sentences straight into your own work is plagiarism. Three exercises for ordinary people: when learning a concept, find two examples from different fields and compare them side by side; when stuck, ask 'what else has this same structure?'; when reading someone's work, try to sum up its relations in one sentence with no concrete nouns.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "schumpeter",
+          "newton"
+        ],
+        "轻微赞同": [
+          "jobs",
+          "jung"
+        ],
+        "轻微反对": [
+          "wangguowei"
+        ]
+      }
+    },
+    {
+      "id": "p23",
+      "round": 3,
+      "thinker": "schumpeter",
+      "reply_to": null,
+      "text": "我同意牛顿：想法不稀缺，执行稀缺。也同意根特纳：组合越远，越可能是真新。对普通人，『新组合』不必是大发明，**把两门不相干的手艺放在一个人身上，就是一次小创新**：懂会计的设计师，会写代码的护士。再提醒一句创造性毁灭：你今天学来的东西，明天也会被别人的新组合淘汰。所以学习时大胆模仿，发表时注明出处，然后继续组合下一样。",
+      "text_en": "I agree with Newton that ideas aren't scarce, execution is. And with Gentner that the more distant the combination, the more likely it is truly new. For ordinary people a 'new combination' needn't be a grand invention: **putting two unrelated skills in one person is already a small innovation**, a designer who understands accounting, a nurse who can code. And a reminder about creative destruction: what you learn today will be made obsolete tomorrow by someone else's new combination. So imitate boldly while learning, credit your sources when you publish, then go on to the next combination.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "创造性毁灭": "creative destruction（创造性毁灭）：熊彼特的概念，指创新不断摧毁旧的产业结构、创造新结构，是资本主义演进的根本动力。"
+      },
+      "glossary_en": {
+        "creative destruction": "Schumpeter's term for the process by which innovation continually destroys old economic structures and creates new ones; he saw it as the engine of capitalism."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "jobs"
+        ],
+        "轻微赞同": [
+          "gentner",
+          "newton"
+        ],
+        "中立": [
+          "jung"
+        ],
+        "轻微反对": [
+          "plato"
+        ]
+      }
+    },
+    {
+      "id": "p24",
+      "round": 3,
+      "thinker": "nagarjuna",
+      "reply_to": null,
+      "text": "王国维说隔与不隔一读便知，吾许之。此在世俗谛中，自有分别：有作者，有借鉴，当标出处，当守约定。于胜义谛中，无一法可独占。**二谛不相违：世俗中认真署名，胜义中不执为我。**以此行之：不执『此是我作』，故不惧他人借用；不执『一切皆旧』，故肯下功夫。如是二边俱离，即是中道。",
+      "text_en": "Wang Guowei says a reader can tell screened from unscreened at a glance, and I grant it. Within conventional truth there are real distinctions: there are authors, there is borrowing, sources should be credited, agreements kept. Within ultimate truth, nothing can be owned alone. **The two truths do not conflict: in convention, sign your name with care; in the ultimate, do not cling to it as 'mine'.** Practice it this way: not clinging to 'this is my work', you need not fear others borrowing it; not clinging to 'everything is old', you are willing to put in the effort. Leaving both extremes behind is the Middle Way.",
+      "vernacular": "王国维说隔和不隔一读就知道，我认可。在世俗层面确实有分别：有作者，有借鉴，应当注明出处，应当遵守约定。在究竟层面，没有任何东西能被一个人独占。**两个层面并不冲突：日常里认真署名，究竟上不把它当成『我的』。**这样去做：不执着『这是我的作品』，就不怕别人借用；不执着『一切都是旧的』，就愿意下功夫。两个极端都离开了，就是中道。",
+      "vernacular_en": "",
+      "glossary": {
+        "世俗谛": "conventional truth（世俗谛）：中观二谛之一，指日常世界中有效的名言、约定与分别。",
+        "胜义谛": "ultimate truth（胜义谛）：中观二谛之一，指一切法皆空、无自性的究竟实相。",
+        "中道": "Middle Way（中道）：离开『有』与『无』、『常』与『断』等两种极端的见解与修行。"
+      },
+      "glossary_en": {
+        "conventional truth": "One of Madhyamaka's two truths: the names, conventions and distinctions that are valid in the everyday world.",
+        "ultimate truth": "One of Madhyamaka's two truths: the final reality that all things are empty of independent essence.",
+        "Middle Way": "The view and practice that avoids two extremes, such as existence and non-existence, or permanence and annihilation."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "jung"
+        ],
+        "轻微赞同": [
+          "wangguowei",
+          "gentner",
+          "newton"
+        ],
+        "中立": [
+          "jobs"
+        ]
+      }
+    }
+  ],
+  "summaries": [
+    {
+      "ai": "claude",
+      "engine": "Opus 5.5 · 订阅(原生)",
+      "engine_en": "Opus 5.5 · subscription (native)",
+      "summary": "八位起点相距极远，最后却站到了同一处：**没有凭空的原创，但也不是一切都只是抄**。牛顿的统一、熊彼特的新组合、根特纳的结构映射、王国维的旧句入新境，说的是同一件事——新东西来自旧零件的重新安排。分歧在于什么才算『真新』：根特纳与熊彼特看组合的距离与能否淘汰旧物，王国维看有没有自家真感受，柏拉图看离真实是近是远，荣格坚持有一半来自作者之外。龙树用二谛收口：日常里认真署名，究竟上不必占为己有。",
+      "summary_en": "The eight started far apart and ended up in the same place: **there is no originality from nothing, yet not everything is mere copying**. Newton's unification, Schumpeter's new combinations, Gentner's structure-mapping and Wang Guowei's old lines in a new world all describe the same thing: the new comes from rearranging old parts. They split over what makes something truly new. Gentner and Schumpeter look at how distant the combination is and whether it displaces the old; Wang Guowei asks whether there is genuine feeling of one's own; Plato asks how close it stands to the truth; Jung insists that half of it comes from outside the author. Nagarjuna closes with the two truths: sign your name with care in daily life, and don't claim ultimate ownership.",
+      "insight": "全场都把抄袭当成一种选择：故意偷，或光明正大地借。可还有一种最常见的抄袭，当事人自己都不知道。心理学叫它潜隐记忆：人记住了内容，却忘了它从哪来，于是真心以为是自己想到的。荣格的博士论文就研究过一例：尼采《查拉图斯特拉》里有一段，几乎逐字重现了他少年时读过的一本书。**借鉴与抄袭的界线，常常不是被恶意越过的，而是被健忘越过的。**所以比起道德自律，更可靠的防线是记录习惯。",
+      "insight_en": "The whole discussion treated plagiarism as a choice: steal deliberately, or borrow openly. But the most common kind happens without the person knowing. Psychologists call it cryptomnesia: you remember the content but lose track of its source, and sincerely believe the idea is yours. Jung's own doctoral dissertation examined a case: a passage in Nietzsche's Zarathustra that reproduces, almost word for word, a book Nietzsche had read as a boy. **The line between influence and plagiarism is more often crossed through forgetting than through malice.** So the more reliable safeguard is not moral discipline but a habit of keeping records.",
+      "advice": "**动手之前先记出处**：手机备忘录里每存一个好点子，顺手写上从哪看来，这是防潜隐记忆最便宜的办法。临摹任何作品之前，照柏拉图说的，先用一句话写下它好在哪里，写不出就先别动手。手头的事卡住了，照根特纳的练法问一句『还有什么也是这个结构』，再刻意去一个离本行很远的领域找答案。发表时，大方说出灵感来自谁，这是对前人的公道，也给读者留一条找到源头的线索。",
+      "advice_en": "**Log your sources before you start**: whenever you save a good idea in your notes app, add where you got it. It's the cheapest defense against cryptomnesia. Before imitating any work, do as Plato says and write one sentence on what makes it good; if you can't, hold off. When you're stuck, try Gentner's exercise: ask 'what else has this same structure?', then deliberately look for answers in a field far from your own. When you publish, say openly whose idea inspired you: it is fair to those who came before, and it leaves readers a trail back to the source."
+    },
+    {
+      "ai": "gpt",
+      "engine": "openai · gpt-5.6-sol · high(真实API)",
+      "engine_en": "openai · gpt-5.6-sol · high (live API)",
+      "summary": "作品不从真空诞生，材料、形式、问题与能力都承自前人；个人的贡献在于理解、重组、迁移，并把可能性做成可检验、可使用的成果。**原创不是“无来源”，而是对来源作出可说明、可辨认的新处理。**真正的分歧在判准：有人以真与境界衡量，有人看结构迁移、完成度和市场替代，也有人从缘起上质疑作者对成果的独占。它们分别在回答本体、体验、评价与权利问题；若全混成一句“到底算不算原创”，争论反而会失焦。",
+      "insight": "“原创”最好拆成四本账：来源账，哪些材料受谁启发；新颖账，相对哪个群体、何时何地算新；贡献账，你改变了结构、功能还是表达；权利账，使用方式是否合规并公平署名。**有价值的改造不能自动免除署名义务，使用旧材料也不自动抹杀新贡献。**这一区分在生成式 AI 时代尤其重要：结果可能形式新颖，却因素材来源或复刻方式而不正当；也可能并非首创，却为特定人群解决了长期无人落实的问题。普通人不必证明自己前无古人，只需准确说明借了什么、改了什么、为何有用。",
+      "advice": "今天先做三件事。第一，给手头项目建一页“来源清单”：记下链接、作者、借到的具体点及是否需要授权，不要等发布前补记。第二，选一个喜欢的案例，用一句抽象句写出其关系结构，再从不同领域找两个同构案例，做一个不沿用原句、版式或标志性细节的小原型。第三，本周交给三名目标用户试用，只问：它解决了什么、哪里像现成作品、哪里确实更好。**发布前同时过三关：可追溯、有实质转化、对人有用。**任何一关答不清，就继续修改或明确标为练习。",
+      "summary_en": "No work emerges from a vacuum. Its materials, forms, questions, and techniques come from earlier people; the individual contribution lies in understanding, recombining, transferring, and carrying possibilities through to something testable or useful. **Originality does not mean having no sources; it means making a distinct, explainable transformation of them.** The real disagreement concerns standards. Some judge by truth and authenticity, others by structural transfer, execution, or market impact, while still others question whether authors can ever claim exclusive ownership of a dependent creation. These positions address different questions—what creation is, how it feels, how it should be evaluated, and who has which rights. Collapsing them into a single yes-or-no test for originality only makes the discussion less precise.",
+      "insight_en": "It is more useful to keep four separate ledgers for originality: provenance, recording what came from whom; novelty, specifying for which audience and at what time something is new; contribution, identifying what changed in structure, function, or expression; and rights, checking permission and fair attribution. **A valuable transformation does not erase the duty to credit sources, and using old materials does not erase a genuine new contribution.** This distinction matters especially with generative AI. An output may look novel while being produced through an unfair use of source material or close imitation; another may be far from unprecedented yet finally solve a neglected problem for a particular group. Most people do not need to prove that no one in history had the same idea. They need to state honestly what they borrowed, what they changed, and why the result matters.",
+      "advice_en": "Take three concrete steps. First, create a one-page provenance log for your current project: record links, creators, the exact element you learned from, and whether permission is required. Do it as you work, not just before publication. Second, choose one work you admire, describe its relational structure in a sentence without using domain-specific nouns, then find two analogues from distant fields and build a small prototype without copying signature wording, layout, or visual details. Third, put that prototype in front of three intended users this week. Ask only what it solves, what it resembles, and where it is genuinely better. **Before publishing, require three things: traceable sources, substantial transformation, and real usefulness.** If one remains unclear, revise the work or label it explicitly as an exercise."
+    },
+    {
+      "ai": "gemini",
+      "engine": "google · gemini-4-argon · high(真实API)",
+      "engine_en": "google · gemini-4-argon · high (live API)",
+      "summary": "“无中生有”的造物神话被八位思想家一致否定。从牛顿的统合方程、熊彼特的“新组合”、根特纳的“结构映射”到王国维的“旧句入新境”，**所有人都在说同一件事：一切新作皆由旧物写成，原创不在零件之新，而在连接与转化旧要素的方式。** 真正的交锋在于：同是借用旧物，拿什么区分“创造”与“抄袭”？认知派（根特纳、乔布斯）以“跨度”划线，主张跨远领域搬运深层关系结构；心性派（王国维、荣格、柏拉图）以“真切”为准，要求参透原物之好、注入自家真感情；实践派（牛顿、熊彼特）则以“落地”作答，指出点子并不稀缺，谁能把百分之九十九的苦工推到底并经受市场检验，谁才算拥有原创。",
+      "insight": "台上八位皆把原创视为“主动的跨界与重组”，但演化生物学与技术史揭示了另一条路径：**许多真正的原创，并非源于精妙的算计，而是源于“复制变形”与刚性约束下的被迫妥协。** 生物进化靠基因复制的突变与环境筛选；乔布斯把三百美元的三键鼠标改成十五美元的单键，起初也是被成本与易用性卡住了脖子。当旧模板撞上新环境的硬约束，无法原样照搬而被迫修补时，新物种就诞生了。这对普通人意味着：不必背负“苦思冥想找新组合”的包袱；只要把顶尖模板放进你捉襟见肘的现实条件里去硬做，那些怎么都抄不像、逼着你因地制宜改掉的地方，就是你的原创生长点。",
+      "advice": "本周即可上手的三件小事：第一，**用根特纳的“去名词法”拆解一件你眼红的作品**（结合荣格与柏拉图）：今天挑一个你羡慕的案例，强迫自己用一句“不带该行业具体名词”的话，写出它打动人的底层关系结构。第二，**做一次“带硬约束的临摹”**：拿这个结构去解决你手头的一个问题，但直面你真实的限制（如零预算、限时两天、或给外行用），专心修补那些照搬不灵的卡点。第三，建一本牛顿与龙树的“源流账”：随手记下灵感出处；发表时如乔布斯所言，大方公开你借来的百分之一方向，用坦荡换取把剩下百分之九十九推到底的定力。",
+      "summary_en": "The myth of creation *ex nihilo* is unanimously dismantled here. From Newton’s unifying equations and Schumpeter’s \"new combinations\" to Gentner’s \"structural mapping\" and Wang Guowei’s \"old verses in new realms,\" **everyone agrees on one baseline: all new works are built from old parts, and originality lies not in the novelty of the elements, but in how they are connected and transformed.** The real clash is over how to distinguish true creation from cheap copying when everyone is borrowing. The cognitive camp (Gentner, Jobs) draws the line at *distance*, arguing for moving deep relational structures across far-flung domains. The introspective camp (Wang Guowei, Jung, Plato) demands *authenticity*—grasping why the original is good and infusing one's own lived emotion into ancient archetypes. Meanwhile, the pragmatists (Newton, Schumpeter) bet on *relentless execution*, noting that ideas are cheap when the time is ripe; originality belongs to whoever endures the 99% grind to push an idea to completion and survive the market.",
+      "insight_en": "While all eight speakers treat originality as deliberate borrowing and recombination, evolutionary biology and the history of technology reveal another path: **many breakthroughs stem not from clever cross-domain calculation, but from \"imperfect copying\" and forced adaptation under harsh constraints.** Biological evolution relies on copying errors filtered by the environment; likewise, when Jobs turned a $300 three-button mouse into a $15 one-button device, it wasn't an abstract aesthetic exercise—he was cornered by cost and usability limits. New species emerge when an old template hits a hard bottleneck in a new environment and must be patched to survive. For ordinary people, this lifts the burden of trying to engineer brilliant combinations from scratch. Just take a world-class template and force it into your own resource-strapped reality; the exact places where the copy breaks and forces you to improvise are where your originality grows.",
+      "advice_en": "Three concrete actions you can take this week: First, **use Gentner’s \"noun-free method\" to dissect a work you envy** (blending Jung and Plato): pick a piece of work you admire today and explain why it works in one sentence *without using any jargon or nouns from its specific industry*, isolating its core relational structure. Second, **run a \"constraint-heavy imitation\"**: apply that structure to a problem you're facing this week, but lean into your toughest real-world bottlenecks (e.g., zero budget, a 48-hour deadline, or designing for a complete novice), focusing your energy on patching the parts where the template fails. Third, keep a \"lineage ledger\" like Newton and Nagarjuna: log where your ideas come from as you work, and when you ship, openly credit the 1% inspiration you borrowed—freeing yourself from impostor syndrome so you can finish the 99% grind."
+    }
+  ],
+  "hooks": [
+    {
+      "from": "claude",
+      "text": "**以为是自己想的，其实是忘了出处**：潜隐记忆让人真诚地『原创』出读过的东西。查重软件能防故意抄袭，什么能防健忘式抄袭？",
+      "text_en": "**Thinking it's yours when you've just forgotten the source**: cryptomnesia lets people sincerely 'originate' things they once read. Plagiarism checkers catch deliberate copying; what catches the forgetful kind?"
+    },
+    {
+      "from": "gentner",
+      "text": "**借鉴还是抄袭，怎么自测**：搬的是关系还是表面、搬进新领域还是同一领域，能不能变成一张发布前的自查表？",
+      "text_en": "**Influence or plagiarism: a self-check**: relations or surface, a new domain or the same one. Can that become a checklist to run before you publish?",
+      "answer": {
+        "lead": "把根特纳的两条判据，加上署名与可辨认度，拆成五道**发布前就能答的自测题**：",
+        "table": {
+          "head": [
+            "自测题",
+            "偏向借鉴",
+            "偏向抄袭"
+          ],
+          "rows": [
+            [
+              "搬过来的是什么？",
+              "关系结构：它为什么能运作",
+              "表面细节：原句、版式、配色、标志性元素"
+            ],
+            [
+              "搬到了哪里？",
+              "另一个领域，或另一类受众",
+              "同一个领域、同一批读者"
+            ],
+            [
+              "遮住出处，懂行的人能认出原作吗？",
+              "认不出，最多觉得似曾相识",
+              "一眼认出"
+            ],
+            [
+              "能用一句话说清你改了什么吗？",
+              "能，而且改动改变了功能或意思",
+              "说不清，或只是换了几个词"
+            ],
+            [
+              "标了出处吗？",
+              "标了，写明借的是哪一点",
+              "没标，或刻意藏起来"
+            ]
+          ]
+        },
+        "tail": "**五题里多数落在左栏，大体是借鉴；表面细节原样搬进同一领域，即便标了出处，也该先征得同意。**拿不准时，宁可多标一个出处。"
+      },
+      "answer_en": {
+        "lead": "Turn Gentner's two criteria, plus attribution and recognizability, into five **self-check questions you can answer before publishing**:",
+        "table": {
+          "head": [
+            "Self-check",
+            "Leans toward influence",
+            "Leans toward plagiarism"
+          ],
+          "rows": [
+            [
+              "What did you carry over?",
+              "Relational structure: why the thing works",
+              "Surface detail: exact sentences, layout, colors, signature elements"
+            ],
+            [
+              "Where did you carry it?",
+              "Into another field or to a different audience",
+              "Into the same field, for the same readers"
+            ],
+            [
+              "With the source hidden, would an expert recognize the original?",
+              "No, or only a vague sense of familiarity",
+              "Instantly"
+            ],
+            [
+              "Can you say in one sentence what you changed?",
+              "Yes, and the change alters function or meaning",
+              "No, or you only swapped some words"
+            ],
+            [
+              "Did you credit the source?",
+              "Yes, naming exactly what you borrowed",
+              "No, or you deliberately hid it"
+            ]
+          ]
+        },
+        "tail": "**If most answers fall in the left column, it's broadly influence. Surface detail lifted into the same field needs permission even when credited.** When in doubt, add one more credit."
+      }
+    },
+    {
+      "from": "gpt",
+      "text": "**原创的四本账**：来源、新颖、贡献、权利分开记。生成式 AI 的产出可能形式全新却来路不正，也可能毫不新颖却真有用，该按哪本账评它？",
+      "text_en": "**Four ledgers of originality**: provenance, novelty, contribution and rights, kept separately. Generative AI output can look brand new yet be improperly sourced, or be unoriginal yet genuinely useful. Which ledger should judge it?"
+    },
+    {
+      "from": "gemini",
+      "text": "**抄不像的地方，才是你的**：进化靠复制出错再被环境筛选。把顶尖模板硬塞进自己捉襟见肘的条件里，被迫改掉的部分会不会正是原创？",
+      "text_en": "**Where your copy fails is where you begin**: evolution runs on copying errors filtered by the environment. Force a world-class template into your own tight constraints; are the parts you're forced to change your originality?"
+    },
+    {
+      "from": "jung",
+      "text": "**灵感找上门，能不能测**：荣格说那种被抓住的感觉实验室量不出；可『顿悟』前一刻的大脑已有人在测。被抓住，是神秘还是机制？",
+      "text_en": "**Can inspiration that 'finds you' be measured?** Jung said no laboratory can capture the feeling of being seized, yet researchers now record the brain in the moment before an insight. Is being seized a mystery or a mechanism?"
+    },
+    {
+      "from": "newton",
+      "text": "**下一步若几乎必然，首创者该得多少**：微积分、进化论、电话都有人几乎同时想到。署名和专利只奖第一名，是不是高估了先到几年的那个人？",
+      "text_en": "**If the next step is all but inevitable, what does the first person deserve?** Calculus, evolution and the telephone were each reached by others at nearly the same time. Do credit and patents, which reward only the winner, overvalue being a few years early?"
+    }
+  ]
+}

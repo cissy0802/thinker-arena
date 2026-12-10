@@ -110,16 +110,6 @@
       "brief": "选角方向：巴菲特（捐赠承诺）、卡内基式财富福音可由马斯克或黄仁勋对位、莫斯式礼物理论可由列维-斯特劳斯代位、墨子（兼爱）、孟子、罗尔斯、皮凯蒂、托克维尔（结社与公益）、彼得·辛格式有效利他可由萨姆·哈里斯代位、尼采（施舍与怨恨）。与已辩『什么样的不平等可接受』『市场的道德边界』区分：焦点是私人财富行公共之事的正当性。"
     },
     {
-      "id": "is-anything-original",
-      "votes": 0,
-      "q": "世上还有真正的原创吗？",
-      "q_en": "Is anything truly original?",
-      "note": "牛顿说自己站在巨人肩上，毕加索据说讲『好艺术家抄，伟大的艺术家偷』。所有创作都是旧元素的重组吗？如果是，借鉴与抄袭的界线又画在哪？",
-      "note_en": "Newton said he stood on the shoulders of giants; Picasso is said to have claimed that good artists copy and great artists steal. Is every creation a recombination of old parts? If so, where is the line between influence and plagiarism?",
-      "cat": "meta",
-      "brief": "选角方向：牛顿、本雅明（机械复制时代的艺术作品）、托马斯·库恩（范式转换）、荣格（集体无意识与原型）、德德雷·根特纳（类比思维）、王国维（境界说）、苏轼、柏拉图（模仿说）、乔布斯、桑塔格。与已辩『跨学科思维模型』『数学是发现还是发明』区分：焦点是创作中新与旧的关系。"
-    },
-    {
       "id": "science-and-ought",
       "votes": 0,
       "q": "科学能告诉我们『应该』怎么做吗？",
@@ -269,6 +259,16 @@
       "note_en": "Some predict a billion-dollar company with a single employee is coming soon. Firms hire many people because of the cost of coordination and trust; when AI can code, handle customers and run marketing, what part of an organisation still needs people?",
       "cat": "work",
       "brief": "引子：科斯《企业的性质》（交易成本决定企业边界）、奥特曼『一人独角兽』之说。选角方向：亚当·斯密（分工）、熊彼特（企业家）、德鲁克、马克思（谁占有生产资料）、纳瓦尔（杠杆：代码与媒体）、里德·霍夫曼、黄仁勋、奥特曼、涂尔干（分工与团结）、埃莉诺·奥斯特罗姆。与已辩『能外包的都该外包吗』『AI 取代工作后的存在危机』区分：焦点是组织为何存在、边界在哪。"
+    },
+    {
+      "id": "ai-learned-from-artists",
+      "votes": 0,
+      "q": "AI 学了千万人的作品，该付钱吗？",
+      "q_en": "AI learned from millions of creators. Should it pay them?",
+      "note": "模型读遍画作、文章、代码才学会创作，原作者没同意、也没拿到钱。这算像人一样的『学习』，还是一种需要授权和分成的使用？",
+      "note_en": "Models learn to create by taking in paintings, articles and code whose authors never agreed and were never paid. Is that 'learning' the way people learn, or a use that calls for permission and a share of the proceeds?",
+      "cat": "ethics",
+      "brief": "选角方向：洛克（劳动财产论）、马克思（一般智力）、本雅明、奥斯特罗姆（公地治理）、哈耶克、杨立昆/辛顿、桑德尔。与已辩『世上还有真正的原创吗』区分：那场问新旧关系，这场问授权与分配。"
     }
   ],
   "debated": [
@@ -1671,6 +1671,13 @@
       "q_en": "Is moving back home admitting defeat?",
       "date": "2026-12-09",
       "cat": "work"
+    },
+    {
+      "id": "is-anything-original",
+      "q": "世上还有真正的原创吗？",
+      "q_en": "Is anything truly original?",
+      "date": "2026-12-10",
+      "cat": "meta"
     }
   ]
 }

@@ -235,6 +235,7 @@
 - [ ] 工资，该不该公开？  <!--pay-transparency-->
 - [ ] 公司是一个家，还是一支球队？  <!--company-as-family-->
 - [ ] 相濡以沫，真的不如相忘于江湖吗？  <!--forget-in-rivers-and-lakes-->
+- [ ] 碳基生命，只是硅基智能的铺垫吗？  <!--carbon-bootloader-for-silicon-->
 - [x] 回老家，算不算认输？ — 2026-12-09  <!--back-to-hometown-->
 
 ---

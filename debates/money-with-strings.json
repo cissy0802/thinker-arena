@@ -1,0 +1,854 @@
+{
+  "id": "money-with-strings",
+  "question": "父母出了钱，就能替你做主吗？",
+  "question_en": "If your parents paid, do they get to decide?",
+  "sub": "首付、婚礼、带娃，领了这份情，还能不能说『这件事我自己定』？",
+  "sub_en": "Down payment, wedding, childcare: once you've accepted the help, can you still say 'I'll decide this one myself'?",
+  "date": "2026-12-11",
+  "participants": [
+    "adler",
+    "kongzi",
+    "becker",
+    "beauvoir",
+    "locke",
+    "trivers",
+    "buddha"
+  ],
+  "casting": [
+    {
+      "id": "adler",
+      "reason": "他用课题分离划界：后果落在谁身上就是谁的课题，收了钱又憋气才是真依赖。",
+      "reason_en": "He draws the line with the separation of tasks: whoever bears the consequences owns the task, and taking the money while seething in silence is the real dependence."
+    },
+    {
+      "id": "kongzi",
+      "reason": "他把孝讲成『敬』而非『从』：父母的钱是慈爱不是买卖，子女可以几谏、可以不从，但要当面说、不背后怨。",
+      "reason_en": "He frames filial duty as respect rather than obedience: parental money is kindness, not a purchase, and a child may gently disagree and even decline, so long as it is said face to face, not grumbled behind backs."
+    },
+    {
+      "id": "becker",
+      "reason": "他拿『坏孩子定理』说话：父母出资改变子女选择是机制而非背叛，真正的毛病是隐含条件不标价。",
+      "reason_en": "He argues from the rotten kid theorem: parental money shaping children's choices is a mechanism, not a betrayal; the real problem is that the implicit conditions carry no price tag."
+    },
+    {
+      "id": "beauvoir",
+      "reason": "她指出家里的钱常按性别流动，经济上的依附会变成灵魂的依附，先有拒绝的能力才谈得上自由接受。",
+      "reason_en": "She points out that family money often flows along sex lines and that economic dependence turns into dependence of the soul; only someone able to refuse is free to accept."
+    },
+    {
+      "id": "locke",
+      "reason": "他给亲权划了期限：成年即到期，感恩终身但不等于服从；钱若附条件就该事先写成契约，人身选择不可让渡。",
+      "reason_en": "He puts an expiry date on parental power: it ends at adulthood, and lifelong gratitude is not obedience. Conditions on money belong in an upfront contract, and personal choices are inalienable."
+    },
+    {
+      "id": "trivers",
+      "reason": "他用亲代-子代冲突把温情还原成算式：父母想管是投资者本能，理解这一点不妨碍你说不。",
+      "reason_en": "He reduces the sentiment to arithmetic with parent-offspring conflict: parents wanting control is an investor's instinct, and understanding that doesn't stop you from saying no."
+    },
+    {
+      "id": "buddha",
+      "reason": "他以《善生经》讲父母子女互有责任、都不是筹码，挂着回报的给不叫布施，紧抓账本的两边都苦。",
+      "reason_en": "Drawing on the Sigālovāda Sutta, he holds that parents and children owe each other duties and neither is a bargaining chip; giving with an eye on the return isn't generosity, and both sides clutching the ledger suffer."
+    }
+  ],
+  "posts": [
+    {
+      "id": "p01",
+      "round": 1,
+      "thinker": "kongzi",
+      "reply_to": null,
+      "text": "《论语》有言：「事父母几谏，见志不从，又敬不违，劳而不怨。」父母出其财，非市也，慈也；子受之，当思所以报。然**报恩在敬其心，不在从其令**。婚嫁、居处、养孙，父母之言皆出于爱；子有异见，婉言几谏可也。若父以财为辔，是父不父；子受其财而背怨其言，是子不子。",
+      "text_en": "The Analects say: 'In serving your parents, remonstrate gently. If they will not follow you, stay respectful and do not defy them; labor on without resentment.' When parents give their wealth, it is not a sale; it is kindness. The child who accepts it should think of how to repay. But **repaying kindness means honoring their hearts, not obeying their orders**. On marriage, housing and raising grandchildren, parents speak out of love; a child who sees it differently may remonstrate gently. A father who uses money as a bridle is no father; a child who takes the money and grumbles behind their back is no child.",
+      "vernacular": "《论语》里说：「侍奉父母，他们有过错要委婉地劝；见他们不听，仍要恭敬、不去顶撞，再操劳也不抱怨。」父母拿出钱来，不是做买卖，是慈爱；孩子接受了，就该想着怎么回报。可是**回报恩情在于敬重他们的心意，不在于听从他们的命令**。结婚、住哪、带孙子，父母说的话都出于爱；孩子有不同看法，委婉地劝就好。如果做父亲的拿钱当缰绳，那就不像父亲；如果做孩子的拿了钱又在背后埋怨，那也不像孩子。",
+      "vernacular_en": "",
+      "glossary": {
+        "几谏": "gentle remonstrance（几谏）：《论语·里仁》语，子女对父母的过失要委婉、轻声地劝，劝而不听仍保持敬意。"
+      },
+      "glossary_en": {
+        "remonstrate gently": "From Analects 4.18: a child should point out a parent's mistake softly and tactfully, and stay respectful even if the advice is ignored."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "buddha"
+        ],
+        "轻微赞同": [
+          "locke",
+          "trivers"
+        ],
+        "中立": [
+          "becker"
+        ],
+        "轻微反对": [
+          "adler",
+          "beauvoir"
+        ]
+      }
+    },
+    {
+      "id": "p02",
+      "round": 1,
+      "thinker": "locke",
+      "reply_to": null,
+      "text": "我在《政府论》里说过：亲权是为了孩子还不能运用理性时，替他照看；**等孩子到了能自己判断的年纪，这份权力就到期了**。之后留下的是尊敬与感恩，那是终身的，但感恩不等于服从。钱也一样：赠与一旦完成，就成了你的财产；要附条件，就该在给之前说清楚，那叫契约。最糟的是给时说『不图什么』，事后才拿出账本。",
+      "text_en": "I argued in the Two Treatises that parental power exists to look after children while they cannot yet use their own reason. **Once a child reaches the age of judgment, that power expires.** What remains is honor and gratitude, which last a lifetime, but gratitude is not obedience. Money works the same way. A completed gift becomes your property. If there are conditions, they should be stated before the money changes hands; that is called a contract. The worst case is saying 'we want nothing for it' at the time and bringing out the ledger later.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "亲权": "paternal power（亲权）：洛克《政府论》下篇的概念，指父母为抚育未成年子女而暂时拥有的管教权，子女成年即告终止，与政治权力有别。"
+      },
+      "glossary_en": {
+        "parental power": "Locke's term (he also says 'paternal power') in the Second Treatise for the temporary authority parents hold to raise children who cannot yet govern themselves; it ends at adulthood and differs from political power."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "adler",
+          "beauvoir"
+        ],
+        "轻微赞同": [
+          "becker"
+        ],
+        "中立": [
+          "trivers"
+        ],
+        "疑惑": [
+          "kongzi"
+        ]
+      }
+    },
+    {
+      "id": "p03",
+      "round": 1,
+      "thinker": "becker",
+      "reply_to": null,
+      "text": "先别急着谈道德，看激励。我提过『坏孩子定理』：只要一家之主足够利他、掌握大部分资源，连自私的孩子也会顾全家庭总收入而规矩做事。换句话说，**父母出钱本来就会改变你的选择，这不是背叛，是机制**。问题在价格不透明：首付三十万，换的是每周回家吃饭、孩子随谁姓，还是装修听他们的？不标价的交易，最容易越收越贵。",
+      "text_en": "Before we moralize, look at the incentives. I proposed the 'rotten kid theorem': if the head of a family is altruistic enough and controls most of the resources, even a selfish child will behave in ways that serve the family's total income. In other words, **parental money changes your choices by design. That isn't betrayal; it's how the mechanism works.** The trouble is that the price isn't posted. Does a 300,000 down payment buy Sunday dinners every week, the grandchild's surname, or a say over the renovation? An unpriced deal tends to grow more expensive over time.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "坏孩子定理": "rotten kid theorem（坏孩子定理）：贝克尔1974年提出，若家长足够利他并通过转移支付调节各成员收入，即便自私的子女也有动机做对全家最有利的事。"
+      },
+      "glossary_en": {
+        "rotten kid theorem": "Becker's 1974 result: if a family head is altruistic enough and redistributes income through transfers, even selfish children have an incentive to act in the family's overall interest."
+      },
+      "reactions": {
+        "轻微赞同": [
+          "trivers"
+        ],
+        "中立": [
+          "adler"
+        ],
+        "轻微反对": [
+          "kongzi",
+          "locke"
+        ],
+        "强烈反对": [
+          "buddha"
+        ],
+        "疑惑": [
+          "beauvoir"
+        ]
+      }
+    },
+    {
+      "id": "p04",
+      "round": 1,
+      "thinker": "trivers",
+      "reply_to": null,
+      "text": "我1974年写过亲代-子代冲突：孩子与父母只共享一半基因，所以父母愿给的，总比孩子想要的少一点，期待的回报又多一点。冲突写在算式里，不是谁人品差。祖父母出钱带孙，从基因看是在投资自己那四分之一。**所以别把『他们想管』读成不爱，那恰恰是投资者的本能。**但本能只给倾向，不给判决：你可以理解他们，照样说不。",
+      "text_en": "In 1974 I wrote about parent-offspring conflict. A child shares only half its genes with each parent, so parents always want to give a little less than the child wants and expect a little more in return. The conflict is built into the arithmetic; it isn't anyone's character flaw. Grandparents paying for childcare are, genetically speaking, investing in their own quarter share. **So don't read 'they want control' as 'they don't love me'. It is exactly an investor's instinct.** But instinct gives you a tendency, not a verdict. You can understand them and still say no.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "亲代-子代冲突": "parent-offspring conflict（亲代-子代冲突）：特里弗斯1974年提出，父母与子女的遗传利益并不完全一致，因此在投资多少、何时断奶、子女如何行事上天然存在分歧。"
+      },
+      "glossary_en": {
+        "parent-offspring conflict": "Trivers's 1974 theory: because parents and offspring do not share identical genetic interests, they naturally disagree over how much to invest, when to wean, and how the offspring should behave."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "becker"
+        ],
+        "轻微赞同": [
+          "adler"
+        ],
+        "中立": [
+          "locke"
+        ],
+        "轻微反对": [
+          "kongzi"
+        ],
+        "疑惑": [
+          "buddha",
+          "beauvoir"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "round": 1,
+      "thinker": "buddha",
+      "reply_to": null,
+      "text": "我曾对善生讲过，父母对子女有五事：教他离恶向善、学一门手艺、为他婚配、适时交付家产；子女对父母也有五事：供养、代劳、守家风、配得上家产、身后祭奠。两边都是责任，**没有一边是可以拿来交换的筹码**。布施若心里挂着回报，就不是布施，是放贷；收的人若只想着怎么摆脱，也是执着。",
+      "text_en": "I once told Sigālaka that parents owe their children five things: steer them from wrong, encourage the good, teach them a trade, see them suitably married, and hand over the inheritance in due time. Children owe parents five things too: support them, do their work, keep the family's ways, prove worthy of the inheritance, and honor them after death. Both lists are duties. **Neither side is a bargaining chip.** A gift given with an eye on the return is not dāna; it is a loan. And the one who receives while only thinking of how to break free is clinging too.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "善生": "Sigālaka（善生）：《善生经》中的青年，佛陀为他讲在家人对父母、师长、妻子、朋友等六方各自的义务。",
+        "布施": "dāna（布施）：佛教六度之首，把财物、知识或安心无所求地给予他人。"
+      },
+      "glossary_en": {
+        "Sigālaka": "The young householder of the Sigālovāda Sutta, to whom the Buddha explains the mutual duties between a layperson and six kinds of people, parents included.",
+        "dāna": "Generosity, the first of the Buddhist perfections: giving goods, teaching or reassurance without seeking anything back."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "kongzi"
+        ],
+        "轻微赞同": [
+          "trivers"
+        ],
+        "中立": [
+          "adler"
+        ],
+        "轻微反对": [
+          "becker"
+        ],
+        "疑惑": [
+          "beauvoir"
+        ]
+      }
+    },
+    {
+      "id": "p06",
+      "round": 1,
+      "thinker": "adler",
+      "reply_to": null,
+      "text": "我讲课题分离，只问一句：这是谁的课题？判断很简单——**这个选择的后果最终落在谁身上，就是谁的课题**。房子你住，婚礼是你的婚礼，孩子是你的孩子；父母要不要出钱、出了钱失不失望，是他们的课题。接受帮助不等于交出课题。很多人收了钱又憋着气，是想既拿好处又不必鼓起勇气说不，那才是真正的依赖。",
+      "text_en": "I talk about the separation of tasks, and I ask one thing: whose task is this? The test is simple. **Whoever ultimately bears the consequences of a choice owns that task.** You live in the flat, it's your wedding, it's your child. Whether your parents pay, and whether they're disappointed afterward, is their task. Accepting help does not mean handing over your task. Many people take the money and then seethe in silence because they want the benefit without the courage to say no. That is the real dependence.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "课题分离": "separation of tasks（课题分离）：阿德勒心理学的常用表述，先分清一件事的后果由谁承担、因而是谁的课题，不干涉他人的课题，也不让他人干涉自己的。"
+      },
+      "glossary_en": {
+        "separation of tasks": "A core idea in popular accounts of Adlerian psychology: first work out who bears the consequences of a matter, and so whose task it is; don't intrude on others' tasks or let them intrude on yours."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "locke",
+          "beauvoir"
+        ],
+        "轻微赞同": [
+          "becker"
+        ],
+        "轻微反对": [
+          "trivers"
+        ],
+        "强烈反对": [
+          "kongzi"
+        ],
+        "中立": [
+          "buddha"
+        ]
+      }
+    },
+    {
+      "id": "p07",
+      "round": 1,
+      "thinker": "beauvoir",
+      "reply_to": null,
+      "text": "我得提醒诸位，这笔钱流向谁、附着什么，常常分性别。父母给儿子付首付，房本写儿子；给女儿的，叫陪嫁或干脆没有，却要她婚后多回娘家、多带孩子。**依附的经济处境，会一点点变成依附的灵魂。**我二十出头就靠教书养活自己，不是因为父母不爱我，而是不想让任何人的爱成为我的处境。",
+      "text_en": "Let me point out that who the money goes to, and what is attached to it, often depends on sex. Parents pay a son's down payment and put the deed in his name; a daughter gets a dowry, or nothing at all, yet is expected to visit home more and do more of the childcare after she marries. **An economically dependent situation slowly becomes a dependent soul.** In my early twenties I supported myself by teaching. Not because my parents didn't love me, but because I didn't want anyone's love to become my situation.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "处境": "situation（处境）：存在主义术语，指一个人被抛入其中的具体条件（经济、身体、社会地位等）；波伏娃强调自由总是在处境中实现，也被处境限制。"
+      },
+      "glossary_en": {
+        "situation": "An existentialist term for the concrete conditions a person is thrown into (economic, bodily, social); Beauvoir stressed that freedom is always exercised within, and limited by, a situation."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "adler"
+        ],
+        "轻微赞同": [
+          "locke",
+          "trivers"
+        ],
+        "中立": [
+          "buddha"
+        ],
+        "轻微反对": [
+          "kongzi"
+        ],
+        "疑惑": [
+          "becker"
+        ]
+      }
+    },
+    {
+      "id": "p08",
+      "round": 2,
+      "thinker": "kongzi",
+      "reply_to": "p06",
+      "text": "阿德勒以后果分课题，似明而实疏。婚者，合二姓之好；孙之所养，祖父母日夜劳之。**一家之事，其果岂止落于一身？**截然分之，则亲如路人。然吾亦不取以财挟子者：父母于子之志，亦当有敬。分则疏，挟则怨，其间唯礼可以调之——事先言明，事后不责。",
+      "text_en": "Adler sorts tasks by who bears the consequences. It sounds clear but it is careless. A marriage joins two families; grandparents labor day and night raising the grandchild. **When does a family matter's outcome fall on one person alone?** Cut things apart that sharply and kin become strangers. Yet I do not side with parents who use money to hold children hostage either; parents owe respect to their children's aims as well. Separation breeds distance, leverage breeds resentment, and only li can steer between them: say it plainly beforehand, and don't reproach afterward.",
+      "vernacular": "阿德勒按后果来划分课题，看似清楚，其实粗疏。婚姻是两个家庭的结合；孙子的养育，祖父母日夜操劳。**一家人的事，后果哪里只落在一个人身上？**硬生生切开，亲人就成了路人。不过我也不赞成拿钱要挟孩子：父母对孩子的志向，也该有一份敬重。切得太开就疏远，拿钱要挟就生怨，两者之间只有靠礼来调和——事先把话说明白，事后不再追究。",
+      "vernacular_en": "",
+      "glossary": {
+        "礼": "li（礼）：儒家所说的礼，不只是礼节，而是让人与人各安其位、彼此相敬的行为规范与分寸。"
+      },
+      "glossary_en": {
+        "li": "The Confucian notion of ritual propriety: not mere etiquette but the norms and sense of measure that let people hold their proper places and treat one another with respect."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "buddha"
+        ],
+        "轻微赞同": [
+          "trivers",
+          "becker"
+        ],
+        "轻微反对": [
+          "adler"
+        ],
+        "疑惑": [
+          "beauvoir"
+        ],
+        "中立": [
+          "locke"
+        ]
+      }
+    },
+    {
+      "id": "p09",
+      "round": 2,
+      "thinker": "locke",
+      "reply_to": "p03",
+      "text": "贝克尔先生主张把首付标价，我同意要说清；但他漏了一件事：**有些东西不能卖，因为它本来就不归卖方所有**。与谁结婚、孩子叫什么、住在哪座城，属于成年人不可让渡的自由，父母无权买，你也不该以三十万的价格交出去。可以谈的是钱本身的条件：借而不赠、写明还法。把人身选择写进价目表，契约就成了卖身契。",
+      "text_en": "Mr. Becker wants the down payment priced, and I agree it should be spelled out. But he misses something: **some things cannot be sold, because they never belonged to the seller in the first place.** Whom you marry, what your child is called, which city you live in: these are an adult's inalienable freedoms. Parents have no right to buy them, and you should not hand them over for 300,000. What can be negotiated are the terms on the money itself: a loan rather than a gift, with repayment written down. Put personal choices on the price list and a contract turns into a deed of servitude.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "不可让渡": "inalienable（不可让渡）：洛克式自然权利观念，某些权利（如生命、自由）属于人自身，不能通过买卖或契约转让给他人。"
+      },
+      "glossary_en": {
+        "inalienable": "In the Lockean natural-rights tradition, certain rights such as life and liberty belong to the person and cannot be transferred to anyone by sale or contract."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "adler",
+          "beauvoir"
+        ],
+        "轻微赞同": [
+          "kongzi"
+        ],
+        "轻微反对": [
+          "becker"
+        ],
+        "中立": [
+          "trivers",
+          "buddha"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "round": 2,
+      "thinker": "becker",
+      "reply_to": "p05",
+      "text": "佛陀说布施不该挂着回报，很美，可现实里的代际转移大多带着隐含条件，而且条件未必是坏事：**回家吃饭、让老人看孙子，本身就是在付对方真正想要的那种回报**。与其假装无条件，不如承认是交换，再谈一个双方都受得了的价。没标价的东西，往往被收了最高的价——用内疚来付。",
+      "text_en": "The Buddha says a gift shouldn't carry an eye on the return. Lovely. But in real life most transfers between generations come with implicit conditions, and conditions aren't necessarily bad. **Coming home for dinner and letting the grandparents see the baby are payment in exactly the currency the other side wants.** Rather than pretend there are no strings, admit it's an exchange and negotiate a price both sides can live with. Things without a price tag usually end up costing the most, and the bill is paid in guilt.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "代际转移": "intergenerational transfer（代际转移）：经济学用语，指父母与子女之间的金钱、房产、时间照料等资源流动，方向可上可下。"
+      },
+      "glossary_en": {
+        "transfers between generations": "Economists' term for flows of money, property and caregiving time between parents and children, in either direction."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "trivers"
+        ],
+        "轻微赞同": [
+          "locke"
+        ],
+        "中立": [
+          "adler"
+        ],
+        "轻微反对": [
+          "kongzi",
+          "beauvoir"
+        ],
+        "强烈反对": [
+          "buddha"
+        ]
+      }
+    },
+    {
+      "id": "p11",
+      "round": 2,
+      "thinker": "trivers",
+      "reply_to": "p07",
+      "text": "波伏娃说钱的流向分性别，我这边的算式能解释一部分：**父母常把亲代投资偏向他们预期回报更高的那个孩子**，在父系传承的社会里，往往是儿子。可解释不等于辩护。算式恰恰揭穿了『都是为你好』里也有父母自己的账。看清这一点，女儿就不必为『给得少、要得多』而自责。",
+      "text_en": "Beauvoir says the money flows along sex lines, and my arithmetic explains part of that. **Parents often tilt their parental investment toward whichever child they expect to yield the higher return**, and in societies where descent runs through the male line, that is often the son. But explaining is not excusing. The arithmetic exposes that 'it's all for your own good' contains the parents' own accounts too. Once she sees that, a daughter need not blame herself for being given less and asked for more.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "亲代投资": "parental investment（亲代投资）：特里弗斯1972年定义，父母为某个子代付出、从而减少投资其他子代能力的任何资源与照料。"
+      },
+      "glossary_en": {
+        "parental investment": "Trivers's 1972 definition: any resources or care a parent gives one offspring at the cost of the ability to invest in others."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "beauvoir"
+        ],
+        "轻微赞同": [
+          "becker",
+          "adler"
+        ],
+        "中立": [
+          "locke"
+        ],
+        "轻微反对": [
+          "kongzi"
+        ],
+        "疑惑": [
+          "buddha"
+        ]
+      }
+    },
+    {
+      "id": "p12",
+      "round": 2,
+      "thinker": "buddha",
+      "reply_to": "p09",
+      "text": "贝克尔说用内疚付最贵，我同意。但你开的药是把账算得更清，我看到的是：**账算得再清，抓着账本的心还是苦的**。父母把三十万记一辈子，儿女把三十万背一辈子。我不劝人假装无条件，我劝人看清：给的时候能放下，才叫给；收的时候知恩而不被恩绑住，才叫收。条件可以谈，执着谈不掉。",
+      "text_en": "Becker says guilt is the costliest currency, and I agree. But your cure is keeping cleaner books, and what I see is this: **however clean the books, the mind that clutches them still suffers.** Parents remember the 300,000 for life; children carry it for life. I don't ask anyone to pretend there are no conditions. I ask them to see clearly: only giving that can let go is giving, and only receiving that knows the kindness without being bound by it is receiving. Conditions can be negotiated. Clinging cannot.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "执着": "upādāna（执着）：佛教所说的取，即对事物、关系或自我的紧抓不放，被视为苦的直接来源之一。"
+      },
+      "glossary_en": {
+        "Clinging": "Upādāna in Buddhist teaching: grasping at things, relationships or a self, seen as one of the immediate sources of suffering."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "kongzi"
+        ],
+        "轻微赞同": [
+          "adler"
+        ],
+        "中立": [
+          "trivers",
+          "locke"
+        ],
+        "轻微反对": [
+          "becker"
+        ],
+        "疑惑": [
+          "beauvoir"
+        ]
+      }
+    },
+    {
+      "id": "p13",
+      "round": 2,
+      "thinker": "adler",
+      "reply_to": "p08",
+      "text": "孔子说一家之事后果不止一人，没错，所以才更要分清哪一部分是谁的。祖父母带孙辛苦，那份辛苦是他们的选择；孩子怎么养，仍是孩子父母的课题。**分清课题不是疏远，恰恰是为了能真正合作。**不分清，就只剩谁出钱谁说了算，或者谁憋屈谁冷战。别等吵起来，先坐下把『谁决定什么』一项项说出来。",
+      "text_en": "Confucius says a family matter never lands on just one person. True, and that is exactly why we must sort out which part belongs to whom. The grandparents' hard work with the baby is their choice; how the child is raised remains the parents' task. **Separating tasks isn't distance; it is what makes real cooperation possible.** Without it, all you have left is 'whoever pays decides' or 'whoever is aggrieved goes cold'. Don't wait for the fight. Sit down first and go through, item by item, who decides what.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "locke"
+        ],
+        "轻微赞同": [
+          "beauvoir",
+          "becker"
+        ],
+        "中立": [
+          "trivers"
+        ],
+        "轻微反对": [
+          "kongzi"
+        ],
+        "疑惑": [
+          "buddha"
+        ]
+      }
+    },
+    {
+      "id": "p14",
+      "round": 2,
+      "thinker": "beauvoir",
+      "reply_to": "p02",
+      "text": "洛克先生说条件该事先讲明、写成契约。可契约的前提是双方都能走开。**一个在房价面前毫无退路的年轻人，签的不是契约，是投降书。**所以光讲『有言在先』不够，还得问：你有没有拒绝这笔钱的能力？没有，就先去造这个能力，哪怕晚三年买房、住小一点。自由从来有价，可卖掉它更贵。",
+      "text_en": "Mr. Locke says conditions should be stated in advance and written into a contract. But a contract presupposes that both parties can walk away. **A young person with no way out against today's housing prices isn't signing a contract; they're signing a surrender.** So 'say it up front' isn't enough. You also have to ask: are you able to refuse this money? If not, build that ability first, even if it means buying three years later or living somewhere smaller. Freedom always has a price, but selling it costs more.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "adler"
+        ],
+        "轻微赞同": [
+          "trivers",
+          "buddha"
+        ],
+        "中立": [
+          "kongzi"
+        ],
+        "轻微反对": [
+          "becker"
+        ],
+        "疑惑": [
+          "locke"
+        ]
+      }
+    },
+    {
+      "id": "p15",
+      "round": 3,
+      "thinker": "kongzi",
+      "reply_to": null,
+      "text": "诸子之论，吾取其三：洛克之有言在先，阿德勒之各明其责，波伏娃之能辞而后能受。**受恩而不失其志，敬亲而不废其言**，斯可矣。为子者，受财之前问父母所望；有所不从，当面陈之，勿背而怨之。为父母者，与则与之，勿以为质。至于常归省视，此非偿债，礼也，亦情也。",
+      "text_en": "From what you have all said, I take three things: Locke's 'say it beforehand', Adler's 'each knows his own responsibility', and Beauvoir's 'only one who can refuse can truly accept'. **Accept kindness without losing your own aims; honor your parents without falling silent.** That is enough. As a child: before taking the money, ask what your parents hope for; where you cannot comply, say so to their face, never grumble behind their backs. As a parent: if you give, then give, and don't hold it as a pledge. As for visiting home often, that is not paying off a debt. It is li, and it is love.",
+      "vernacular": "诸位的说法，我取其中三点：洛克的事先说明，阿德勒的各自明白自己的责任，波伏娃的能拒绝才能真正接受。**接受恩情而不丢掉自己的志向，敬重父母而不把自己的话咽下去**，这就够了。做子女的，拿钱之前问清父母的期望；有不能听从的，当面讲出来，不要背后埋怨。做父母的，给就痛快给，别把它当抵押。至于常回家看看，那不是还债，是礼，也是情。",
+      "vernacular_en": "",
+      "glossary": {
+        "省视": "visiting home（省视）：古称归省，子女回家探望、问候父母起居。"
+      },
+      "glossary_en": {
+        "visiting home": "In classical usage, children returning to check on their parents' wellbeing and pay their respects."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "buddha",
+          "locke"
+        ],
+        "轻微赞同": [
+          "adler",
+          "beauvoir",
+          "becker",
+          "trivers"
+        ]
+      }
+    },
+    {
+      "id": "p16",
+      "round": 3,
+      "thinker": "locke",
+      "reply_to": null,
+      "text": "我的结论：感恩终身，服从有期。给普通人三条做法：一，**拿钱之前先分清这是赠与还是借款**，借款就写借条、约定还法，最省日后口舌；二，列一张『不随钱走』的清单——配偶、生育、孩子的教育、在哪座城生活——提前温和地告诉父母；三，其余如装修风格、婚礼排场，不妨让给出钱的一方，算是回应他们的心意。让小事，守大事。",
+      "text_en": "My conclusion: gratitude is for life; obedience has an expiry date. Three practical steps. First, **before you take the money, settle whether it is a gift or a loan.** If it's a loan, write an IOU and agree on repayment; it saves endless arguments later. Second, make a list of what doesn't come with the money (your spouse, whether to have children, your children's schooling, which city you live in) and tell your parents gently, in advance. Third, the rest, such as the décor or the size of the wedding, you can cede to whoever is paying, as a way of honoring their goodwill. Give ground on small things; hold firm on big ones.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "adler",
+          "becker"
+        ],
+        "轻微赞同": [
+          "kongzi",
+          "beauvoir"
+        ],
+        "中立": [
+          "trivers",
+          "buddha"
+        ]
+      }
+    },
+    {
+      "id": "p17",
+      "round": 3,
+      "thinker": "becker",
+      "reply_to": null,
+      "text": "我修正一点：洛克说得对，有些选择不该进价目表。可剩下的部分，仍得定价。建议：**把隐含条件说出口，问父母一句『您出这笔钱，心里希望我们怎么做？』**答案往往比你担心的少，也比你想的具体。然后对照自己的承受力：给得起就答应，给不起就少拿或不拿。还有，兄弟姐妹之间拿了多少，最好摊开；暗里的不公平最伤家。",
+      "text_en": "Let me amend my view. Locke is right that some choices don't belong on the price list. But the rest still needs a price. My advice: **say the implicit conditions out loud. Ask your parents, 'When you give us this, what are you hoping we'll do?'** The answer is usually less than you fear and more specific than you'd guess. Then weigh it against what you can bear: if you can pay that price, agree; if you can't, take less or take nothing. And what each sibling has received is best put on the table. Hidden unfairness does the most damage to a family.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "locke"
+        ],
+        "轻微赞同": [
+          "adler",
+          "trivers",
+          "beauvoir"
+        ],
+        "中立": [
+          "kongzi"
+        ],
+        "轻微反对": [
+          "buddha"
+        ]
+      }
+    },
+    {
+      "id": "p18",
+      "round": 3,
+      "thinker": "trivers",
+      "reply_to": null,
+      "text": "我的总结：冲突是本能，自欺是常态。父母会真心相信『全是为你好』，你也会真心相信『我根本不欠什么』，两边都在自我欺骗。**承认双方都有私心，反而是和解的起点。**实操上：被唠叨时，在心里把它翻译成『他们在护着自己的投资』，火气能小一半；再给他们一个看得见的回报，比如固定带孩子去看祖父母——不是还债，是回应那份本能里最温柔的部分。",
+      "text_en": "My summary: conflict is instinct, and self-deception is the norm. Parents sincerely believe 'it's all for your own good'; you sincerely believe 'I don't owe anything'. Both sides are deceiving themselves. **Admitting that both sides have their own interests is, paradoxically, where reconciliation begins.** In practice: when you're being nagged, translate it in your head into 'they're protecting their investment', and your anger drops by half. Then give them a return they can see, such as bringing the kids to their grandparents on a regular schedule. Not to pay off a debt, but to answer the gentlest part of that instinct.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "自我欺骗": "self-deception（自我欺骗）：特里弗斯的理论，人会把不利于自己的信息压到意识之外，以便更真诚地说服他人，也说服自己。"
+      },
+      "glossary_en": {
+        "self-deception": "Trivers's theory that people push inconvenient information out of awareness so they can persuade others, and themselves, more convincingly."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "becker"
+        ],
+        "轻微赞同": [
+          "adler",
+          "buddha"
+        ],
+        "中立": [
+          "locke"
+        ],
+        "轻微反对": [
+          "kongzi"
+        ],
+        "疑惑": [
+          "beauvoir"
+        ]
+      }
+    },
+    {
+      "id": "p19",
+      "round": 3,
+      "thinker": "buddha",
+      "reply_to": null,
+      "text": "诸位所说，我合成一句：**给与收都可以有心意，不可以有绳子**。可以修习三件事：收钱前，静坐片刻，看自己是因感激而收，还是因害怕而收——若是害怕，宁可少收；父母说重话时，先觉察胸口那股委屈，不急着回嘴，过一夜再谈；每月为父母做一件不为任何回报的小事，让关系里留一块不记账的地方。",
+      "text_en": "Let me gather what you've all said into one line: **giving and receiving can carry feeling, but they must not carry strings.** Three things to practice. Before accepting money, sit quietly for a moment and see whether you're taking it out of gratitude or out of fear; if it's fear, take less. When your parents say something harsh, first notice the hurt rising in your chest, don't answer back right away, and talk the next day. And once a month, do one small thing for your parents that seeks nothing back, so the relationship keeps one place where no one is keeping score.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "kongzi"
+        ],
+        "轻微赞同": [
+          "adler",
+          "trivers",
+          "beauvoir"
+        ],
+        "中立": [
+          "locke"
+        ],
+        "疑惑": [
+          "becker"
+        ]
+      }
+    },
+    {
+      "id": "p20",
+      "round": 3,
+      "thinker": "adler",
+      "reply_to": null,
+      "text": "我收回一点锋芒：分课题不是把父母推开。**真正的独立，是能接受帮助，又能为自己的选择负责。**三件事：一，凡是说『是他们逼我』的，改说『我选择了接受这个条件』，再看你还愿不愿意；二，拒绝时说『谢谢，这件我想自己定』，不必解释到对方同意为止；三，对父母的付出表达具体的感谢——人有了价值感，就不需要靠控制来证明自己还被需要。",
+      "text_en": "Let me soften my edge: separating tasks doesn't mean pushing your parents away. **Real independence is being able to accept help and still take responsibility for your own choices.** Three things. First, whenever you say 'they forced me', rephrase it as 'I chose to accept this condition', and see whether you still want to. Second, when you decline, say 'Thank you, but I'd like to decide this one myself', and don't keep explaining until they agree. Third, thank your parents for specific things they've done. People who feel valued don't need control to prove they're still needed.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "beauvoir",
+          "locke"
+        ],
+        "轻微赞同": [
+          "kongzi",
+          "buddha",
+          "becker"
+        ],
+        "中立": [
+          "trivers"
+        ]
+      }
+    },
+    {
+      "id": "p21",
+      "round": 3,
+      "thinker": "beauvoir",
+      "reply_to": null,
+      "text": "最后说给女儿们，也说给儿子们：问一问家里的钱是否在不同孩子之间公平流动，**别让偏心借着『传统』之名，经由你再传下去。**实际一点：大额出资时坚持写清产权，房本写谁、份额多少；趁早有自己的收入和储蓄，哪怕不多，它是你说『不』时脚下的地板。将来轮到你做父母，给孩子的钱，别附上你自己没活成的人生。",
+      "text_en": "A last word to daughters, and to sons: ask whether the family's money flows fairly among the children, and **don't let favoritism pass through you to the next generation under the name of 'tradition'.** In practical terms: when large sums are involved, insist that ownership is written down, whose name is on the deed and in what share. Build your own income and savings early, however small; that is the floor beneath your feet when you say no. And when it's your turn to be a parent, don't attach to your child's money the life you never got to live.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "adler",
+          "trivers"
+        ],
+        "轻微赞同": [
+          "locke",
+          "becker"
+        ],
+        "中立": [
+          "buddha"
+        ],
+        "轻微反对": [
+          "kongzi"
+        ]
+      }
+    }
+  ],
+  "summaries": [
+    {
+      "ai": "claude",
+      "engine": "Opus 5.5 · 订阅(原生)",
+      "engine_en": "Opus 5.5 · subscription (native)",
+      "summary": "**父母出钱是真实的恩情，但恩情不自动换来决定权**——七个人在这一点上罕见地站到了一起。孔子讲敬而几谏，洛克讲感恩终身、服从有期，阿德勒讲后果落在谁身上就是谁的课题；连最讲交换的贝克尔也退了一步，承认配偶、生育这类选择不该进价目表。分歧在于怎么处理那些隐含条件：贝克尔和洛克主张摊开谈、写成借条或约定；佛陀认为账算得再清，抓着不放的心仍苦；特里弗斯提醒冲突本是演化写下的，双方都在真诚地自欺；波伏娃则追问，没有拒绝能力的人谈不上契约。",
+      "summary_en": "**Parental money is real kindness, but kindness does not automatically buy the right to decide.** On this, all seven rarely stood together. Confucius speaks of respect and gentle remonstrance, Locke of lifelong gratitude but time-limited obedience, Adler of tasks belonging to whoever bears the consequences; even Becker, the most transactional voice, concedes that spouses and children don't belong on a price list. The disagreement is over the implicit conditions. Becker and Locke want them aired and written down as a loan or an agreement; the Buddha holds that however clean the books, a clutching mind still suffers; Trivers notes that the conflict is written by evolution and both sides sincerely deceive themselves; and Beauvoir asks whether anyone who cannot refuse can really sign a contract at all.",
+      "insight": "这场讨论都盯着『给钱那一刻』要不要讲条件，但现实里**绳子多半不是给钱时系上的，而是之后慢慢长出来的**。出资时双方都真心说『不图什么』；几年后父母退休、社交收窄，那笔钱成了他们仍被需要的少数凭证，于是建议变成了要求。照这个看法，事先签约只管得住一半；另一半要靠给父母别的被需要的途径：请教他们擅长的事，交给他们一块真正归他们管的家务。控制欲常常是价值感的替代品。",
+      "insight_en": "The whole discussion fixed on whether to set conditions at the moment the money is handed over. In real life, though, **the strings are seldom tied on that day; they grow afterward.** When the money is given, both sides honestly say 'nothing expected'. A few years later the parents retire, their social world shrinks, and that money becomes one of the few proofs that they are still needed, so advice hardens into demands. Seen this way, an upfront agreement covers only half the problem. The other half calls for giving parents other ways to be needed: ask for their help with what they're good at, hand them a part of household life that is genuinely theirs to run. The urge to control is often a stand-in for feeling valued.",
+      "advice": "先找一张纸，把父母已给或将给的钱列出来：金额、用途、当时说过的话，分清赠与和借款，借款补一张借条，这是洛克的建议里最省日后口舌的一条。接着挑个平静的时机，照贝克尔说的问父母一句『您出这笔钱，心里希望我们怎么做？』，把隐含条件变成明说的条件，再决定哪些能答应。最后写下三条『不随钱走』的事，比如配偶、生育、孩子的教育，**用感谢开头、用具体事项收尾**地告诉他们。",
+      "advice_en": "Start with a sheet of paper listing the money your parents have given, or will give: amount, purpose, what was said at the time. Separate gifts from loans, and write an IOU for any loan; of Locke's suggestions, it's the one that saves the most arguments later. Next, at a calm moment, ask your parents Becker's question: 'When you give us this, what are you hoping we'll do?' That turns implicit conditions into stated ones, and then you can decide which you can accept. Finally, write down three things that don't come with the money, say your spouse, whether to have children, how your kids are schooled, and tell your parents, **opening with thanks and closing with specifics**."
+    },
+    {
+      "ai": "gpt",
+      "engine": "openai · gpt-5.6-sol · high(真实API)",
+      "engine_en": "openai · gpt-5.6-sol · high (live API)",
+      "summary": "父母的资助会改变家庭中的力量分布，却不会自动把成年子女的决定权一并转让；感恩、尊重与回报可以终身存在，服从则不能靠汇款无限续期。这是各方最可取的共同点。**出钱可以换来知情、协商与明确约定，不能天然换来对婚姻、生育、居住等人格选择的否决权。**真正的分歧在于如何理解其余部分：它是无条件赠与、可计价交换、家庭伦理义务，还是包含结构性不平等的依附。实务上，这些解释不必二选一；同一笔钱可能同时具有法律性质、情感期待和权力后果，关键是事前拆开说，事后不临时加码。",
+      "insight": "争执最常见的根源，不是“该不该听父母”，而是把四种不同权利捆成一包：财产份额、还款请求、参与商量和最终决定。父母出首付，可能依法取得房屋份额；若是借款，可以要求偿还；若长期带孙，也理应参与安排并获得尊重。但这些都不当然产生对配偶、生育或职业的控制权。**把“谁出了多少”改写成“因此具体拥有什么权利”，模糊的恩情才不会膨胀成无限授权。**这也保护父母：他们不必靠暗示追讨期待，而能判断自己究竟承受得起赠与、需要借款保障，还是希望成为真正的共同投资者。",
+      "advice": "本周做三件事。第一，在转账前写一页“家庭出资说明”：金额、赠与或借款、产权份额、还款方式、是否附带居住或照护安排，由所有相关人确认；已经收钱也可以补写。第二，各自列红黄绿清单：婚育、配偶、职业是红线；探望频率、装修等可以协商；小事可主动相让，并预演一句拒绝：“谢谢您帮忙，但这项后果由我们承担，所以由我们决定。”第三，做退出预算，算清若条件无法接受，需要多久归还、缩小住房或暂停买房。**能拒绝、能归还、能离开，接受帮助才更接近自由选择。**",
+      "summary_en": "Parental funding changes the balance of power in a family, but it does not automatically transfer an adult child’s authority over their own life. Gratitude, respect, and reciprocal care may last a lifetime; obedience cannot be renewed indefinitely by another bank transfer. That is the most valuable common ground here. **Money may justify disclosure, consultation, and clearly agreed terms, but it does not inherently buy a veto over marriage, parenthood, residence, or other personal choices.** The real disagreement concerns how to understand everything around that boundary. Is the money a gift, a priced exchange, a family duty, or a form of dependence shaped by unequal bargaining power and gender? In practice, these categories can overlap. The same payment may have a legal status, an emotional meaning, and a political effect inside the family. The useful task is not to label the whole relationship once and for all, but to separate those layers before money changes hands and reject conditions added afterward.",
+      "insight_en": "The most common conflict is not simply whether adult children should listen to their parents. It comes from bundling four different claims together: ownership, repayment, a voice in discussion, and final decision-making power. If parents fund a down payment, they may receive a documented share of the property. If the money is a loan, they may demand repayment. If they provide regular childcare, they deserve reliable coordination and serious consideration. None of those claims automatically creates authority over a partner, fertility, career, or parenting philosophy. **Replace “We paid, so you should listen” with “What specific right, if any, did this contribution create?”** That question turns an unlimited moral debt into something that can be evaluated and negotiated. It also protects parents: they can decide honestly whether they can afford a gift, want the security of a loan, or intend to make a genuine co-investment, instead of giving now and later recovering unstated expectations through guilt.",
+      "advice_en": "Take three steps this week. First, create a one-page family funding note before any transfer—or retroactively if money has already changed hands. Record the amount, whether it is a gift, loan, or equity contribution, title shares, repayment terms, and any housing or caregiving arrangement. Have everyone involved confirm the same version. Second, make a red-yellow-green list. Marriage, children, career, and other identity-level decisions are red: they do not travel with the money. Visit schedules, renovation choices, or wedding details may be yellow and negotiable; minor preferences can be green and yielded generously. Rehearse one calm sentence: “Thank you for helping us. Because we will live with this consequence, we will make the final decision.” Third, calculate an exit plan: how quickly you could repay the money, buy a smaller home, delay the purchase, or replace family childcare. **Help is freely accepted only when you retain a realistic ability to refuse, repay, or walk away.**"
+    },
+    {
+      "ai": "gemini",
+      "engine": "google · gemini-4-argon · high(真实API)",
+      "engine_en": "google · gemini-4-argon · high (live API)",
+      "summary": "**父母的资助绝不天然等于人生的决策权，感恩与服从必须脱钩。**无论从儒家之礼、天赋人权还是课题分离来看，拿钱买控制权都是越界；而全场一致警告的陷阱，是“给时说不图回报、事后用内疚结账”的隐形账本。真正的交锋在于如何化解这笔人情债：洛克与贝克尔倾向“契约化”，主张事前标价、区分借与赠，用次要事务的妥协换取核心自由；孔子与佛陀则指出账本算不尽人心，唯有靠“敬而不违”的礼数与放下执念，才能避免亲情沦为放贷；波伏娃与阿德勒则将视线拉回谈判桌下的权力落差——**没有拒绝这笔钱的经济底气与心理边界，再透明的契约也只是一纸投降书。**",
+      "insight": "众人都将父母的干涉归因于控制欲、基因本能或执念，却忽略了一个当代社会学事实：今天的代际资助极少是拿闲钱做“天使投资”，往往是掏空养老金的“孤注一掷”。当父母把晚年安全感全押进你的首付，**他们的指手画脚，本质上是“满仓投资者的避险恐慌”，而非单纯的霸权。**更棘手的是“认知时差”——他们试图用三十年前的生存地图（如催婚、求稳）替你排雷，却不知旧经验已难解新风险。因此，破局不能只靠划定心理边界或谈判，**真正的釜底抽薪是“风险解绑”：让父母确信他们的养老底盘绝对安全，并用可见的事实消除他们对未来的失控感。**",
+      "advice": "本周即可落地的三步行动：一、借洛克与贝克尔之法，列一张“红绿灯清单”：在纸上划定绝不妥协的“红灯区”（婚恋、生育、定居地）与主动让渡的“绿灯区”（婚礼排场、装修细节、固定探望），**大额资金务必按波伏娃所言，提前写清产权份额或借条**。二、做一次“养老底盘隔离”：绝不动用父母的养老保命钱；若已受助，本周起设置每月自动转账或为他们配齐商业医疗险，把他们的晚年安全感从你的生活里解绑。三、用“风险路演”代替争吵：遇重大分歧别争“谁说了算”，直接展示你为最坏情况准备的兜底方案——**当父母确信你比他们更懂避险，干涉欲自然会退潮。**",
+      "summary_en": "**Parental financial support never automatically buys the right to dictate an adult child's life; gratitude must be decoupled from obedience.** Whether viewed through Confucian ritual, natural rights, or psychology, trading money for control crosses the line—and everyone agrees the worst trap is the \"invisible ledger,\" where gifts given with \"no strings attached\" are later collected in the currency of guilt. The real debate lies in how to untangle this debt. Locke and Becker favor a contractual approach: price hidden expectations upfront, distinguish loans from gifts, and trade concessions on minor preferences to protect core freedoms. Confucius and the Buddha counter that ledgers cannot heal the heart; only respectful dialogue and letting go of attachment can keep family love from turning into predatory lending. Meanwhile, Beauvoir and Adler point to the power imbalance beneath the table: **without the psychological boundaries and financial footing to walk away, even the most transparent contract is just a polite letter of surrender.**",
+      "insight_en": "While the panel attributes parental meddling to a desire for control, evolutionary instincts, or emotional attachment, they miss a crucial sociological reality: modern intergenerational aid is rarely \"angel investing\" with spare cash—it is often an all-in bet using the parents' retirement fund. When parents sink their late-life security into your down payment, **their micromanagement is essentially the panic of an over-leveraged investor trying to hedge risk, not mere dominance.** Making matters worse is a \"cognitive time-lag\": parents try to protect you using a thirty-year-old survival map (pushing for early marriage or rigid job security), unaware that old formulas no longer solve modern risks. Therefore, setting boundaries or negotiating terms isn't enough. **The real solution is \"risk decoupling\": ensuring your parents' retirement safety net is insulated from your life choices, while using concrete facts to soothe their fear of the unknown.**",
+      "advice_en": "Three concrete steps you can take this week: First, channel Locke and Becker by drafting a \"Traffic Light List\": map out your non-negotiable \"Red Zone\" (spouse, children, career, city) alongside a \"Green Zone\" where you willingly yield to their wishes (wedding banquet style, guest-room decor, weekly dinners); **for major funds, follow Beauvoir’s advice and document property shares or loan terms in writing.** Second, insulate their retirement floor: never touch the last chunk of your parents' nest egg. If you've already taken the money, set up an automated monthly transfer back to them or secure their supplemental health insurance this week, decoupling their old-age security from your daily life. Third, replace arguments with a \"risk roadshow\": when clashes arise, stop fighting over who is in charge and instead walk them through your contingency plan for the worst-case scenario—**once parents see you are better at managing risk than they are, their urge to control naturally subsides.**"
+    }
+  ],
+  "hooks": [
+    {
+      "from": "locke",
+      "text": "**拿父母钱之前的自测**：赠与还是借款、条件说没说、不拿撑不撑得住——能不能变成一张收钱前就能过的清单？",
+      "text_en": "**A self-check before taking parental money**: gift or loan, conditions stated or not, could you manage without it. Can that become a checklist to run before you accept?",
+      "answer": {
+        "lead": "拿父母的钱之前，用这五个问题**先自测一遍**，答不上来的那一项，就是该先谈清楚的：",
+        "table": {
+          "head": [
+            "自测题",
+            "答得上来",
+            "答不上来就先做"
+          ],
+          "rows": [
+            [
+              "这笔钱是赠与还是借款？",
+              "知道，双方说法一致",
+              "问清楚；是借款就写借条、约还法"
+            ],
+            [
+              "父母心里希望我们怎么做？",
+              "听他们亲口说过",
+              "找个平静时机直接问"
+            ],
+            [
+              "哪些事不随钱走？",
+              "有清单，父母也知道",
+              "写下三条，温和地提前告知"
+            ],
+            [
+              "如果不拿这笔钱，我撑得住吗？",
+              "撑得住，只是慢一点",
+              "先少拿，或先攒出拒绝的余地"
+            ],
+            [
+              "兄弟姐妹拿了多少，大家知道吗？",
+              "公开，差额有说法",
+              "把账摊开，别让不公平暗里发酵"
+            ]
+          ]
+        },
+        "tail": "**能拒绝，才是真接受。**五题都答得上，再收这份情；收了之后，回报用陪伴和尊重，不用沉默和服从。"
+      },
+      "answer_en": {
+        "lead": "Before taking money from your parents, **run through these five questions**. Any one you can't answer is what needs talking through first:",
+        "table": {
+          "head": [
+            "Self-check",
+            "If you can answer",
+            "If you can't, do this first"
+          ],
+          "rows": [
+            [
+              "Is this a gift or a loan?",
+              "You know, and both sides say the same",
+              "Ask; if it's a loan, write an IOU and agree on repayment"
+            ],
+            [
+              "What do my parents hope we'll do?",
+              "You've heard it from them directly",
+              "Pick a calm moment and ask outright"
+            ],
+            [
+              "What doesn't come with the money?",
+              "You have a list, and they know it",
+              "Write down three things and tell them gently, in advance"
+            ],
+            [
+              "Could I manage without this money?",
+              "Yes, just more slowly",
+              "Take less, or first build room to refuse"
+            ],
+            [
+              "Does everyone know what each sibling got?",
+              "It's open, and differences are explained",
+              "Put the accounts on the table before unfairness festers"
+            ]
+          ]
+        },
+        "tail": "**Only someone who can refuse is truly accepting.** Take the help once you can answer all five, and repay it with presence and respect, not silence and obedience."
+      }
+    },
+    {
+      "from": "claude",
+      "text": "**绳子是后来长出来的**：给钱时都说不图什么，条件多在父母退休、失去价值感后才冒出。怎样让老人有别的被需要的方式？",
+      "text_en": "**Strings grow later**: at the moment of giving, everyone says 'nothing expected'; the conditions tend to appear once parents retire and lose a sense of being needed. How can older people find other ways to matter?"
+    },
+    {
+      "from": "claude",
+      "text": "**一方父母出资，夫妻谁说了算**：钱从一边家里来，会怎样改写小家庭内部的权力格局？",
+      "text_en": "**One side's parents paid; who calls the shots in the couple?** How does money from one family rewrite the balance of power inside a marriage?"
+    },
+    {
+      "from": "gpt",
+      "text": "**反过来呢**：子女出钱养父母、付医药费时，能不能替父母做主——住哪、治不治、跟谁过？",
+      "text_en": "**What about the other way round**: when grown children pay for their parents' living costs or medical bills, do they get to decide where the parents live, whether to treat an illness, who they live with?"
+    },
+    {
+      "from": "gemini",
+      "text": "**押上养老钱的首付**：父母掏的若是自己的晚年底盘，干涉更像避险恐慌。子女该先替他们的养老兜底，还是干脆不收？",
+      "text_en": "**A down payment staked on their retirement**: if parents are handing over their own old-age safety net, the meddling looks more like risk panic. Should children secure their parents' retirement first, or simply refuse the money?"
+    }
+  ]
+}

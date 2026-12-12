@@ -2,17 +2,6 @@
   "_comment": "议题投票数据。candidates=未辩候选(供投票)，debated=已辩(链到辩论)。投票免 GitHub 登录，存于自建后端(Cloudflare Worker + D1，见 ~/Desktop/cissy0802.github.io/engage-backend/)：每候选一个 poll，key='topic:'+id，choice up/down，净票=👍−👎。votes 字段由 routine 每次跑 `python3 refresh_votes.py`(读后端 /votes-net) 回写；页面 ideas.js 也会实时拉取覆盖显示。观众自提议题在评论 page='thinker-open-questions'，各候选下讨论 page='topic:'+id——routine 读这些把好提案提炼成新 candidates。新候选加进 candidates 即可。",
   "candidates": [
     {
-      "id": "cancelled-for-one-line",
-      "votes": 0,
-      "q": "说错一句话，该被除名吗？",
-      "q_en": "Should one wrong remark get you cast out?",
-      "note": "一条旧帖、一个过火的玩笑被翻出来，有人丢了工作、被全网围攻。这是让有分量的话付出代价，还是没有赦免、不容改过的公开审判？",
-      "note_en": "An old post or an ill-judged joke resurfaces, and someone loses their job and is piled on by the whole internet. Is this making words carry weight, or a public trial with no pardon and no room to change?",
-      "cat": "ethics",
-      "brief": "选角方向：王尔德（一句妙语成了罪证）、穆勒式言论自由可由伯林代位、阿伦特（宽恕与许诺）、戈夫曼（污名）、涂尔干（惩罚是群体在重申规范）、福柯（规训与公开惩罚）、孔子（过而能改）、佛陀（忏悔与业）、韩炳哲（透明社会）、社会心理学：道德愤怒在网络上的放大（Crockett）。与已辩『该不该原谅伤害过你的人』『惩罚坏人是为公道还是解气』区分：焦点是公共舆论对言论的集体惩罚与时效。",
-      "brief_en": "Casting ideas: Wilde (a quip used as evidence), Berlin on liberty, Arendt (forgiveness and promise), Goffman (stigma), Durkheim (punishment as a group reaffirming norms), Foucault (discipline and public punishment), Confucius (correcting one's faults), the Buddha (confession and karma), Byung-Chul Han (transparency society), and moral outrage amplified online (Crockett). Distinct from the debated 'forgive those who hurt you' and 'punishment: justice or catharsis': the focus is collective public punishment of speech, and whether it should ever expire."
-    },
-    {
       "id": "labels-that-come-true",
       "q": "被贴上的标签，会变成真的吗？",
       "q_en": "Do the labels people give us come true?",
@@ -1676,6 +1665,13 @@
       "q_en": "If your parents paid, do they get to decide?",
       "date": "2026-12-11",
       "cat": "life"
+    },
+    {
+      "id": "cancelled-for-one-line",
+      "q": "说错一句话，该被除名吗？",
+      "q_en": "Should one wrong remark get you cast out?",
+      "date": "2026-12-12",
+      "cat": "ethics"
     }
   ]
 }

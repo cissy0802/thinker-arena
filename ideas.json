@@ -2,15 +2,6 @@
   "_comment": "议题投票数据。candidates=未辩候选(供投票)，debated=已辩(链到辩论)。投票免 GitHub 登录，存于自建后端(Cloudflare Worker + D1，见 ~/Desktop/cissy0802.github.io/engage-backend/)：每候选一个 poll，key='topic:'+id，choice up/down，净票=👍−👎。votes 字段由 routine 每次跑 `python3 refresh_votes.py`(读后端 /votes-net) 回写；页面 ideas.js 也会实时拉取覆盖显示。观众自提议题在评论 page='thinker-open-questions'，各候选下讨论 page='topic:'+id——routine 读这些把好提案提炼成新 candidates。新候选加进 candidates 即可。",
   "candidates": [
     {
-      "id": "labels-that-come-true",
-      "q": "被贴上的标签，会变成真的吗？",
-      "q_en": "Do the labels people give us come true?",
-      "note": "『你就是不擅长数学』『他这人靠不住』——别人怎么说你，会不会慢慢把你变成那样？标签是在描述一个人，还是在塑造他？",
-      "note_en": "'You're just bad at maths.' 'He's unreliable.' Can what others say about you slowly turn you into it? Does a label describe a person, or shape them?",
-      "cat": "self",
-      "votes": 0
-    },
-    {
       "id": "secrets-between-close",
       "q": "亲密的人之间，该不该有秘密？",
       "q_en": "Should people who are close keep secrets from each other?",
@@ -1672,6 +1663,13 @@
       "q_en": "Should one wrong remark get you cast out?",
       "date": "2026-12-12",
       "cat": "ethics"
+    },
+    {
+      "id": "labels-that-come-true",
+      "q": "被贴上的标签，会变成真的吗？",
+      "q_en": "Do the labels people give us come true?",
+      "date": "2026-12-13",
+      "cat": "self"
     }
   ]
 }

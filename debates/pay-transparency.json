@@ -1,0 +1,730 @@
+{
+  "id": "pay-transparency",
+  "question": "工资，该不该公开？",
+  "question_en": "Should salaries be made public?",
+  "sub": "公开能消除同工不同酬，还是只会制造嫉妒和攀比？薪资保密，保护的是谁？",
+  "sub_en": "Does openness end unequal pay for equal work, or just breed envy? And who does pay secrecy protect?",
+  "date": "2026-12-14",
+  "participants": [
+    "ostrom",
+    "hanfeizi",
+    "schultz",
+    "dalio",
+    "festinger",
+    "shunryusuzuki",
+    "byungchulhan"
+  ],
+  "casting": [
+    {
+      "id": "ostrom",
+      "reason": "研究公共资源治理的诺奖得主。她把工资信息看成需要共同设计规则的资源，拒绝『全公开或全保密』的二选一，主张由劳动者参与决定透明到哪一层。",
+      "reason_en": "The Nobel laureate who studied governance of shared resources. She treats pay information as a resource whose rules must be designed together, rejects the all-or-nothing choice, and wants workers to help decide how deep transparency goes."
+    },
+    {
+      "id": "hanfeizi",
+      "reason": "他把定薪分成『法』与『术』：规则和等级必须写明公开，个人数字可以由本人决定；最怕的是把俸禄当成驾驭人的私器。",
+      "reason_en": "He splits pay into law and technique: the rules and grades must be written down and made public, while individual figures can be left to each person. What he fears most is pay used as a private lever of control."
+    },
+    {
+      "id": "schultz",
+      "reason": "多巴胺奖赏预测误差的发现者。他从脑机制说明，同一笔工资在得知同事收入后会被大脑记成另一个数，而真正持续伤人的是意外。",
+      "reason_en": "The discoverer of dopamine reward prediction errors. He explains from brain mechanisms that the same salary is registered differently once you know a colleague's, and that what keeps hurting is surprise."
+    },
+    {
+      "id": "dalio",
+      "reason": "极度透明的实践者。他认为藏起来的工资只会变成流言，主张先公开定薪原则、再公开区间，把痛苦当成纠错的起点。",
+      "reason_en": "A practitioner of radical transparency. He holds that hidden pay just turns into rumour, and wants pay principles disclosed first, then bands, treating the pain as the starting point for correcting mistakes."
+    },
+    {
+      "id": "festinger",
+      "reason": "社会比较理论的提出者。他认为比较本来就在发生，公开只是把它拉到台面上，并用加州的自然实验说明台面上的比较更伤人。",
+      "reason_en": "The originator of social comparison theory. He argues comparison happens anyway and disclosure just brings it into the open, citing a California natural experiment to show that open comparison wounds more than it rewards."
+    },
+    {
+      "id": "shunryusuzuki",
+      "reason": "曹洞禅师。他不谈制度，只看比较如何把心从手上的工作拉走，建议看清念头、心平之后再去争取。",
+      "reason_en": "A Soto Zen teacher. He leaves the systems aside and looks at how comparison pulls the mind away from the work in hand, advising people to see the thought clearly and ask for what they want only once the mind is calm."
+    },
+    {
+      "id": "byungchulhan",
+      "reason": "《透明社会》的作者。他认为透明终结了信任，工资表会把同事变成彼此的审计员，把结构问题变成个人的自我鞭策。",
+      "reason_en": "Author of The Transparency Society. He argues transparency ends trust: a pay table turns colleagues into each other's auditors and recasts a structural problem as personal self-flagellation."
+    }
+  ],
+  "posts": [
+    {
+      "id": "p01",
+      "round": 1,
+      "thinker": "hanfeizi",
+      "reply_to": null,
+      "text": "人主之大物，非法则术也。**法莫如显，而术不欲见。**禄赏者，法之属也：何功得何禄，当书之图籍、布之百姓，使人知所趋。今之主者反是：薪之法匿而不宣，薪之数私相密议，此以禄为术也。以禄为术，则群下不争功而争宠，谒者多而功者少。故标准当明，非为仁义，乃御下之要也。",
+      "text_en": "A ruler's two great instruments are law and technique. **Law should be as visible as possible; technique should never be seen.** Pay and reward belong to law: what merit earns what pay should be written down and proclaimed to all, so people know where to strive. Rulers today do the opposite: they keep the rules for setting pay hidden and settle the figures in private. That turns pay into a technique of control. Then subordinates compete not in merit but for favour, and those who lobby outnumber those who deliver. So the standard must be public — not out of kindness, but because that is how you command people.",
+      "vernacular": "君主最要紧的两样东西，一是法，一是术。**法越公开越好，术则不该让人看见。**俸禄赏赐属于法：立了什么功、拿多少报酬，应当写成文书、公布给众人，让人知道往哪儿使劲。如今的掌权者反过来：定薪的规则藏着不说，具体数目私下商量，这是把俸禄当成了驾驭人的手腕。这样一来，下属不比功劳而争宠信，跑关系的多，干实事的少。所以标准必须公开，这不是讲仁义，而是管人的要诀。",
+      "vernacular_en": "",
+      "glossary": {
+        "术": "shu（术）：君主藏在心里、用来驾驭臣下的手段，与写成文书、公之于众的『法』相对。"
+      },
+      "glossary_en": {
+        "technique": "shu (术): the methods a ruler keeps to himself to steer his ministers, as opposed to fa, the law that is written down and made public."
+      },
+      "reactions": {
+        "轻微赞同": [
+          "dalio",
+          "ostrom"
+        ],
+        "中立": [
+          "festinger"
+        ],
+        "疑惑": [
+          "byungchulhan"
+        ]
+      }
+    },
+    {
+      "id": "p02",
+      "round": 1,
+      "thinker": "festinger",
+      "reply_to": null,
+      "text": "我1954年提出社会比较理论：没有客观尺度时，人就拿身边的人当尺子。工资恰恰最没有客观尺度，你值多少，只能靠比。2008年，加州一家报纸把加州大学员工的工资放上网。研究者追踪发现，低于本部门中位数的人满意度明显下降、更多人开始找工作；高于中位数的人却没有更开心。**公开不会制造比较，它只是把暗处的比较拉上台面，而台面上的比较只伤人、不奖人。**",
+      "text_en": "In 1954 I proposed social comparison theory: when there's no objective yardstick, people use the people around them. Pay has less of an objective yardstick than almost anything — what you're worth can only be judged by comparison. In 2008 a California newspaper put the salaries of University of California employees online. Researchers who followed up found that people paid below their department's median became markedly less satisfied, and more of them started job-hunting; those above the median were no happier. **Disclosure doesn't create comparison; it drags comparison that was already happening into the open — and comparison in the open only hurts, it never rewards.**",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "社会比较": "social comparison（社会比较）：人在缺乏客观标准时，通过与他人对照来评估自己的能力与处境。"
+      },
+      "glossary_en": {
+        "social comparison theory": "the idea that, lacking objective standards, people evaluate their own abilities and situation by measuring themselves against others."
+      },
+      "reactions": {
+        "轻微赞同": [
+          "schultz",
+          "byungchulhan"
+        ],
+        "轻微反对": [
+          "dalio"
+        ],
+        "中立": [
+          "shunryusuzuki"
+        ]
+      }
+    },
+    {
+      "id": "p03",
+      "round": 1,
+      "thinker": "dalio",
+      "reply_to": null,
+      "text": "我在桥水推行极度透明：会议录像，人人能看，每个人的长处短处摊开打分。我的经验是，**藏着的东西不会消失，只会变成流言**。同事拿多少，人迟早会知道；区别只在于他是从正式渠道、连同理由一起知道，还是在饭桌上听到一个半真半假的数字。所以我主张公开的不只是数字，更是定薪的原则：凭什么给，谁说了算，怎么申诉。原则清楚了，数字才经得起看。",
+      "text_en": "At Bridgewater I pushed radical transparency: meetings were recorded and anyone could watch them; everyone's strengths and weaknesses were laid out and rated. What I learned is that **what you hide doesn't disappear — it turns into rumour**. Sooner or later people find out what their colleagues earn. The only difference is whether they learn it through proper channels, with the reasons attached, or hear a half-true figure over dinner. So what I want made public isn't just the numbers but the principles behind them: what pay is based on, who decides, and how you appeal. Once the principles are clear, the numbers can stand scrutiny.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "极度透明": "radical transparency（极度透明）：达利欧在桥水推行的管理原则，会议、评价与分歧原则上向全员公开，以求真与纠错。"
+      },
+      "glossary_en": {
+        "radical transparency": "Dalio's management principle at Bridgewater: meetings, evaluations and disagreements are in principle open to everyone, in the service of truth-seeking and correcting mistakes."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "hanfeizi"
+        ],
+        "轻微赞同": [
+          "ostrom"
+        ],
+        "强烈反对": [
+          "byungchulhan"
+        ],
+        "疑惑": [
+          "shunryusuzuki"
+        ]
+      }
+    },
+    {
+      "id": "p04",
+      "round": 1,
+      "thinker": "byungchulhan",
+      "reply_to": null,
+      "text": "我写过《透明社会》。今天人们把透明当成不容置疑的善，可**透明不是信任，而是信任的终结**：正因为不知道，才需要信任；一切摊开，剩下的只有核对。工资全公开后，每个人都成了别人的审计员，同事关系变成一张可以排序的表格，被比较的不再是人，而是数字。功绩社会里的人本来就在自我剥削，再给他一张排名表，他只会追得更卖力。",
+      "text_en": "I wrote The Transparency Society. People now treat transparency as a good beyond question, but **transparency is not trust — it is the end of trust**. We need trust precisely because we don't know; once everything is laid bare, all that's left is checking. Publish every salary and everyone becomes everyone else's auditor; colleagues turn into a table that can be sorted, and what gets compared is no longer people but numbers. In the achievement society people already exploit themselves. Hand them a league table and they'll only chase harder.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "功绩社会": "achievement society（功绩社会）：韩炳哲的诊断：人不再被禁令驱使，而被『你能够』驱使，自愿地剥削自己。"
+      },
+      "glossary_en": {
+        "achievement society": "Han's diagnosis of the present: people are driven not by prohibitions but by 'you can', and so exploit themselves willingly."
+      },
+      "reactions": {
+        "轻微赞同": [
+          "shunryusuzuki",
+          "festinger"
+        ],
+        "强烈反对": [
+          "hanfeizi"
+        ],
+        "轻微反对": [
+          "dalio",
+          "ostrom"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "round": 1,
+      "thinker": "ostrom",
+      "reply_to": null,
+      "text": "我研究了几十年牧场、渔场和灌溉渠。资源能不能长期共管，不取决于公有还是私有，而取决于规则：边界是否清楚，受规则约束的人能否参与定规则，监督者是否对大家负责，违规是否循序渐进地处罚。工资信息也是这样一种共享的东西。**『全公开还是全保密』这个二选一，本身就问错了。**挪威的报税记录向公众开放，2014年起又规定：谁查了谁，被查的人能看到。这就是一条精细的规则。",
+      "text_en": "I spent decades studying pastures, fisheries and irrigation canals. Whether a resource can be managed together over the long run doesn't depend on public versus private ownership; it depends on the rules: whether the boundaries are clear, whether the people bound by the rules help make them, whether monitors answer to the group, whether sanctions are graduated. Pay information is that kind of shared thing too. **'Publish everything or keep everything secret' is the wrong question to begin with.** Norway's tax records are open to the public, and since 2014 the rule has been that people can see who looked them up. That is what a finely made rule looks like.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "轻微赞同": [
+          "dalio",
+          "schultz",
+          "festinger"
+        ],
+        "中立": [
+          "hanfeizi"
+        ]
+      }
+    },
+    {
+      "id": "p06",
+      "round": 1,
+      "thinker": "schultz",
+      "reply_to": null,
+      "text": "我记录多巴胺神经元三十多年。它们回应的不是奖赏本身，而是『实际减去预期』的差。预期从哪里来？很大一部分来自别人。2007年波恩有个脑成像实验：两人同做一道题，你拿到的钱一样，同伴拿得比你多时，你腹侧纹状体的反应就弱了下去。**同一笔工资，知道同事拿多少之后，大脑记的是另一个数。**所以公开工资从来不是中性的信息，它会改写每个人的预期。",
+      "text_en": "I've recorded dopamine neurons for over thirty years. They respond not to a reward itself but to the gap between what you got and what you expected. And where do expectations come from? Largely from other people. In a 2007 brain-imaging experiment in Bonn, two people did the same task; when your pay stayed the same but your partner got more, activity in your ventral striatum dropped. **The same salary, once you know what a colleague earns, is recorded by the brain as a different number.** So disclosing pay is never neutral information: it rewrites everyone's expectations.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "腹侧纹状体": "ventral striatum（腹侧纹状体）：大脑深处与奖赏、动机相关的区域，对『比预期好还是差』很敏感。"
+      },
+      "glossary_en": {
+        "ventral striatum": "a region deep in the brain involved in reward and motivation, highly sensitive to whether an outcome is better or worse than expected."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "festinger"
+        ],
+        "轻微赞同": [
+          "shunryusuzuki"
+        ],
+        "中立": [
+          "ostrom"
+        ],
+        "疑惑": [
+          "dalio"
+        ]
+      }
+    },
+    {
+      "id": "p07",
+      "round": 1,
+      "thinker": "shunryusuzuki",
+      "reply_to": null,
+      "text": "我不懂工资制度，只说说心。拿到工资条，你看的是一个数字；知道了同事的数字，你看的就是两个数字之间的差。差一出现，心就离开了手上的工作，跑去算账。禅里讲初心：初学者心里有很多可能，专家心里只剩很少。比较也是这样，**一旦心里只剩『我比他多还是少』，别的可能就都看不见了。**公开不公开，是公司的事；心往哪里跑，是你的事。",
+      "text_en": "I don't know much about pay systems; I'll just talk about the mind. When you get your payslip, you look at one number. Once you know a colleague's number, you're looking at the gap between two numbers. The moment there's a gap, the mind leaves the work in your hands and runs off to do sums. In Zen we speak of beginner's mind: in the beginner's mind there are many possibilities, in the expert's there are few. Comparison is like that: **once all that's left in the mind is 'do I get more or less than him', every other possibility disappears from view.** Whether pay is published is the company's business; where your mind runs is yours.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "初心": "beginner's mind（初心）：铃木俊隆最看重的修行态度，像初学者一样不带成见、保持开放。"
+      },
+      "glossary_en": {
+        "beginner's mind": "Suzuki's central teaching: meeting each thing openly and without preconceptions, as a beginner does."
+      },
+      "reactions": {
+        "轻微赞同": [
+          "byungchulhan"
+        ],
+        "中立": [
+          "schultz",
+          "ostrom"
+        ],
+        "轻微反对": [
+          "hanfeizi",
+          "dalio"
+        ]
+      }
+    },
+    {
+      "id": "p08",
+      "round": 2,
+      "thinker": "hanfeizi",
+      "reply_to": "p04",
+      "text": "@韩炳哲 谓明则无信，此儒者之言也。**主待臣之信而治，则危矣。**夫信者，赏罚必也，非不知也。主以私恩厚薄群下，下不知其故，则疑主之偏；疑之既久，非无信也，乃信其私耳。故薪之数，可不尽宣；薪之法，不可不明。法明则下自相信，不待主之亲爱。",
+      "text_en": "@Byung-Chul Han says that once things are clear, trust is gone. That is the talk of a Confucian scholar. **A ruler who depends on his ministers' trust to govern is in danger.** Trust means that reward and punishment are certain, not that people are kept in the dark. When a ruler favours some and shortchanges others out of private feeling, and they don't know why, they suspect him of bias; let the suspicion run long enough and it isn't that trust is gone — they simply trust that he is partial. So each person's figure need not all be published, but the rules for pay must be clear. With clear rules, subordinates trust one another on their own, without the ruler having to win their affection.",
+      "vernacular": "@韩炳哲 说一透明信任就没了，这是儒生式的说法。**君主要靠臣下的信任才治得了国，那就危险了。**所谓信，是赏罚一定兑现，不是靠大家不知情。君主凭私人感情给下属厚薄不一的待遇，下属不知道缘由，就会怀疑他偏心；怀疑久了，不是没了信任，而是只相信他有私心。所以每人的具体数目，可以不全公开；定薪的规矩，却不能不明白。规矩明白了，下属彼此自然信服，用不着君主去笼络。",
+      "vernacular_en": "",
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "轻微赞同": [
+          "ostrom",
+          "dalio"
+        ],
+        "轻微反对": [
+          "byungchulhan"
+        ],
+        "中立": [
+          "festinger"
+        ]
+      }
+    },
+    {
+      "id": "p09",
+      "round": 2,
+      "thinker": "festinger",
+      "reply_to": "p03",
+      "text": "@瑞·达利欧 你说藏着的会变成流言，我同意一半。可我也研究认知失调：一个人得知自己比同事少拿两成，不会冷静地去读你的定薪原则，**他会先改信念——『这公司不公平』『老板看不起我』——好让心里那口气说得通。**原则写得再清楚，也挡不住失调。真正能缓冲的，是让人看见一条可以缩小差距的路，而不是更多数字。",
+      "text_en": "@Ray Dalio, you say what's hidden turns into rumour, and I half agree. But I also studied cognitive dissonance. Someone who learns they earn 20 percent less than a colleague won't calmly read your pay principles; **they'll change their beliefs first — 'this company is unfair', 'my boss looks down on me' — so the resentment makes sense.** However clearly the principles are written, they won't stop dissonance. What actually cushions it is showing people a path to close the gap, not more numbers.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "认知失调": "cognitive dissonance（认知失调）：信念与事实或行为冲突时的不适感，人常靠改写信念来消除它。"
+      },
+      "glossary_en": {
+        "cognitive dissonance": "the discomfort of holding beliefs at odds with facts or one's own behaviour, which people often relieve by rewriting the belief."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "schultz"
+        ],
+        "轻微赞同": [
+          "byungchulhan",
+          "shunryusuzuki"
+        ],
+        "轻微反对": [
+          "dalio"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "round": 2,
+      "thinker": "dalio",
+      "reply_to": "p09",
+      "text": "@费斯廷格 痛苦不是坏消息，痛苦加反思才是进步。发现自己少拿两成，痛是真的，但它会逼出几个问题：我真的比他差吗？差在哪？如果不差，是谁错了？**被藏起来的不公不会让人痛，所以永远不会被纠正。**我宁可要一个吵闹但能自我修正的组织，也不要一个安安静静烂下去的组织。",
+      "text_en": "@Leon Festinger, pain isn't bad news; pain plus reflection is progress. Finding out you earn 20 percent less really does hurt, but it forces some questions: am I actually worse than him? Worse at what? And if I'm not, who got it wrong? **Unfairness that stays hidden never hurts anyone, so it never gets fixed.** I'd rather have a noisy organisation that corrects itself than a quiet one that rots.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "hanfeizi"
+        ],
+        "轻微反对": [
+          "festinger",
+          "shunryusuzuki"
+        ],
+        "强烈反对": [
+          "byungchulhan"
+        ]
+      }
+    },
+    {
+      "id": "p11",
+      "round": 2,
+      "thinker": "byungchulhan",
+      "reply_to": "p10",
+      "text": "@瑞·达利欧 你的『痛苦加反思』，正是功绩社会的口号：把结构问题翻译成个人的自我优化。工资表一公开，被比下去的人很少去问制度公不公正，而是问『我为什么不够好』，然后多加几个班。**透明没有解放劳动者，而是让他们自愿成为彼此的监视器。**连反抗的力气，都被内化成了自我鞭策。",
+      "text_en": "@Ray Dalio, your 'pain plus reflection' is exactly the slogan of the achievement society: it translates a structural problem into a project of personal self-optimisation. Publish the pay table and those who come out behind rarely ask whether the system is fair; they ask 'why am I not good enough?' and put in a few more late nights. **Transparency hasn't freed workers; it has turned them into willing surveillance cameras pointed at one another.** Even the energy to resist gets internalised as self-flagellation.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "轻微赞同": [
+          "festinger",
+          "shunryusuzuki"
+        ],
+        "强烈反对": [
+          "dalio"
+        ],
+        "轻微反对": [
+          "ostrom"
+        ]
+      }
+    },
+    {
+      "id": "p12",
+      "round": 2,
+      "thinker": "ostrom",
+      "reply_to": "p11",
+      "text": "@韩炳哲 你描述的是一种设计糟糕的透明：上面把数字扔下来，下面互相盯着。设计可以不同。丹麦2006年起要求较大的企业按性别报告工资统计，不公开任何个人，只公开结构；几年后男女差距缩小了约两个百分点。**问题不在透明与否，而在谁来定透明的规则、透明到哪一层。**由劳动者参与制定的透明是工具，从上面强加的，才容易变成监视。",
+      "text_en": "@Byung-Chul Han, what you describe is badly designed transparency: numbers dropped from above, people watching each other from below. It can be designed differently. Since 2006 Denmark has required larger firms to report pay statistics broken down by gender. No individual is exposed, only the structure, and within a few years the gap between men and women narrowed by about two percentage points. **The question isn't whether to be transparent, but who sets the rules of transparency and down to what level.** Transparency that workers help design is a tool; transparency imposed from above is what tends to become surveillance.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "dalio"
+        ],
+        "轻微赞同": [
+          "hanfeizi",
+          "festinger",
+          "schultz"
+        ],
+        "中立": [
+          "byungchulhan"
+        ]
+      }
+    },
+    {
+      "id": "p13",
+      "round": 2,
+      "thinker": "schultz",
+      "reply_to": "p07",
+      "text": "@铃木俊隆 心往哪里跑，大脑并不全由你做主。卷尾猴实验里，同伴拿到葡萄、自己只得黄瓜，猴子会把本来乐意吃的黄瓜扔出笼子。这套比较回路比禅堂古老得多。**但预测误差有个好消息：它会适应。**一次说清楚，冲击只有一次，之后新数字就成了新预期。持续伤人的，是隔三岔五冒出来的意外差距，比如零星泄露、偶然打听到的数字。",
+      "text_en": "@Shunryu Suzuki, the brain doesn't let you decide entirely where your mind runs. In the capuchin monkey experiment, when a partner got a grape and it got only cucumber, a monkey would throw the cucumber it had happily eaten before out of the cage. That comparison circuitry is far older than any meditation hall. **But prediction error comes with good news: it adapts.** Say it all clearly once and there's only one shock; after that the new numbers become the new expectations. What keeps hurting is the unexpected gap that pops up every so often — a stray leak, a figure overheard by chance.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "预测误差": "prediction error（预测误差）：实际结果与预期之差，多巴胺神经元正是编码这个差值。"
+      },
+      "glossary_en": {
+        "prediction error": "the difference between an actual outcome and the expected one — the quantity dopamine neurons encode."
+      },
+      "reactions": {
+        "轻微赞同": [
+          "ostrom",
+          "dalio",
+          "hanfeizi"
+        ],
+        "疑惑": [
+          "shunryusuzuki"
+        ]
+      }
+    },
+    {
+      "id": "p14",
+      "round": 2,
+      "thinker": "shunryusuzuki",
+      "reply_to": "p10",
+      "text": "@瑞·达利欧 你说痛苦加反思就是进步。可我看到的反思，常常不是反思，而是在心里一遍遍算那个差。坐禅时我们不赶走念头，也不追着念头跑。知道同事多拿两成，就让这个念头来，看看它，再回到手上的事。**看清楚，不等于要马上做点什么。**真要去谈加薪，也等心平了再去，那时说出来的是事实，不是委屈。",
+      "text_en": "@Ray Dalio, you say pain plus reflection is progress. But the reflection I see often isn't reflection at all; it's going over that gap again and again in your head. In zazen we don't chase thoughts away, and we don't chase after them either. If you learn a colleague earns 20 percent more, let the thought come, look at it, then go back to what's in your hands. **Seeing clearly doesn't mean you have to do something right away.** If you do go and ask for a raise, wait until your mind is calm; then what you say will be facts, not grievance.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "坐禅": "zazen（坐禅）：禅宗的打坐修行，曹洞宗主张『只管打坐』，不求所得。"
+      },
+      "glossary_en": {
+        "zazen": "seated meditation in Zen; the Soto school teaches 'just sitting', without aiming to gain anything."
+      },
+      "reactions": {
+        "轻微赞同": [
+          "festinger",
+          "byungchulhan",
+          "schultz"
+        ],
+        "中立": [
+          "dalio"
+        ]
+      }
+    },
+    {
+      "id": "p15",
+      "round": 3,
+      "thinker": "hanfeizi",
+      "reply_to": null,
+      "text": "诸子之言，吾取其二：费斯廷格言比则伤，舒尔茨言久则安。然**伤在不明，不在明也。**为主者：先布薪之法，次布薪之等，个人之数，听其自宣。为下者：毋以宠求禄，以功求禄；功不见于上，则书之、记之，岁终持之以请。上不能答其所以然者，其法必私。",
+      "text_en": "Of all that's been said, I take two points: Festinger says comparison wounds, Schultz says time brings calm. But **the wound comes from what is unclear, not from what is clear.** If you manage people: publish the rules for pay first, then the pay grades, and let each person decide whether to reveal their own figure. If you work for someone: don't seek pay through favour, seek it through results. If your superiors don't see your results, write them down, keep a record, and bring it to the year-end review. A superior who can't explain why you're paid what you're paid is running rules that serve himself.",
+      "vernacular": "各家的话，我取两点：费斯廷格说比较伤人，舒尔茨说时间久了会适应。但**伤人的是不明白，不是明白。**做管理者的：先公布定薪规则，再公布各级薪资区间，个人具体拿多少，由本人决定说不说。做下属的：别靠讨好求加薪，要靠功劳；功劳上面看不见，就写下来、记下来，年终拿着去谈。上司答不出你为什么拿这个数，他的规则一定有私心。",
+      "vernacular_en": "",
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "dalio"
+        ],
+        "轻微赞同": [
+          "ostrom",
+          "festinger"
+        ],
+        "中立": [
+          "schultz"
+        ]
+      }
+    },
+    {
+      "id": "p16",
+      "round": 3,
+      "thinker": "festinger",
+      "reply_to": null,
+      "text": "我收回一半悲观。比较躲不掉，所以真正的问题是：拿谁比，用什么信息比。没有公开时，人往往拿最显眼的人比，也就是最会炫耀的那个；有了区间和标准，比较至少落在同一把尺子上。给普通人两条：**和同岗位、同年限的人比，别和朋友圈里最亮眼的那个比**；听到一个让你难受的数字，先别下结论，问清楚它包含什么——奖金、股票、加班费，还是只是传言。",
+      "text_en": "I'll take back half my pessimism. Comparison can't be avoided, so the real question is who you compare yourself with and on what information. Without disclosure, people tend to compare themselves with whoever is most visible — usually whoever shows off most. With pay bands and criteria, at least the comparison uses the same ruler. Two suggestions for ordinary people: **compare yourself with people in the same role and at the same level of experience, not with the shiniest person in your social feed**; and when you hear a figure that stings, hold off on conclusions and find out what it includes — bonus, stock, overtime, or just rumour.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "轻微赞同": [
+          "ostrom",
+          "shunryusuzuki",
+          "schultz"
+        ],
+        "中立": [
+          "byungchulhan"
+        ]
+      }
+    },
+    {
+      "id": "p17",
+      "round": 3,
+      "thinker": "dalio",
+      "reply_to": null,
+      "text": "我的结论没变，但方法要改：先公开原则，再公开区间，最后才轮到个人数字，每一步都配上申诉渠道。给普通人的建议：**每年至少一次，把自己的贡献和市场价摆在一起，主动去谈，别等别人来发现你。**看看招聘广告里写明的薪资范围——越来越多地方的法律要求写清楚——用它来校准自己。被拒了，就问一句：我要做到什么才配得上那个数？把答案写下来。",
+      "text_en": "My conclusion hasn't changed, but the method needs to: principles first, then pay bands, and individual figures last, with a way to appeal at every step. My advice for ordinary people: **at least once a year, put your contribution next to the market rate and go and negotiate — don't wait to be discovered.** Look at the salary ranges stated in job ads — more and more places require them by law — and use them to calibrate. If you're turned down, ask: what would I need to deliver to be worth that figure? And write down the answer.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "hanfeizi"
+        ],
+        "轻微赞同": [
+          "festinger",
+          "ostrom"
+        ],
+        "轻微反对": [
+          "byungchulhan"
+        ]
+      }
+    },
+    {
+      "id": "p18",
+      "round": 3,
+      "thinker": "byungchulhan",
+      "reply_to": null,
+      "text": "我仍然认为，一张完整的工资表会把人变成数字。但我接受奥斯特罗姆的一点：**能公开的是结构，不该公开的是人。**区间、标准、性别与岗位之间的差距，可以摊开；每个具体的人，应当保留不被测量的一面。对普通人：别把工资当成对你这个人的估价，它只是市场今年对你某一种能力的出价。下班后，做一点不能被计价的事：散步，读一本没用的书，和朋友慢慢吃顿饭。",
+      "text_en": "I still think a complete pay table turns people into numbers. But I accept one of Ostrom's points: **what can be made public is the structure; what shouldn't be is the person.** Pay bands, criteria, the gaps between genders and between roles — those can be laid open. Each individual should keep a side of themselves that isn't measured. For ordinary people: don't take your salary as a valuation of you as a person; it's only what the market is bidding this year for one of your abilities. After work, do something that can't be priced — take a walk, read a useless book, have a slow meal with a friend.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "shunryusuzuki"
+        ],
+        "轻微赞同": [
+          "ostrom",
+          "festinger"
+        ],
+        "中立": [
+          "hanfeizi"
+        ]
+      }
+    },
+    {
+      "id": "p19",
+      "round": 3,
+      "thinker": "ostrom",
+      "reply_to": null,
+      "text": "综合下来，我主张把工资当成一项公共规则来设计，而不是一道是非题。在单位里，可以和同事一起推动三件事：公开各级薪资区间和晋升标准；设一个能匿名提出薪酬疑问的渠道；**定期按岗位和性别检查差距，结果向全体报告。**个人层面，和信得过的同岗位同事交换数字。在不少地方这是受法律保护的权利，也几乎是确认自己有没有被少付的唯一办法。",
+      "text_en": "Putting it all together, I'd treat pay as a shared set of rules to be designed, not a yes-or-no question. Inside an organisation, you can push with your colleagues for three things: publish pay bands and promotion criteria for every level; set up a channel where pay questions can be raised anonymously; and **check the gaps by role and by gender at regular intervals, reporting the results to everyone.** As an individual, swap figures with colleagues you trust in the same role. In many places that's a right protected by law, and it's almost the only way to find out whether you're being underpaid.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "dalio"
+        ],
+        "轻微赞同": [
+          "hanfeizi",
+          "schultz",
+          "byungchulhan"
+        ]
+      }
+    },
+    {
+      "id": "p20",
+      "round": 3,
+      "thinker": "schultz",
+      "reply_to": null,
+      "text": "从神经机制看，伤人的不是差距本身，而是意外。所以给公司的建议是：别让工资信息零碎地漏出去，一次说清楚，再按固定节奏更新。给个人的建议：**谈加薪之前，先把预期定在市场数据上，而不是同事随口说的数字上**——预期越准，结果越不容易变成刺痛。听到消息后的头一两天，情绪反应最强，别在那时提离职，也别发长邮件。",
+      "text_en": "In terms of neural mechanisms, what hurts isn't the gap itself but the surprise. So my advice to companies: don't let pay information leak out in dribs and drabs; say it clearly once, then update on a fixed schedule. To individuals: **before you negotiate a raise, anchor your expectations on market data, not on a figure a colleague mentioned in passing** — the more accurate your expectation, the less likely the result is to sting. Emotional reactions are strongest in the first day or two after you hear the news, so don't hand in your notice or send a long email then.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "轻微赞同": [
+          "festinger",
+          "dalio",
+          "shunryusuzuki"
+        ],
+        "中立": [
+          "hanfeizi"
+        ]
+      }
+    },
+    {
+      "id": "p21",
+      "round": 3,
+      "thinker": "shunryusuzuki",
+      "reply_to": null,
+      "text": "大家讲了许多制度，我只补一件小事。下次看工资条，看完就合上，慢慢呼吸三次，再回到桌上的工作。知道得多一点、少一点，心都不必跟着走。**该争取的时候就去争取，但争取的是事情本身，不是要赢过谁。**如果有一天你发现自己整天在算别人的工资，那不是钱的问题，是心太累了。给自己放一天假，可能比多拿那两成更要紧。",
+      "text_en": "Everyone has talked about systems; I'll just add one small thing. Next time you look at your payslip, close it when you're done, take three slow breaths, and go back to the work on your desk. Whether you know a bit more or a bit less, your mind doesn't have to follow. **When it's time to ask for something, ask — but ask for the thing itself, not to beat someone.** If one day you find you spend all day working out other people's pay, that isn't a money problem; your mind is tired. A day off might matter more than that extra 20 percent.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "轻微赞同": [
+          "byungchulhan",
+          "schultz"
+        ],
+        "中立": [
+          "festinger",
+          "ostrom"
+        ],
+        "轻微反对": [
+          "dalio"
+        ]
+      }
+    }
+  ],
+  "summaries": [
+    {
+      "ai": "claude",
+      "engine": "Opus 5.5 · 订阅(原生)",
+      "engine_en": "Opus 5.5 · subscription (native)",
+      "summary": "**定薪的规则和薪资区间应当公开，这是七个人最后都站上去的地方；真正吵的，只是每个人的具体数字。**连最警惕透明的韩炳哲，最后也接受『公开结构、保留个人』。分歧有三处。费斯廷格和舒尔茨用实验说明，得知自己少拿会实打实地伤满意度，但舒尔茨认为一次说清后会适应，持续伤人的是零碎的意外。达利欧把这种痛当成纠错的燃料，韩炳哲则担心它变成自我鞭策和互相监视。奥斯特罗姆把问题改成『谁来定透明的规则』，韩非子则直说：规则不明，下属只能去争宠。",
+      "summary_en": "**The rules for setting pay and the pay bands should be public: that's where all seven ended up. The real fight is only over each person's individual figure.** Even Byung-Chul Han, the most wary of transparency, ended up accepting 'open the structure, protect the person'. The disagreements fall in three places. Festinger and Schultz cited experiments showing that learning you earn less genuinely damages satisfaction, though Schultz argued people adapt once things are said clearly, and that what keeps hurting is piecemeal surprise. Dalio treats that pain as fuel for correcting mistakes; Han fears it turns into self-flagellation and mutual surveillance. Ostrom reframed the question as who sets the rules of transparency, while Han Feizi put it bluntly: when the rules are unclear, subordinates can only compete for favour.",
+      "insight": "全场都默认有一位老板、一张可以公开或保密的工资表。可外卖骑手、网约车司机、众包标注员的收入，是平台按单实时定的：同一段路，换个人、换个时刻，价格就可能不同，规则写在算法里，连平台的一线经理也说不清。法学者把这叫作『算法工资歧视』。**在这里，要公开的已经不是一个数字，而是一套定价逻辑。**对普通人来说，靠平台谋生，就把每一单的时间、距离和收入记下来，和同行对账。在没有工资表的地方，只能自己造一张。",
+      "insight_en": "The whole debate assumed there's a boss and a pay table that can be published or kept secret. But the income of delivery riders, ride-hailing drivers and crowd-sourced data labellers is set by the platform, job by job, in real time: the same trip can pay differently depending on who takes it and when, and the rules live inside an algorithm that even the platform's front-line managers can't explain. Legal scholars call this 'algorithmic wage discrimination'. **Here what needs disclosing is no longer a number but a pricing logic.** For ordinary people who make a living on platforms: log the time, distance and pay of every job, and compare notes with others doing the same work. Where there's no pay table, you have to build your own.",
+      "advice": "一，下次谈薪之前先查市场价：看三到五条同岗位招聘广告里写明的薪资范围，记下中位数，这是你下次谈判的锚，比同事随口说的数字可靠。二，照奥斯特罗姆的建议，找一两位信得过的同岗位同事交换数字，事先说好只用来校准、不外传。三，**听到让你难受的数字，先等48小时再行动**：这期间按韩非子的办法，把自己这一年的成果写成清单，再带着清单去问上司『我要做到什么才能到那个区间』。",
+      "advice_en": "First, check the market rate before your next pay conversation: look at the salary ranges stated in three to five job ads for your role and note the midpoint. That's your anchor for the next negotiation, and far more reliable than a figure a colleague mentioned in passing. Second, following Ostrom, swap figures with one or two colleagues you trust in the same role, agreeing beforehand that it's only for calibration and goes no further. Third, **when you hear a number that stings, wait 48 hours before acting**: in the meantime, do as Han Feizi suggests and write up a list of what you achieved this year, then take it to your manager and ask what you'd need to deliver to reach that band."
+    },
+    {
+      "ai": "gpt",
+      "engine": "openai · gpt-5.6-sol · high(真实API)",
+      "engine_en": "openai · gpt-5.6-sol · high (live API)",
+      "summary": "把定薪规则、岗位区间和申诉路径说清楚，是这场讨论最稳固的落点：保密挡不住比较，只会让传言替代事实；但裸露个人数字也可能放大嫉妒、排名和自我鞭策。**真正的分歧不是要不要透明，而是透明到哪一层、由谁制定规则，以及发现差距后能否纠正。**较平衡的制度应先公开职级标准、薪酬区间、统计差距和决策程序，再谨慎决定是否披露个人薪资，并配套解释、复核与申诉。这样既能暴露系统性少付，也避免把同事关系简化成一张高低榜。",
+      "insight": "透明制度最容易漏掉的，不是解释，而是纠偏能力。公司可以公布漂亮的区间、审计出薪酬差距，也可以允许员工申诉；可若经理没有调薪权限、预算早已锁死、复核没有期限，透明只会把“你确实被少付”变成一条无人负责的事实，挫败感甚至比保密时更强。**衡量薪酬透明是否真实，不要只看公开了什么，还要看谁有权改、预留多少钱、多久必须答复。**披露机制必须与纠偏预算、责任人和处理时限同步上线，否则透明很容易沦为一种低成本姿态。",
+      "advice": "本周可以做三件事。第一，建一张自己的薪酬卡：分别列出底薪、奖金、股权年化、福利、每周工时、地点、职级、职责和入职时间，避免只盯一个月薪数字。第二，用近期招聘区间和一两位同岗同级同行的信息交叉校准，记录来源与日期，不把单个传言当成市场价。第三，若发现明显差距，先等一晚，再带着三项可验证贡献预约正式沟通，询问差距依据、决策人、目标条件和复核日期。**把谈判从“我不服”改成“请给出可验证的标准、纠偏路径与时间表”。**",
+      "summary_en": "Clear pay rules, salary bands, and an appeal process are the strongest common ground here. Secrecy rarely prevents comparison; it merely lets rumor replace reliable information. Yet publishing every individual salary can intensify envy, ranking, and self-punishing competition. **The real disagreement is not whether transparency is good, but how far it should go, who sets the rules, and whether revealed disparities can actually be corrected.** A balanced system should disclose job levels, pay ranges, aggregate gaps, and decision procedures first. Exact individual pay requires greater caution, context, review, and privacy safeguards. This approach can expose systematic underpayment without reducing every workplace relationship to a leaderboard.",
+      "insight_en": "The piece most pay-transparency programs overlook is not explanation but the capacity to fix what they reveal. A company may publish polished salary bands, audit pay gaps, and invite appeals. But if managers lack authority, the budget is already locked, and reviews have no deadline, transparency merely turns underpayment into an acknowledged fact for which nobody is responsible. That can feel worse than secrecy. **Judge pay transparency not only by what is disclosed, but by who can change the outcome, what budget exists for corrections, and when a response is due.** Disclosure should therefore launch alongside a remediation budget, a named decision-maker, and firm timelines; otherwise, transparency risks becoming inexpensive institutional theater.",
+      "advice_en": "Take three practical steps this week. First, create a personal compensation sheet covering base pay, bonus, annualized equity, benefits, weekly hours, location, level, responsibilities, and tenure. This prevents one headline number from distorting the comparison. Second, cross-check recent job-posting ranges against information from one or two trusted people in genuinely comparable roles; record the source and date rather than treating one rumor as market value. Third, if a meaningful gap remains, wait overnight and request a formal conversation. Bring three measurable contributions, then ask who decides, what explains the gap, what would qualify you for the target amount, and when the decision will be reviewed. **Shift the negotiation from “this feels unfair” to “show me the verifiable standard, correction path, and timeline.”**"
+    },
+    {
+      "ai": "gemini",
+      "engine": "google · gemini-4-argon · high(真实API)",
+      "engine_en": "google · gemini-4-argon · high (live API)",
+      "summary": "把「公开还是保密」拆成「公开到哪一层」，七位思想家在终局殊途同归：**定薪原则、岗位薪资区间与结构性差距应当公开，但具体到个人的数字不该被粗暴地列成排行榜**；同时，零星泄露的半真半假消息永远最伤人。真正的分歧在于「差距暴露后的心理与权力走向」：达利欧相信痛感能催化反思与纠偏；费斯廷格与韩炳哲则指出，人面对落差要么陷入防卫性的认知失调，要么把制度问题内化为自我剥削。舒尔茨与铃木俊隆则将战场拉回内心——比较是古老的神经本能，制度只能管理预期，却替不了你安顿那颗总在算账的心。",
+      "insight": "劳动经济学近年的实证研究揭示了一个反直觉的博弈结果：**完全公开个人工资，往往会导致整体平均薪资下降。**全场聚焦于员工间的心理比较，却漏掉了资方在透明制度下的谈判算计。经济学家佐伊·卡伦（Zoe Cullen）的研究表明，薪资保密时，你单聊涨薪，老板只需衡量你一人的去留成本；一旦全员透明，给你涨薪就意味着要引发全组人的连环索取。透明反而赐予了雇主最坚固的拒付盾牌——「给你涨了，我怎么向别人交代？」结果内部差距是缩小了，代价却是所有人的天花板被一并压低。因此，公开区间但保留个人私下议价的弹性，才最符合普通人的经济利益。",
+      "advice": "本周就能上手的三件事：第一，**用「外部市场价」而非「同事工资」做谈判锚点**。按达利欧与舒尔茨的思路，去招聘页搜3个同岗位的公开薪资带，谈薪只聊你的市场替换成本，绕开老板怕引发内部攀比的防线。第二，建一个奥斯特罗姆式的「微型同盟」：找一两位信任的同级同事私下对账，照费斯廷格的提醒，把底薪、奖金与工时折算成「真实时薪」，排查自己是否遭遇薪资倒挂。第三，实践铃木俊隆与韩炳哲的脱钩法：下次看完工资条深呼吸三次，写下一项离职也能带走的新手艺——那个数字只是市场今年租用你某项技能的报价，不是你这个人的标价。",
+      "summary_en": "Reframing the question from an all-or-nothing choice to a matter of design brings all seven thinkers to common ground: **pay criteria, salary bands, and structural gaps should be brought into the light, while raw individual numbers should never be dumped into a public leaderboard**; moreover, piecemeal leaks and office rumors are universally the worst outcome. The real clash lies in what happens to human psychology and power dynamics once gaps are exposed. Dalio trusts the sting of comparison to fuel reflection and organizational self-correction, whereas Festinger and Han argue that falling short either triggers defensive cognitive dissonance or tricks workers into internalizing systemic flaws as self-exploitation. Meanwhile, Schultz and Suzuki bring the battle inward—since comparison is hardwired into our ancient dopamine circuits, institutional rules can calibrate expectations, but they cannot quiet a restless, score-keeping mind.",
+      "insight_en": "Recent empirical work in labor economics reveals a counterintuitive game-theoretic trap: **making every individual's salary public often drives average wages down.** While the roundtable focused on horizontal psychology among peers, it overlooked how employers leverage transparency during negotiations. Research by economist Zoe Cullen and others shows that when pay is private, a manager evaluating your raise only weighs the cost of losing you; when pay is fully transparent, giving you a raise guarantees a domino effect of demands from the entire team. Transparency inadvertently hands employers an ironclad excuse to say no: 'If I raise yours, I have to raise everyone's.' Internal gaps do shrink, but by lowering the ceiling for everybody. That is why publishing pay bands while preserving private bargaining room serves workers' wallets far better than a public spreadsheet.",
+      "advice_en": "Three actions you can take this week: First, **anchor your next negotiation on external market rates, not a coworker's paycheck.** Following Dalio and Schultz, pull three competitor job postings that list salary ranges and frame your ask around your market replacement value, neutralizing your boss's fear of internal domino effects. Second, form an Ostrom-style micro-alliance: privately swap numbers with one or two trusted peers at your exact level, breaking down base, bonus, and actual hours into a true hourly rate (as Festinger suggests) purely to check if you are being underpaid relative to new hires. Third, practice the Suzuki-Han decoupling on your next payday: look at the stub, take three slow breaths, and write down one portable skill you built this year—reminding yourself that a salary is just this year's rental price for your labor, not the measure of your worth."
+    }
+  ],
+  "hooks": [
+    {
+      "from": "claude",
+      "text": "**算法定薪谁来公开**：外卖、网约车的每单价格因人而异，规则藏在算法里，根本没有一张工资表可以公开。",
+      "text_en": "**Who discloses algorithmic pay?** Delivery and ride-hailing fares vary from person to person and the rules live inside the algorithm; there's no pay table to publish at all."
+    },
+    {
+      "from": "gpt",
+      "text": "**透明之后谁来改**：公布了差距，却没有调薪预算、责任人和答复时限，透明只是把『你被少付了』变成一条无人负责的事实。",
+      "text_en": "**Who fixes it once it's visible?** Publish the gaps without a budget for raises, a named decision-maker and a deadline for answers, and transparency just turns 'you're underpaid' into a fact nobody owns."
+    },
+    {
+      "from": "gemini",
+      "text": "**透明会压低工资吗**：研究发现，保护讨论工资的法律让平均工资降了约2%，老板怕一人加薪引发连锁。更公平与更多钱，可能不能兼得。",
+      "text_en": "**Does transparency push pay down?** Research found that laws protecting pay discussions lowered average wages by about 2 percent, as employers feared one raise would set off a chain. Fairer and more money may not come together."
+    },
+    {
+      "from": "dalio",
+      "text": "**公开到哪一层**：原则、区间、统计、个人数字，每往下一层，好处与风险都不同。",
+      "text_en": "**How deep should disclosure go?** Principles, bands, statistics, individual figures: each level down brings different benefits and risks.",
+      "answer": {
+        "lead": "把工资透明拆成四层，**多数组织停在第二、三层收益最大、伤害最小**：",
+        "table": {
+          "head": [
+            "层级",
+            "公开什么",
+            "好处",
+            "风险"
+          ],
+          "rows": [
+            [
+              "① 原则",
+              "定薪依据、谁拍板、怎么申诉",
+              "消除『凭关系』的猜疑",
+              "原则写得空泛，等于没写"
+            ],
+            [
+              "② 区间",
+              "每个职级的薪资上下限",
+              "求职、谈判有锚，压缩同岗差距",
+              "区间过宽会失去意义"
+            ],
+            [
+              "③ 统计",
+              "按岗位、性别的平均数与差距",
+              "照出结构性不公，不暴露个人",
+              "小团队里统计也能认出人"
+            ],
+            [
+              "④ 个人",
+              "每个人的具体数字",
+              "彻底杜绝暗箱",
+              "比较伤满意度、雇主压低整体涨幅"
+            ]
+          ]
+        },
+        "tail": "先做①②，再定期做③；④最好由员工参与决定、并允许个人自愿公开。**无论到哪一层，都要配一条能被回应的申诉渠道。**"
+      },
+      "answer_en": {
+        "lead": "Break pay transparency into four levels. **For most organisations, stopping at levels two and three gives the most benefit for the least harm:**",
+        "table": {
+          "head": [
+            "Level",
+            "What's disclosed",
+            "Benefit",
+            "Risk"
+          ],
+          "rows": [
+            [
+              "① Principles",
+              "What pay is based on, who decides, how to appeal",
+              "Dispels suspicion that pay depends on connections",
+              "Vague principles amount to none"
+            ],
+            [
+              "② Bands",
+              "Pay floor and ceiling for each grade",
+              "Gives job-seekers and negotiators an anchor; narrows gaps within a role",
+              "Bands too wide become meaningless"
+            ],
+            [
+              "③ Statistics",
+              "Averages and gaps by role and gender",
+              "Exposes structural unfairness without exposing individuals",
+              "In small teams, statistics can still identify people"
+            ],
+            [
+              "④ Individual",
+              "Everyone's exact figure",
+              "Ends back-room deals entirely",
+              "Comparison hurts satisfaction; employers hold down raises overall"
+            ]
+          ]
+        },
+        "tail": "Do ① and ② first, then ③ at regular intervals; ④ is best decided with employees' involvement, with individuals free to disclose voluntarily. **Whatever the level, pair it with an appeals channel that actually gets answers.**"
+      }
+    },
+    {
+      "from": "ostrom",
+      "text": "**公开但留痕**：挪威税单人人可查，但谁查了谁会被看见。查询留痕，能不能既防暗箱又防窥探？",
+      "text_en": "**Open, but leave a trace**: in Norway anyone can look up tax records, but who looked up whom is visible. Can a traceable lookup prevent both back-room deals and snooping?"
+    }
+  ]
+}

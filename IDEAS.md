@@ -248,6 +248,12 @@
 - [ ] 有了 AI，一个人就能开一家公司吗？  <!--one-person-company-->
 - [ ] AI 学了千万人的作品，该付钱吗？  <!--ai-learned-from-artists-->
 - [x] 回老家，算不算认输？ — 2026-12-09  <!--back-to-hometown-->
+- [ ] 创始人，该不该在巅峰时交班？  <!--founder-step-aside-->
+- [ ] 团队犯了错，该公开复盘吗？  <!--public-post-mortems-->
+- [ ] 无聊，是该治好的毛病吗？  <!--is-boredom-worth-keeping-->
+- [ ] 情绪都要被『看见』和说清吗？  <!--name-every-feeling-->
+- [ ] 三观不合，还能做朋友吗？  <!--friends-across-values-->
+- [ ] 未来，原则上能被预测吗？  <!--can-the-future-be-predicted-->
 
 ---
 

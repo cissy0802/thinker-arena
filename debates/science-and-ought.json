@@ -1,0 +1,985 @@
+{
+  "id": "science-and-ought",
+  "question": "科学能告诉我们『应该』怎么做吗？",
+  "question_en": "Can science tell us what we ought to do?",
+  "sub": "脑科学解释了同情，进化论解释了道德的来历，可从『是什么』到『该怎样』，似乎总隔着一步。",
+  "sub_en": "Neuroscience explains empathy and evolution explains where morality came from, yet getting from 'is' to 'ought' always seems to take one more step.",
+  "date": "2026-12-15",
+  "participants": [
+    "hume",
+    "harris",
+    "eowilson",
+    "wittgenstein",
+    "popper",
+    "buddha",
+    "mengzi",
+    "taniasinger"
+  ],
+  "casting": [
+    {
+      "id": "hume",
+      "reason": "是与应当之别的提出者：他坚持事实推不出应当，科学只管手段，目的出自人的情感。",
+      "reason_en": "The man who drew the is–ought distinction: facts cannot yield an ought, science governs means, and ends come from human sentiment."
+    },
+    {
+      "id": "harris",
+      "reason": "《道德景观》作者，主张道德问题就是关于有意识生物福祉的事实问题，原则上可由科学回答。",
+      "reason_en": "Author of The Moral Landscape, arguing that moral questions are factual questions about the well-being of conscious creatures and can in principle be answered by science."
+    },
+    {
+      "id": "eowilson",
+      "reason": "社会生物学与知识大融通的旗手，要把伦理放到演化与神经科学的因果链上重新审视。",
+      "reason_en": "Champion of sociobiology and consilience, who wants ethics re-examined along the causal chain of evolution and neuroscience."
+    },
+    {
+      "id": "wittgenstein",
+      "reason": "他认为价值不在世界的事实之中，科学答完所有问题，人生问题仍原封不动。",
+      "reason_en": "He holds that value is not among the facts of the world: even with every scientific question answered, the problems of life remain untouched."
+    },
+    {
+      "id": "popper",
+      "reason": "以事实与标准的批判二元论走中间路线：价值是人的决定，却可以用后果来检验和纠错。",
+      "reason_en": "His critical dualism of facts and standards takes a middle road: values are human decisions, yet consequences can test and correct them."
+    },
+    {
+      "id": "buddha",
+      "reason": "四圣谛如医者从诊断推出处方，他把『应当』安放在如实看清苦的那一刻。",
+      "reason_en": "Like a physician moving from diagnosis to prescription, his Four Noble Truths locate the 'ought' in clearly seeing suffering as it is."
+    },
+    {
+      "id": "mengzi",
+      "reason": "以孺子入井与四端立论：善端本是人性中的事实，应当只是把它扩充开来。",
+      "reason_en": "Arguing from the child at the well and the four sprouts: the seeds of goodness are facts of human nature, and 'ought' simply means extending them."
+    },
+    {
+      "id": "taniasinger",
+      "reason": "共情神经科学家，用数据区分共情与慈悲，说明科学能查清哪种善意可训练、可持续。",
+      "reason_en": "A neuroscientist of empathy whose data separate empathy from compassion, showing that science can establish which kinds of kindness are trainable and sustainable."
+    }
+  ],
+  "posts": [
+    {
+      "id": "p01",
+      "round": 1,
+      "thinker": "hume",
+      "reply_to": null,
+      "text": "我读过的每一套道德体系，作者都先平平常常地讲『是』与『不是』，然后不知不觉换成了『应当』与『不应当』。**这一步换挡，从来没人给出理由**——这就是是与应当之间的鸿沟。科学能告诉你砒霜致死、运动降压，那是事实；你该不该在乎活得久，取决于你想要什么。理性是、也只应当是激情的奴隶。科学画得出精确的地图，目的地却得由你的心来定。",
+      "text_en": "In every system of morality I have met, the author proceeds for a while in the ordinary way, talking about what is and is not, and then imperceptibly switches to what ought and ought not to be. **No one ever explains that change of gear**—that is the is–ought gap. Science can tell you that arsenic kills and exercise lowers blood pressure; those are facts. Whether you should care about living long depends on what you want. Reason is, and ought only to be, the slave of the passions. Science draws an exact map; the destination is set by the heart.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "是与应当": "is–ought gap（是与应当）：休谟在《人性论》中指出，单凭描述事实的前提，在逻辑上推不出『应当如何』的规范性结论。"
+      },
+      "glossary_en": {
+        "is–ought gap": "Hume's observation in A Treatise of Human Nature that purely factual premises cannot, by logic alone, yield a conclusion about what ought to be."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "popper",
+          "wittgenstein"
+        ],
+        "轻微赞同": [
+          "mengzi"
+        ],
+        "轻微反对": [
+          "eowilson"
+        ],
+        "强烈反对": [
+          "harris"
+        ],
+        "疑惑": [
+          "buddha"
+        ]
+      }
+    },
+    {
+      "id": "p02",
+      "round": 1,
+      "thinker": "harris",
+      "reply_to": null,
+      "text": "休谟这道鸿沟被夸大了。想象一个世界，每个有意识的生命都在承受尽可能深的痛苦——**说它『不好』，不需要任何神秘的跳跃。**只要承认价值关乎有意识生物的福祉，道德问题就成了关于大脑与世界的事实问题：怎样的养育、法律、习俗让人少受苦、更兴旺。答案也许难找，但难找不等于没有。这就是道德景观：有峰有谷，科学能帮我们找路。",
+      "text_en": "Hume's gap is overrated. Picture a world where every conscious creature suffers as intensely as it possibly can. **Calling that 'bad' requires no mysterious leap.** Grant that values concern the well-being of conscious creatures, and moral questions become factual questions about brains and the world: which kinds of parenting, laws and customs leave people suffering less and flourishing more. The answers may be hard to find, but hard to find is not the same as nonexistent. That is the moral landscape: peaks and valleys, and science can help us find our way.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "道德景观": "moral landscape（道德景观）：哈里斯的比喻，把不同生活方式与社会安排带来的福祉高低画成起伏的地形，主张道德问题存在客观上更好或更坏的答案。"
+      },
+      "glossary_en": {
+        "moral landscape": "Harris's metaphor: the well-being produced by different ways of life and social arrangements forms a terrain of peaks and valleys, so moral questions have objectively better and worse answers."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "eowilson"
+        ],
+        "轻微赞同": [
+          "buddha",
+          "taniasinger"
+        ],
+        "轻微反对": [
+          "popper"
+        ],
+        "强烈反对": [
+          "hume"
+        ],
+        "疑惑": [
+          "wittgenstein"
+        ]
+      }
+    },
+    {
+      "id": "p03",
+      "round": 1,
+      "thinker": "eowilson",
+      "reply_to": null,
+      "text": "我在 1975 年写过：**是时候把伦理学暂时从哲学家手里拿过来，让它生物学化了。**同情、公平感、对背叛的愤怒，都是自然选择在群居灵长类身上雕出来的。不懂这些本能从哪来，伦理学就像不懂发动机却在修车。知识大融通的意思是：物理、生物、社会科学和伦理，应当连成一条因果链。连上之后，许多『应当』之争会亮出它的生物学底牌。",
+      "text_en": "Back in 1975 I wrote that **the time has come for ethics to be removed temporarily from the hands of the philosophers and biologicized.** Sympathy, a sense of fairness, outrage at betrayal: natural selection carved all of them into a social primate. Without knowing where those instincts come from, ethics is like repairing a car without understanding the engine. Consilience means physics, biology, the social sciences and ethics should join up into one causal chain. Once they do, many quarrels about 'ought' will show the biological cards they were holding.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "知识大融通": "consilience（知识大融通）：威尔逊 1998 年同名著作的核心主张，认为各门知识应沿因果链贯通为一体，从物理一直连到伦理与艺术。"
+      },
+      "glossary_en": {
+        "Consilience": "Wilson's central thesis in his 1998 book of that name: all branches of knowledge should be unified along a single causal chain, running from physics all the way to ethics and the arts."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "harris"
+        ],
+        "轻微赞同": [
+          "taniasinger",
+          "mengzi"
+        ],
+        "轻微反对": [
+          "hume"
+        ],
+        "强烈反对": [
+          "popper",
+          "wittgenstein"
+        ]
+      }
+    },
+    {
+      "id": "p04",
+      "round": 1,
+      "thinker": "wittgenstein",
+      "reply_to": null,
+      "text": "世界中的一切都如其所是，一切都如其所发生；**世界之中没有价值——如果有，它也就没有价值了。**假如有人写出一本真正的伦理学书，它会像爆炸一样毁掉世上所有别的书。我们觉得，即使一切可能的科学问题都已回答，人生问题仍完全没有被触及。这不是科学的失败，而是两类问题的语法不同：伦理不是一个更深的事实，而是看待全部事实的方式。",
+      "text_en": "In the world everything is as it is and everything happens as it does happen; **in it no value exists—and if it did, it would have no value.** If someone could write a book on ethics that really was a book on ethics, it would destroy every other book in the world with an explosion. We feel that even when all possible scientific questions have been answered, the problems of life remain completely untouched. That is not a failure of science; the two kinds of question simply have a different grammar. Ethics is not a deeper fact. It is a way of seeing all the facts.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "语法": "grammar（语法）：维特根斯坦的特殊用法，指一个词或一类问题在语言实践中如何被使用的规则，而非学校里教的句法。"
+      },
+      "glossary_en": {
+        "grammar": "Wittgenstein's special sense of the word: the rules governing how a word or a kind of question is actually used in our linguistic practice, not school syntax."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "hume"
+        ],
+        "轻微赞同": [
+          "buddha",
+          "popper"
+        ],
+        "中立": [
+          "mengzi"
+        ],
+        "轻微反对": [
+          "eowilson"
+        ],
+        "疑惑": [
+          "harris"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "round": 1,
+      "thinker": "popper",
+      "reply_to": null,
+      "text": "我主张事实与标准的批判二元论：**标准不能从事实推出，它是我们做出的决定，我们要为它负责。**但决定不等于任意。应当蕴含能够——科学可以证明某条规范根本做不到；科学也能追查一项政策的后果，看它是否制造了我们本想消除的苦难。所以伦理同样可以接受猜想与反驳。我只警惕一件事：有人宣称『科学已经证明理想社会该是这样』，那往往是乌托邦和暴政的开头。",
+      "text_en": "I hold a critical dualism of facts and standards: **standards cannot be derived from facts; they are decisions we make, and we are responsible for them.** But a decision is not arbitrary. Ought implies can—science can show that a norm is impossible to follow, and it can trace a policy's consequences to see whether it creates the very suffering we meant to remove. So ethics, too, can be put through conjecture and refutation. I am wary of only one thing: anyone announcing that 'science has proven what the ideal society must look like.' That is often how utopia, and then tyranny, begins.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "批判二元论": "critical dualism（批判二元论）：波普尔在《开放社会及其敌人》中提出，事实与规范分属两个范畴，规范由人决定，但可以用事实与后果来批判、修正。",
+        "应当蕴含能够": "ought implies can（应当蕴含能够）：伦理学原则——若某人事实上不可能做到某事，就不能说他应当去做。"
+      },
+      "glossary_en": {
+        "critical dualism": "Popper's view, set out in The Open Society and Its Enemies, that facts and norms belong to different categories: norms are human decisions, but they can be criticised and revised in the light of facts and consequences.",
+        "Ought implies can": "The principle that if someone cannot in fact do something, it makes no sense to say they ought to do it."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "hume"
+        ],
+        "轻微赞同": [
+          "taniasinger",
+          "wittgenstein"
+        ],
+        "中立": [
+          "buddha"
+        ],
+        "轻微反对": [
+          "harris",
+          "eowilson"
+        ]
+      }
+    },
+    {
+      "id": "p06",
+      "round": 1,
+      "thinker": "buddha",
+      "reply_to": null,
+      "text": "譬如良医，先知病，次知病因，次知病可愈，次知治法。**吾说四圣谛，正是医者之法：苦、集、灭、道。**苦是实，集是实，离苦之道亦从实中推出——病既如实知，谁复欲病？是故『应当』不在事实之外。然此知须是如实知见，非但闻说。闻火烫者，不如亲触其热。汝等所测，若止于脑中光影，犹是闻说；须于自身观受之起灭，乃名如实。",
+      "text_en": "Think of a good physician: first he knows the illness, then its cause, then that it can be cured, then the cure. **My Four Noble Truths follow exactly that method: suffering, its origin, its cessation, the path.** Suffering is a fact, its origin is a fact, and the way out is drawn from those same facts—once you truly see the disease, who still wants to be sick? So 'ought' does not sit outside the facts. But this must be seeing things as they are, not hearsay. Hearing that fire burns is not the same as touching it. If your measurements stop at points of light in the brain, that is still hearsay; watch sensations arise and pass in your own body, and that is seeing.",
+      "vernacular": "就像好医生，先认得病，再找病因，再知道病能治好，最后给出治法。**我讲四圣谛，用的正是医生的办法：苦、集、灭、道。**苦是事实，苦因是事实，离苦的路也是从事实里推出来的——病真看清了，谁还想生病？所以『应当』并不在事实之外。但这种知道必须是如实知见，不只是听人说。听说火烫，不如亲手碰一下。你们测到的，如果只停在脑图上的光点，也还只是听说；要在自己身上观察感受怎样生起、怎样消失，才叫如实。",
+      "vernacular_en": "",
+      "glossary": {
+        "四圣谛": "Four Noble Truths（四圣谛）：佛陀初次说法的核心——苦、集（苦的成因）、灭（苦可止息）、道（止息之路），常被比作医生的诊断、病因、预后与处方。",
+        "如实知见": "seeing things as they are（如实知见）：梵语 yathābhūta-jñānadarśana，不经成见与概念滤镜、亲身照见现象本来的样子。"
+      },
+      "glossary_en": {
+        "Four Noble Truths": "The core of the Buddha's first sermon—suffering, its origin, its cessation and the path to cessation—often likened to a physician's diagnosis, cause, prognosis and prescription.",
+        "seeing things as they are": "Sanskrit yathābhūta-jñānadarśana: direct, first-hand insight into phenomena as they actually are, free of preconception and conceptual filters."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "mengzi"
+        ],
+        "轻微赞同": [
+          "harris",
+          "taniasinger"
+        ],
+        "中立": [
+          "popper"
+        ],
+        "轻微反对": [
+          "hume"
+        ],
+        "疑惑": [
+          "wittgenstein",
+          "eowilson"
+        ]
+      }
+    },
+    {
+      "id": "p07",
+      "round": 1,
+      "thinker": "mengzi",
+      "reply_to": null,
+      "text": "人皆有不忍人之心。今人乍见孺子将入于井，皆有怵惕恻隐之心——非所以内交于孺子之父母也，非恶其声而然也。**此心是实，非由外铄我也，我固有之也。**事实之中，已有当然之端，所谓四端是也。今之学者以仪器观其动于脑中，适足证吾言耳。然端者，萌芽也：扩而充之，足以保四海；苟不充之，不足以事父母。",
+      "text_en": "Everyone has a heart that cannot bear the suffering of others. Anyone who suddenly sees a child about to fall into a well feels alarm and compassion—not to win favour with the child's parents, not because the child's cries are unpleasant. **This heart is a fact; it is not welded onto me from outside, it is mine from the start.** The beginnings of 'ought' already lie within the facts: these are what I call the four sprouts. Scholars who now watch this feeling stir in the brain with their instruments only confirm what I said. But a sprout is only a sprout. Extend and fill it out, and it can protect all within the four seas; neglect it, and you cannot even look after your own parents.",
+      "vernacular": "人人都有不忍看别人受苦的心。如今有人突然看见小孩快掉进井里，都会惊惧同情——不是想借此结交孩子的父母，也不是嫌孩子哭声难听。**这颗心是真实的，不是从外面强加给我的，是我本来就有的。**事实里本就有『应当』的开端，这就是我说的四端。现在的学者用仪器看这颗心在大脑里怎么动，恰好证明了我的话。但『端』只是萌芽：把它扩而充之，足以安定天下；不去扩充，连侍奉父母都做不好。",
+      "vernacular_en": "",
+      "glossary": {
+        "四端": "four sprouts（四端）：孟子认为恻隐、羞恶、辞让、是非四种心，是仁、义、礼、智的萌芽，人生而有之，需要培养扩充。",
+        "扩而充之": "extend and fill out（扩而充之）：把天生的善端推广到更远的人与事上，是孟子修身功夫的核心。"
+      },
+      "glossary_en": {
+        "four sprouts": "Mencius's claim that the feelings of compassion, shame, deference and the sense of right and wrong are the innate seeds of benevolence, righteousness, propriety and wisdom, which must be cultivated.",
+        "Extend and fill it out": "Mencius's core discipline of self-cultivation: widening innate good impulses to reach ever more distant people and situations."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "buddha"
+        ],
+        "轻微赞同": [
+          "taniasinger",
+          "harris",
+          "eowilson"
+        ],
+        "中立": [
+          "wittgenstein"
+        ],
+        "轻微反对": [
+          "hume"
+        ],
+        "疑惑": [
+          "popper"
+        ]
+      }
+    },
+    {
+      "id": "p08",
+      "round": 1,
+      "thinker": "taniasinger",
+      "reply_to": null,
+      "text": "我用脑成像研究共情二十多年。看到别人痛，你的前脑岛和前扣带回会部分重现那份痛，这叫共享表征。但数据也告诉我们：**共情本身并不可靠**——它偏向熟人和同类，长期暴露还会变成共情痛苦，让人只想逃开。我们的训练研究显示，慈悲走的是另一套回路，而且练得出来。科学说不清你该把谁放在心上，却能告诉你，哪种心理能力更撑得住你的善意。",
+      "text_en": "I have spent more than twenty years studying empathy with brain imaging. When you see someone in pain, your anterior insula and anterior cingulate partly replay that pain: these are shared representations. But the data also tell us that **empathy on its own is unreliable**. It favours the familiar and those like us, and prolonged exposure turns it into empathic distress, which makes people want to get away. Our training studies show that compassion runs on a different circuit, and that it can be trained. Science can't say whom you should care about. It can tell you which mental capacities will keep your kindness going.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "共享表征": "shared representations（共享表征）：目睹他人疼痛时，观察者脑中出现与亲身疼痛部分重叠的神经活动，被视为共情的神经基础。",
+        "共情痛苦": "empathic distress（共情痛苦）：过度感同身受引发的、指向自己的难受，常导致回避与倦怠；与指向他人、伴随温暖与行动的慈悲不同。"
+      },
+      "glossary_en": {
+        "shared representations": "When we watch someone in pain, neural activity in the observer partly overlaps with the activity of experiencing pain oneself; this overlap is taken as a neural basis of empathy.",
+        "empathic distress": "Self-focused discomfort that comes from over-identifying with another's suffering; it tends to cause withdrawal and burnout, unlike compassion, which is other-focused, warm and action-oriented."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "buddha"
+        ],
+        "轻微赞同": [
+          "mengzi",
+          "popper",
+          "harris"
+        ],
+        "中立": [
+          "hume"
+        ],
+        "疑惑": [
+          "eowilson"
+        ]
+      }
+    },
+    {
+      "id": "p09",
+      "round": 2,
+      "thinker": "hume",
+      "reply_to": "p02",
+      "text": "@萨姆·哈里斯 你说人人极苦的世界『显然不好』，我同意——可我同意，是因为我和你一样厌恶痛苦，不是因为脑扫描里亮出了一个『坏』字。**你把一种普遍的情感，当成了一项发现。**难处恰在中间地带：让一千人小乐而一人大苦，算不算往峰顶走？自由和福祉冲突时，哪个优先？这些权重，任何仪器都读不出来，最后还是靠人心里的同情与约定来定。",
+      "text_en": "@Sam Harris You say a world of universal agony is 'obviously bad', and I agree—but I agree because I recoil from pain just as you do, not because a brain scan lights up with the word 'bad'. **You have mistaken a universal sentiment for a discovery.** The trouble lies in the middle ground: is it uphill to give a thousand people small pleasures at the cost of one person's great misery? When liberty and well-being collide, which comes first? No instrument can read those weights. In the end they are set by human sympathy and convention.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "wittgenstein",
+          "popper"
+        ],
+        "轻微赞同": [
+          "mengzi"
+        ],
+        "中立": [
+          "taniasinger"
+        ],
+        "强烈反对": [
+          "harris"
+        ],
+        "疑惑": [
+          "eowilson"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "round": 2,
+      "thinker": "harris",
+      "reply_to": "p09",
+      "text": "@休谟 医学也没法从事实里『推出』健康是好的。健康的定义一直在变、边界模糊，可没人因此说医学不是科学，也没人要求医生先驳倒一个想天天呕吐的怀疑论者。**每门科学都有一个不需证明的起点，伦理的起点是：痛苦是坏的。**至于中间地带——确实难，但物理学也有算不出的问题。一个问题难回答，不等于它没有对错。",
+      "text_en": "@Hume Medicine can't 'derive' the value of health from facts either. The definition of health keeps shifting and its edges are fuzzy, yet nobody concludes that medicine isn't a science, and nobody asks doctors to first refute a sceptic who would like to vomit every day. **Every science rests on a starting point it doesn't prove; for ethics, that starting point is that suffering is bad.** As for the middle ground—yes, it's hard, but physics has problems it can't solve either. A question being hard to answer doesn't mean it has no right answer.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "eowilson"
+        ],
+        "轻微赞同": [
+          "taniasinger"
+        ],
+        "中立": [
+          "buddha"
+        ],
+        "轻微反对": [
+          "popper",
+          "mengzi"
+        ],
+        "强烈反对": [
+          "wittgenstein"
+        ],
+        "疑惑": [
+          "hume"
+        ]
+      }
+    },
+    {
+      "id": "p11",
+      "round": 2,
+      "thinker": "wittgenstein",
+      "reply_to": "p10",
+      "text": "@萨姆·哈里斯 医生说『你该戒烟』，是相对的应当：前提是你想活久。我举过一个例子：我网球打得很烂，有人说你打得真糟，我说我知道，可我不想打好——他只能说那就算了。可如果我撒了个荒唐的谎，他说你像个畜生，我说我知道，可我不想变好——他绝不会说算了，他会说：**『那你应该想变好。』**这个『应该』不以任何愿望为前提。你的医学类比，恰恰漏掉了它。",
+      "text_en": "@Sam Harris When a doctor says 'you should quit smoking', that is a relative ought: it assumes you want to live longer. I once gave this example. I play tennis badly; someone says 'you play pretty badly'; I say 'I know, but I don't want to play any better'—and all he can say is 'then that's all right.' But suppose I told a preposterous lie, he says 'you're behaving like a beast', and I answer 'I know, but I don't want to behave any better.' He would never say 'that's all right.' He would say: **'Well, you ought to want to behave better.'** That ought rests on no wish of mine. Your medical analogy leaves out exactly that.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "相对的应当": "relative ought（相对的应当）：以某个目的为前提的应当，如『想赢球就该多练』；维特根斯坦用它对照不附任何条件的绝对价值判断。"
+      },
+      "glossary_en": {
+        "relative ought": "An ought that presupposes some goal, as in 'if you want to win, you should practise more'; Wittgenstein contrasts it with absolute judgements of value that carry no such condition."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "hume"
+        ],
+        "轻微赞同": [
+          "popper",
+          "mengzi"
+        ],
+        "中立": [
+          "taniasinger"
+        ],
+        "轻微反对": [
+          "eowilson"
+        ],
+        "强烈反对": [
+          "harris"
+        ]
+      }
+    },
+    {
+      "id": "p12",
+      "round": 2,
+      "thinker": "popper",
+      "reply_to": "p03",
+      "text": "@爱德华·威尔逊 『让伦理生物学化』，二十世纪已经有人当真过：社会达尔文主义说弱者被淘汰是自然的，优生学宣布某些人不该生育，都打着科学的旗号。**知道一种本能从哪来，并不告诉我们该不该顺着它。**自然选择同样雕出了排外、复仇和对弱者的冷漠。生物学能解释我们为什么这样感受，要不要这样做，仍得由我们决定。",
+      "text_en": "@E. O. Wilson The twentieth century already took 'biologicizing ethics' seriously once. Social Darwinism called it natural for the weak to be weeded out; eugenics declared that some people should not have children—both under the banner of science. **Knowing where an instinct came from doesn't tell us whether to follow it.** Natural selection also carved out xenophobia, revenge and indifference to the weak. Biology can explain why we feel as we do; whether we act on it is still ours to decide.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "社会达尔文主义": "Social Darwinism（社会达尔文主义）：把『适者生存』套用到人类社会，为弱肉强食、种族等级与放任贫困辩护的思潮。"
+      },
+      "glossary_en": {
+        "Social Darwinism": "The movement that applied 'survival of the fittest' to human society, using it to justify domination by the strong, racial hierarchy and indifference to poverty."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "hume",
+          "wittgenstein"
+        ],
+        "轻微赞同": [
+          "taniasinger",
+          "mengzi",
+          "buddha"
+        ],
+        "轻微反对": [
+          "harris"
+        ],
+        "强烈反对": [
+          "eowilson"
+        ]
+      }
+    },
+    {
+      "id": "p13",
+      "round": 2,
+      "thinker": "eowilson",
+      "reply_to": "p12",
+      "text": "@波普尔 我从没说要顺着基因走——恰恰相反。**人类真正的问题是：我们有旧石器时代的情感、中世纪的制度和神一般的技术。**不知道本能往哪边偏，你就会被它牵着走，还以为自己很理性。生物学给不了终点，却能指出罗盘偏在哪儿：我们天生只关心眼前的部落，看不见几代之后的人和正在消失的物种。要校准罗盘，先得承认它是生物造的。",
+      "text_en": "@Popper I never said we should follow our genes—quite the opposite. **The real problem of humanity is that we have Paleolithic emotions, medieval institutions and god-like technology.** If you don't know which way your instincts lean, they will drag you along while you believe you're being rational. Biology can't supply the destination, but it can show where the compass is off: we're built to care about the tribe in front of us and to overlook people generations away and species now vanishing. To recalibrate the compass, you first have to admit that biology built it.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "taniasinger"
+        ],
+        "轻微赞同": [
+          "harris",
+          "popper",
+          "buddha"
+        ],
+        "中立": [
+          "hume"
+        ],
+        "疑惑": [
+          "wittgenstein"
+        ]
+      }
+    },
+    {
+      "id": "p14",
+      "round": 2,
+      "thinker": "mengzi",
+      "reply_to": "p01",
+      "text": "@休谟 子谓理为情之奴，吾不尽非之。然**情非皆盲动也，恻隐、羞恶，人人同然，此即理义之所在**。口之于味，有同嗜焉；心之所同然者何也？谓理也，义也。理义之悦我心，犹刍豢之悦我口。子以情为一己之好恶，故见是与当然之间有沟；吾以情中自有善端，故沟本不深。",
+      "text_en": "@Hume You say reason is the slave of the passions, and I do not entirely disagree. But **feelings are not all blind impulses: compassion and shame are the same in everyone, and that is where reason and rightness lie.** All mouths share a taste for certain flavours; what is it that all hearts agree on? Reason and rightness. They please my heart the way fine meat pleases my palate. You take feelings to be private likes and dislikes, so you see a gap between is and ought. I hold that feeling contains sprouts of goodness, so the gap was never deep.",
+      "vernacular": "@休谟 你说理性是情感的奴隶，我不全反对。但**情感并不都是盲目冲动，同情和羞耻人人都一样，道理和道义就在这里**。人的嘴对味道有共同的喜好；人心共同认可的是什么？是理，是义。理义让我的心欢喜，就像肉食让我的嘴满足。你把情感看成个人的好恶，所以觉得『是』与『应当』之间有道沟；我认为情感里本就有善的萌芽，所以这道沟本来就不深。",
+      "vernacular_en": "",
+      "glossary": {
+        "刍豢": "grain-fed and grass-fed livestock（刍豢）：吃草的牛羊与吃谷的猪狗，泛指肉食美味；孟子以口嗜美味比喻人心喜好理义。"
+      },
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "buddha"
+        ],
+        "轻微赞同": [
+          "taniasinger",
+          "harris"
+        ],
+        "中立": [
+          "eowilson"
+        ],
+        "轻微反对": [
+          "popper"
+        ],
+        "疑惑": [
+          "hume",
+          "wittgenstein"
+        ]
+      }
+    },
+    {
+      "id": "p15",
+      "round": 2,
+      "thinker": "taniasinger",
+      "reply_to": "p14",
+      "text": "@孟子 孺子入井，我们在实验里确实看得到那一下『怵惕』。但同一批数据也显示：**受苦的人一旦属于外群体，共情反应就明显变弱**；受害者从一个变成一千个，人的关切反而变淡。四端是真的，可它天生近视。所以我不主张单靠扩充共情——那会把人烧干。练习慈悲，是把『感同身受』换成『关切并行动』，它不会随距离衰减得那么快。",
+      "text_en": "@Mencius With the child at the well, we really can catch that jolt of alarm in the lab. But the same data show that **once the sufferer belongs to an out-group, the empathic response weakens markedly**; and when one victim becomes a thousand, people's concern actually fades. The four sprouts are real, but they are born short-sighted. That's why I don't rely on simply extending empathy—it burns people out. Practising compassion swaps 'feeling with' for 'caring and acting', which doesn't fade nearly as fast with distance.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "外群体": "out-group（外群体）：社会心理学术语，指个体认为『不属于我们』的群体；人对外群体成员的痛苦往往反应更弱。"
+      },
+      "glossary_en": {
+        "out-group": "A social-psychology term for any group a person sees as 'not us'; people typically respond less strongly to the pain of out-group members."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "eowilson",
+          "buddha"
+        ],
+        "轻微赞同": [
+          "popper",
+          "harris"
+        ],
+        "中立": [
+          "hume"
+        ],
+        "轻微反对": [
+          "mengzi"
+        ]
+      }
+    },
+    {
+      "id": "p16",
+      "round": 2,
+      "thinker": "buddha",
+      "reply_to": "p10",
+      "text": "@萨姆·哈里斯 汝以福祉为道德之地，近于吾说离苦。然**乐有二种：渴爱之乐，寂静之乐。**脑中所测欢喜，多是渴爱之乐，得之愈多，求之愈急，此即坏苦。若以仪器量乐之多寡而求其最大，恐引众生更入贪网。须先辨乐之性，非但量其强。汝亦修禅观，当知此别。",
+      "text_en": "@Sam Harris You make well-being the ground of morality, which is close to my teaching on the end of suffering. But **there are two kinds of happiness: the happiness of craving and the happiness of stillness.** Most of the pleasure measured in the brain is the happiness of craving: the more you get, the harder you chase. That is the suffering of change. Measure how much pleasure there is and try to maximise it, and you may drag beings deeper into the net of greed. First tell the kinds of happiness apart; don't just measure how strong they are. You practise meditation yourself; you should know the difference.",
+      "vernacular": "@萨姆·哈里斯 你把福祉当作道德的地基，和我讲的离苦很接近。但**快乐有两种：渴爱得来的快乐，和内心寂静的快乐。**大脑里测到的欢喜，多半是渴爱之乐，得到越多，追得越急，这就是坏苦。如果用仪器量快乐有多少、再去追求最大值，恐怕会把众生更深地拉进贪欲的网里。必须先分辨快乐的性质，不能只量它的强度。你自己也修禅观，应该明白这个区别。",
+      "vernacular_en": "",
+      "glossary": {
+        "渴爱": "craving（渴爱）：梵语 tṛṣṇā，对感官享乐与存在本身的贪求，四圣谛中被视为苦的根源（集）。",
+        "坏苦": "suffering of change（坏苦）：三苦之一，指快乐本身无常，一旦变化消失便转为苦。"
+      },
+      "glossary_en": {
+        "craving": "Sanskrit tṛṣṇā: thirst for sensory pleasure and for existence itself, identified in the Four Noble Truths as the origin of suffering.",
+        "suffering of change": "One of the three kinds of suffering in Buddhism: pleasure itself is impermanent and turns into pain when it changes or fades."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "taniasinger"
+        ],
+        "轻微赞同": [
+          "mengzi",
+          "wittgenstein",
+          "popper"
+        ],
+        "中立": [
+          "eowilson"
+        ],
+        "疑惑": [
+          "harris",
+          "hume"
+        ]
+      }
+    },
+    {
+      "id": "p17",
+      "round": 3,
+      "thinker": "popper",
+      "reply_to": null,
+      "text": "我的结论：标准是人定的，人定的标准却可以被事实检验。休谟说得对，沟是真的；但沟上能架桥，桥墩就是后果。给普通人三条：**把自己的人生规则当成假设，常问一句『什么证据会让我改主意』**；有人拿一整套『科学的活法』要你全盘照办，就提高警惕；与其追求宏大的幸福蓝图，不如先消除眼前具体的痛苦——补好漏雨的屋顶，比规划一个完美的家更靠得住。",
+      "text_en": "My conclusion: standards are made by people, but man-made standards can still be tested against facts. Hume is right that the gap is real; yet you can bridge it, and the piers of that bridge are consequences. Three things for ordinary people. **Treat your own rules for living as hypotheses, and keep asking 'what evidence would change my mind?'** When someone hands you a complete 'scientific way to live' and wants you to adopt all of it, be on guard. And rather than chase a grand blueprint for happiness, first remove the concrete suffering in front of you—fixing the leaking roof is more reliable than planning the perfect home.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "hume",
+          "taniasinger"
+        ],
+        "轻微赞同": [
+          "harris",
+          "eowilson",
+          "wittgenstein"
+        ],
+        "中立": [
+          "buddha",
+          "mengzi"
+        ]
+      }
+    },
+    {
+      "id": "p18",
+      "round": 3,
+      "thinker": "taniasinger",
+      "reply_to": null,
+      "text": "我同意波普尔：科学定不了终点，但能把路况查清。我的数据里最实在的一条是：**善意靠的不是感受得更多，而是练得更稳。**建议：每天花十分钟做慈心练习，依次对自己、家人、陌生人默念祝愿，坚持几个月，大脑和行为都会有可测的变化；刷到灾难新闻心里发堵时，别硬撑着继续感同身受，换成一个具体动作——捐一笔、转一条有用的信息、问候一个人；长期照顾病人的家属，尤其要认出共情痛苦，及时喘口气不是自私。",
+      "text_en": "I agree with Popper: science can't set the destination, but it can tell you the road conditions. The most solid lesson from my data is that **kindness depends not on feeling more, but on being trained to stay steady.** My suggestions: spend ten minutes a day on loving-kindness practice, silently wishing well to yourself, then your family, then strangers; keep it up for a few months and there are measurable changes in both brain and behaviour. When disaster news leaves you choked up, don't force yourself to keep feeling along with it; turn it into one concrete act—a donation, passing on useful information, checking on someone. And if you are caring for a sick relative long-term, learn to recognise empathic distress: taking a breather is not selfish.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "共情痛苦": "empathic distress（共情痛苦）：过度感同身受引发的、指向自己的难受，常导致回避与倦怠。"
+      },
+      "glossary_en": {
+        "empathic distress": "Self-focused discomfort from over-identifying with another's suffering, which tends to cause withdrawal and burnout."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "buddha",
+          "mengzi"
+        ],
+        "轻微赞同": [
+          "popper",
+          "harris",
+          "eowilson"
+        ],
+        "中立": [
+          "wittgenstein",
+          "hume"
+        ]
+      }
+    },
+    {
+      "id": "p19",
+      "round": 3,
+      "thinker": "buddha",
+      "reply_to": null,
+      "text": "诸君所争，在实与当之间有沟否。吾观之，**沟在知之浅深：浅知者见沟，如实知者不见沟。**知火烫而仍握火，是未真知也。故吾昔告迦罗摩人：勿以传闻、勿以经典、勿以是吾师而信；自知某法引苦，则舍之；自知某法引安乐，则行之。今人可如是试：一事做毕，静坐片刻，观心是热恼抑或清凉；记之七日，自见其应当。",
+      "text_en": "You are all arguing over whether there is a gap between what is and what ought to be. As I see it, **the gap lies in how deeply you know: those who know shallowly see a gap; those who see things as they are do not.** To know fire burns and still grasp it is not yet to truly know. That is why I once told the Kalamas: do not believe because of hearsay, because of scripture, or because 'this is our teacher'; when you know for yourselves that a way of acting leads to suffering, abandon it; when you know it leads to well-being, follow it. Try this today: after finishing something, sit quietly for a moment and notice whether the mind feels feverish or cool. Keep a note for seven days, and you will see your 'ought' for yourself.",
+      "vernacular": "各位争的，是事实与应当之间有没有沟。依我看，**沟在于知道得深还是浅：知道得浅的人看见沟，如实知道的人看不见沟。**明知火烫还要握住它，说明并没真正知道。所以我从前告诉迦罗摩人：不要因为传闻、不要因为经典、不要因为『这是我的老师』就相信；自己确知某种做法招来痛苦，就舍弃它；确知某种做法带来安乐，就去做。今天就可以这样试：做完一件事，静坐片刻，看心里是燥热烦恼还是清凉；记上七天，自然看得见自己该怎么做。",
+      "vernacular_en": "",
+      "glossary": {
+        "迦罗摩人": "the Kalamas（迦罗摩人）：《羯腊摩经》中向佛陀请教该信哪位导师的部族；佛陀答以亲身检验、不盲从传闻与权威。"
+      },
+      "glossary_en": {
+        "the Kalamas": "The clan in the Kālāma Sutta who asked the Buddha which teachers to believe; he told them to test teachings in their own experience rather than defer to report or authority."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "taniasinger"
+        ],
+        "轻微赞同": [
+          "mengzi",
+          "popper",
+          "harris"
+        ],
+        "中立": [
+          "eowilson"
+        ],
+        "疑惑": [
+          "wittgenstein"
+        ],
+        "轻微反对": [
+          "hume"
+        ]
+      }
+    },
+    {
+      "id": "p20",
+      "round": 3,
+      "thinker": "eowilson",
+      "reply_to": null,
+      "text": "我收回一半：伦理不能交给生物学家独断，但也不能把生物学关在门外。全场的共识其实很清楚——**科学不替你选目的，却能揭穿你以为是选择、其实是本能的那一部分。**给普通人两条：做重要决定时，查一查自己是不是在被『部落脑』驱动——只信圈内人、对外人冷漠、为眼前小利牺牲长远；再者，多去大自然，带上孩子。人对活物的亲近是一种会萎缩、也能养大的天性，它会把你心里『该做什么』的范围，放宽到人类之外。",
+      "text_en": "I'll take back half of what I said: ethics can't be handed over to biologists to rule on, but biology can't be shut out either. The consensus here is actually clear: **science doesn't choose your goals for you, but it can expose the part of what you call choice that is really instinct.** Two things for ordinary people. When making an important decision, check whether your 'tribal brain' is driving—trusting only insiders, cold to outsiders, trading the long run for a small gain now. And get out into nature more, with your children. Our affinity for living things is an instinct that can wither or be cultivated, and it widens what you feel you ought to do beyond the human species.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "部落脑": "tribal brain（部落脑）：通俗说法，指进化在人脑中留下的群内偏爱、群外警惕与短视倾向。"
+      },
+      "glossary_en": {
+        "tribal brain": "A popular shorthand for the evolved tendencies to favour one's own group, distrust outsiders and focus on the short term."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "taniasinger"
+        ],
+        "轻微赞同": [
+          "popper",
+          "harris",
+          "mengzi"
+        ],
+        "中立": [
+          "hume",
+          "buddha"
+        ],
+        "疑惑": [
+          "wittgenstein"
+        ]
+      }
+    },
+    {
+      "id": "p21",
+      "round": 3,
+      "thinker": "mengzi",
+      "reply_to": null,
+      "text": "诸子之论，可归一言：**科学能照见四端，不能代人扩充。**譬如农夫，知禾苗之性，可以不揠苗助长；然耘之灌之，终须己力。为常人计：其一，日行一小善于身边之人，此扩充之始也；其二，不忍之心一动，当下即行，勿多思量，思量久则心冷；其三，养心莫善于寡欲，欲多则善端被蔽。",
+      "text_en": "All of your arguments come down to one sentence: **science can illuminate the four sprouts, but it cannot extend them for you.** It is like a farmer: knowing the nature of the seedlings, he will not pull on them to make them grow faster; but the weeding and watering must still be done by his own hands. For ordinary people: first, do one small kindness each day for someone near you, for that is where extending begins; second, the moment you feel you cannot bear someone's suffering, act on it at once, without deliberating too long, for long deliberation cools the heart; third, nothing nourishes the heart better than having few desires, for many desires bury the sprouts of goodness.",
+      "vernacular": "各位的说法，可以归成一句话：**科学能照见四端，却不能替人去扩充。**就像农夫，懂得禾苗的习性，就不会揠苗助长；可除草浇水，终究得靠自己动手。给普通人的建议：第一，每天为身边的人做一件小小的好事，这就是扩充的开始；第二，不忍之心一动，马上去做，别想太久，想久了心就冷了；第三，养心最好的办法是减少欲望，欲望多了，善的萌芽就被遮住了。",
+      "vernacular_en": "",
+      "glossary": {
+        "揠苗助长": "pulling seedlings to help them grow（揠苗助长）：出自《孟子·公孙丑上》，宋人嫌禾苗长得慢而往上拔，结果禾苗枯死；喻急于求成反坏事。"
+      },
+      "glossary_en": {
+        "pull on them to make them grow faster": "From the Mencius: a man from Song, impatient with his slow-growing seedlings, tugged them upward and killed them—a parable about forcing growth."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "buddha"
+        ],
+        "轻微赞同": [
+          "taniasinger",
+          "eowilson",
+          "harris"
+        ],
+        "中立": [
+          "popper",
+          "wittgenstein"
+        ],
+        "轻微反对": [
+          "hume"
+        ]
+      }
+    },
+    {
+      "id": "p22",
+      "round": 3,
+      "thinker": "wittgenstein",
+      "reply_to": null,
+      "text": "我不反对科学，我反对一种迷信：以为价值是一个还没被发现的事实。**事实帮你看清局面；看清之后，决定仍要你自己做，并且自己承担。**给普通人一条：该不该多给年迈的母亲打电话，该不该原谅一个朋友，资料查够了就放下，别等一篇论文来批准你。伦理不在你说的话里，而在你怎么活之中显示出来。对于不可说的，必须保持沉默——但可以去做。",
+      "text_en": "I am not against science; I am against a superstition—the belief that value is a fact no one has discovered yet. **Facts help you see the situation clearly; once you see it, the decision is still yours to make, and yours to answer for.** One piece of advice for ordinary people: whether to call your elderly mother more often, whether to forgive a friend—once you have gathered enough information, put it down, and don't wait for a paper to give you permission. Ethics is not in what you say; it shows itself in how you live. Whereof one cannot speak, thereof one must be silent—but one can act.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "hume"
+        ],
+        "轻微赞同": [
+          "buddha",
+          "popper",
+          "mengzi"
+        ],
+        "中立": [
+          "taniasinger"
+        ],
+        "轻微反对": [
+          "harris",
+          "eowilson"
+        ]
+      }
+    },
+    {
+      "id": "p23",
+      "round": 3,
+      "thinker": "harris",
+      "reply_to": null,
+      "text": "我承认，休谟和维特根斯坦指出的那一点我没法彻底证明：总有人能追问『为什么要在乎福祉』。但这张桌上的共识比分歧大：**没有人主张痛苦本身是好的。**佛陀提醒我分清渴爱之乐与平静之乐，这恰恰是可以研究的事实差别。给普通人两条：遇到道德两难，先问『哪个选项给相关的人带来更少不必要的痛苦』，并把答案当作可修正的判断；判断一条规矩，看它的后果，别看它多古老、多神圣——一条习俗若长年让家里某个人受苦，再传统也值得改。",
+      "text_en": "I concede that I can't fully prove the point Hume and Wittgenstein raise: someone can always ask 'why care about well-being?' But at this table the agreement is bigger than the disagreement: **no one here argues that suffering itself is good.** The Buddha reminded me to distinguish the pleasure of craving from the pleasure of peace—and that is precisely a factual difference we can study. Two suggestions for ordinary people. Facing a moral dilemma, first ask 'which option causes the people involved less needless suffering?', and treat the answer as a judgement you can revise. And judge a rule by its consequences, not by how old or sacred it is: if a custom has made someone in your family suffer for years, it is worth changing however traditional it is.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "eowilson"
+        ],
+        "轻微赞同": [
+          "popper",
+          "taniasinger",
+          "buddha"
+        ],
+        "中立": [
+          "mengzi"
+        ],
+        "轻微反对": [
+          "wittgenstein",
+          "hume"
+        ]
+      }
+    },
+    {
+      "id": "p24",
+      "round": 3,
+      "thinker": "hume",
+      "reply_to": null,
+      "text": "最后我承认孟子和萨姆说中了一半：人心确有共通的同情，所以道德并不随意。**沟依然在，但它不是悬崖，而是一道要你亲自迈过的坎。**普通人能做的是：凡听到『研究表明你应该……』，就把藏着的目标挖出来——『该少吃糖』背后是『你想健康』，这个你多半认；『数据显示你该换工作』背后是『收入最重要』，这个你未必认。认可的目标，交给科学去找最好的路；不认的，那份数据再漂亮，也只是别人的地图。",
+      "text_en": "In the end I grant that Mencius and Sam are half right: human hearts really do share a common sympathy, so morality is not arbitrary. **The gap is still there, but it isn't a cliff; it is a step you have to take yourself.** Here is what ordinary people can do. Whenever you hear 'research shows you should…', dig out the hidden goal. Behind 'you should eat less sugar' lies 'you want to be healthy'—you probably accept that. Behind 'the data say you should change jobs' lies 'income matters most'—you may not. Goals you accept, hand to science to find the best route. Goals you don't, and however handsome the data, it is only someone else's map.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "popper",
+          "wittgenstein"
+        ],
+        "轻微赞同": [
+          "mengzi",
+          "harris",
+          "taniasinger"
+        ],
+        "中立": [
+          "eowilson"
+        ],
+        "疑惑": [
+          "buddha"
+        ]
+      }
+    }
+  ],
+  "summaries": [
+    {
+      "ai": "claude",
+      "engine": "Opus 5.5 · 订阅(原生)",
+      "engine_en": "Opus 5.5 · subscription (native)",
+      "summary": "八位思想家最大的共识是：**科学定不了终点，却能大幅收窄『应当』的范围**——它能证明某条规范做不到（波普尔），查清后果，揭穿冒充选择的本能（威尔逊），分辨哪种善意可持续（辛格）。连哈里斯也承认最初那一步无法彻底证明，连休谟也承认人心的同情是共通的。分歧在那道沟有多深：休谟、维特根斯坦认为它是逻辑上的断层，必须由人自己迈过；哈里斯认为『痛苦是坏的』就像医学默认健康是好的，不必证明；佛陀与孟子则说，沟只存在于浅知之中，真正看清了苦、体会到恻隐，应当就在事实里。",
+      "summary_en": "The strongest point of agreement among the eight thinkers: **science cannot set the destination, but it can sharply narrow the range of 'oughts'**. It can show that a norm is impossible to follow (Popper), trace consequences, expose instinct posing as choice (Wilson) and tell which kinds of kindness last (Singer). Even Harris concedes the first step can't be fully proven; even Hume grants that human sympathy is shared. The disagreement is over how deep the gap runs. Hume and Wittgenstein see a logical break that each person must step across; Harris says 'suffering is bad' needs no more proof than medicine's assumption that health is good; the Buddha and Mencius say the gap exists only in shallow knowing—truly see suffering, truly feel compassion, and the ought is already in the facts.",
+      "insight": "这场争论默认『应当』是一个人对着事实独自推出来的，但日常里大多数应当是谈出来的。科学最能派上用场的地方，往往不是给出结论，而是**把『你我价值不同』的争吵，还原成『你我对事实判断不同』的争吵**。很多家庭在育儿、养老、饮食上的冲突，看似三观之争，其实双方目标一致（孩子好、老人少受罪），分歧在于对后果的预测。先把事实分歧查清，真正的价值分歧往往只剩一小块——那一小块才需要休谟说的『亲自迈过』。",
+      "insight_en": "The whole debate assumes an 'ought' is something one person deduces alone from the facts, yet most everyday oughts are negotiated. Science is often most useful not for delivering verdicts but for **turning a fight about 'our values differ' back into a fight about 'our reading of the facts differs'**. Many family clashes over parenting, elder care or diet look like clashes of values, but both sides share the goal—a thriving child, a parent who suffers less—and differ only in predicting consequences. Settle the factual disagreement first, and the genuine value disagreement usually shrinks to a small core. Only that core needs the step Hume says you must take yourself.",
+      "advice": "三件这周就能做的事。其一，用休谟的办法拆一句『研究表明你应该……』：写下它背后的目标，问自己认不认；认，就放心照着证据走。其二，和家人争执时，先问一句『我们想要的结果一样吗』，若一样，就一起去查证据，别再比谁更有道理。其三，借辛格与佛陀的提醒做个小实验：每天睡前花五分钟回想当天一件事，记下它让你心里发热还是清凉；**一周后看记录，你的『应当』会比任何论文都具体。**",
+      "advice_en": "Three things to try this week. First, use Hume's method on one 'research shows you should…': write down the goal hiding behind it and ask whether you share it; if you do, follow the evidence with confidence. Second, in a family argument, start by asking 'do we want the same outcome?' If you do, go and look at the evidence together instead of competing over who is right. Third, borrow from Singer and the Buddha for a small experiment: each night spend five minutes recalling one thing you did that day and note whether it left you feeling heated or calm. **Look back after a week, and your 'ought' will be more concrete than any paper could make it.**"
+    },
+    {
+      "ai": "gpt",
+      "engine": "openai · gpt-5.6-sol · high(真实API)",
+      "engine_en": "openai · gpt-5.6-sol · high (live API)",
+      "summary": "科学最可靠的角色，是查明因果、可行性、代价与心理偏差，并让规范接受后果检验；桌上众人也都反对把“研究表明”直接当成道德命令。**共同可取的结论是：科学不能独占目的，却能大幅提高我们实现目的、修正错误的能力。**真正的分歧不在科学有无用，而在最初的价值承诺从何而来：它是同情与选择、生活形式中的无条件要求，还是苦与福祉本身可被如实认识的性质？实践上，各方都容许价值先行、证据纠错，只是对这座桥的哲学地基没有同一种解释。",
+      "insight": "还要把“什么结果最好”与“谁有权替谁决定”分开。即使研究能高度确定某项政策提升平均福祉，也不能自动回答少数人是否应承担代价、是否获得同意、权利能否被多数收益抵消。**科学可以估算后果，却不能凭估算自行生成正当的决策权限。**这不是贬低证据，而是补上伦理的程序维度：分配、代表、申诉与可逆性同样决定一项行动是否可接受。面对所谓“最优方案”，不只要问总收益，还要问损失落在谁身上、当事人能否发声、判断错了能否撤回。",
+      "advice": "今天就做一次“应当审计”。一，挑一个正在纠结的决定，写成四栏：我重视的目标、支持手段的证据、可能受损的人、什么新证据会让我改判；若目标其实是别人塞给你的，先别行动。二，本周遇到“研究证明你该……”时，补问绝对效果、适用人群与替代方案，不只看平均值。三，对影响他人的选择采用小步试验：先征求当事人意见，设一周或一月的复盘点，并保留退出办法。**把价值说清、把事实查实、把决定做得可修正，是跨过“是—应当”最稳妥的日常方法。**",
+      "summary_en": "Science is most dependable when it identifies causes, feasibility, costs, and cognitive biases, then tests whether a rule produces the consequences its advocates intended. The participants also resist turning “research shows” into a moral command without exposing its assumptions. **The shared practical conclusion is that science cannot monopolize our ends, but it can greatly improve how we pursue them and correct our mistakes.** The real disagreement concerns the source of the first value commitment. Is it a sentiment or decision, an unconditional demand expressed in a form of life, or something directly disclosed in suffering, flourishing, and cultivated human nature? Humean views preserve a logical gap; other positions see experience or human nature as already pointing in a normative direction. In practice, the camps overlap more than their foundations suggest: both can begin with values, investigate consequences, and revise action. What remains unsettled is whether that bridge rests on commitment or on a truth that sufficiently clear experience can reveal.",
+      "insight_en": "A further distinction is needed between identifying the best outcome and deciding who has authority to impose it. Even excellent evidence that a policy raises average well-being does not settle whether a minority must bear its costs, whether consent is required, or whether basic rights may be traded for aggregate gains. **Science can estimate consequences, but estimates do not by themselves create legitimate decision-making authority.** This does not weaken evidence; it adds the procedural dimension of ethics. Distribution, representation, opportunities to appeal, and reversibility can determine whether an otherwise effective intervention is acceptable. For ordinary decisions, an “optimal” answer should therefore trigger more than a question about total benefit. Ask who absorbs the losses, whether affected people had a meaningful voice, and what happens if the forecast proves wrong. This keeps ethics tied to reality without reducing it to a welfare dashboard, while guarding against benevolent technocracy: using accurate knowledge of people as a substitute for making decisions with them.",
+      "advice_en": "Try an “ought audit” today. First, choose one live decision and make four columns: the goal you actually value, the evidence linking the proposed action to that goal, the people who may bear costs, and the evidence that would change your mind. If the goal turns out to have been inherited from someone else, pause before acting. Second, whenever you hear that a study proves what you should do, ask for the absolute effect size, the population studied, the distribution of benefits and harms, and realistic alternatives—not merely the average result. Third, when a choice affects others, use a reversible pilot: seek their views, try the smallest safe step, schedule a review in a week or a month, and preserve an exit. **Clarify the value, verify the facts, and keep the decision revisable: that is the safest everyday way to cross from “is” to “ought.”**"
+    },
+    {
+      "ai": "gemini",
+      "engine": "google · gemini-4-argon · high(真实API)",
+      "engine_en": "google · gemini-4-argon · high (live API)",
+      "summary": "无论站在休谟鸿沟的哪一侧，桌上的思想家都承认两件事：道德并非任意的主观涂鸦，因为厌恶痛苦与恻隐之心是人类共通的底色；同时，**科学是道德不可或缺的“校准器”——它能揭露我们进化出的部落偏见与共情盲区，并用事实检验一项选择究竟是在消除苦难还是制造苦难。**真正的分歧在于跨越鸿沟的“最后一厘米”：哈里斯与佛陀认为，对苦乐机制与意识事实的透彻认知本身就能直接导出“应当”；而休谟、波普尔与维特根斯坦则坚持，**地图画得再精确也不等于替你迈出了脚步，当自由与福祉冲突、个人与群体无法两全时，最终的价值排序仍需人自己拍板并承担责任。**",
+      "insight": "在算法与大数据时代，休谟的“是与应当之沟”每天都在被悄悄填平——不是被哲学家，而是被技术指标。当现代社会试图用科学最大化“福祉”时，必然要先把它简化为可测量的代理指标：医院分配资源用“质量调整生命年”，平台测算满意用“停留时长”，职场评估价值用“绩效分”。正如佛陀区分“渴爱之乐”与“寂静之乐”，多巴胺驱动的点击率测得出渴望，却测不出安宁。**今天普通人面临的最大风险，不是科学给不出“应当”，而是无数隐藏的价值排序被包装成客观数据，替我们做好了选择。**看清每一个科学指标背后省略了什么，才是现代人守住道德自主权的关键。",
+      "advice": "结合全场智慧，这周就可以上手三件事：第一，用休谟的方法做“目标拆解”——下次看到“研究表明你应该……”或面对健康、理财评分时，先问一句：“它默认把什么排在第一？这符合我的排序吗？”；第二，采纳辛格与孟子的建议，**当面对灾难新闻或久病家人感到情绪透支时，别再逼自己“感同身受”，立刻换成一个两分钟能落地的具体动作**（如小额捐款、倒杯热茶），用行动代替内耗；第三，试行佛陀与波普尔的“七日实验”：做完一件常让你纠结的事（如熬夜刷手机），静坐一分钟观察内心是焦躁还是安宁，连记七天，用亲身后果来校准自己的生活规则。",
+      "summary_en": "Across Hume’s divide, everyone at the table agrees on two things: morality is not arbitrary graffiti, because the aversion to suffering and the spark of compassion are universal human baselines; at the same time, **science is an indispensable moral \"calibrator\"—it exposes our evolutionary blind spots like tribalism and empathy burnout, and tests whether our choices actually reduce suffering in the real world.** The real clash lies in the final step across the gap. Harris and the Buddha argue that a clear-eyed grasp of the mechanics of suffering and consciousness directly yields an \"ought.\" Hume, Popper, and Wittgenstein counter that **no matter how precise the factual map is, it cannot take the step for you; when freedom clashes with well-being, or the one with the many, the final weighting of values remains a personal decision and responsibility.**",
+      "insight_en": "In the age of algorithms and big data, Hume’s \"is-ought\" gap is quietly paved over every day—not by philosophers, but by technical metrics. Whenever modern society uses science to maximize \"well-being,\" it must first reduce it to measurable proxies: hospitals allocate care using Quality-Adjusted Life Years, platforms gauge satisfaction via screen time, and workplaces measure worth through KPIs. Just as the Buddha distinguished \"craving pleasure\" from \"tranquil pleasure,\" dopamine-driven click rates measure compulsion, not peace. **Today, the greatest risk for ordinary people is not that science fails to tell us what we ought to do, but that hidden value rankings are packaged as objective data to make choices on our behalf.** Seeing what a scientific metric leaves out is the modern key to moral autonomy.",
+      "advice_en": "Drawing on the table's wisdom, here are three things you can do this week: First, use Hume’s method to run a \"goal audit\"—the next time you see \"studies show you should...\" or look at a health or career score, ask: \"What does this metric assume is the top priority, and do I agree?\" Second, take Singer and Mencius’s advice: **when distressing news or caregiving leaves you emotionally drained, stop forcing yourself to \"feel their pain\" and switch immediately to one small, concrete action** (a micro-donation, making a cup of tea) to replace burnout with agency. Third, run the Buddha and Popper’s \"seven-day test\": after a habit you often regret (like doomscrolling late at night), sit quietly for one minute and note whether your mind feels agitated or peaceful; log it for a week to test your life rules against lived consequences."
+    }
+  ],
+  "hooks": [
+    {
+      "from": "hume",
+      "text": "**拆开『研究表明你应该』**：日常最常见的科学式建议，各自藏着什么目标？怎么一眼看出哪些目标你其实不认？",
+      "text_en": "**Unpacking 'research says you should'**: What goal hides behind each everyday piece of science-backed advice, and how can you spot at a glance the ones you don't actually share?",
+      "answer": {
+        "lead": "休谟的办法：**每一句『科学说你应该』都是『如果你想要 X，就该做 Y』的省略式**。把 X 补出来，再问自己认不认。",
+        "table": {
+          "head": [
+            "常听到的说法",
+            "藏着的目标",
+            "自测：你认吗？"
+          ],
+          "rows": [
+            [
+              "研究表明每天该走八千步",
+              "更长寿、少慢病",
+              "多半认；那就照证据调到适合自己的量"
+            ],
+            [
+              "数据显示该跳槽涨薪",
+              "收入最重要",
+              "未必：若更看重稳定或时间，这份数据不适用"
+            ],
+            [
+              "专家建议孩子早学编程",
+              "孩子未来好就业",
+              "要问：你更想要的是就业、兴趣还是童年？"
+            ],
+            [
+              "研究证明冥想能提高效率",
+              "产出更多",
+              "若你冥想是为安宁，用效率衡量反而跑偏"
+            ],
+            [
+              "统计说结婚的人更幸福",
+              "按平均人的幸福来活",
+              "平均值不是你；先看因果还是相关"
+            ]
+          ]
+        },
+        "tail": "认可目标，就**把手段交给证据**；不认可，**再漂亮的数据也只是别人的地图**；拿不准，先补齐因果还是相关这一问。"
+      },
+      "answer_en": {
+        "lead": "Hume's method: **every 'science says you should' is shorthand for 'if you want X, do Y.'** Spell out the X, then ask whether you share it.",
+        "table": {
+          "head": [
+            "What you often hear",
+            "The hidden goal",
+            "Self-check: do you share it?"
+          ],
+          "rows": [
+            [
+              "Research says walk 8,000 steps a day",
+              "Live longer, fewer chronic illnesses",
+              "Probably; then follow the evidence and adjust the dose to suit you"
+            ],
+            [
+              "The data say job-hopping raises pay",
+              "Income matters most",
+              "Not necessarily: if you value stability or time more, the data don't apply"
+            ],
+            [
+              "Experts say kids should learn coding early",
+              "Kids' future employability",
+              "Ask yourself: do you want employability, a passion, or a childhood?"
+            ],
+            [
+              "Studies prove meditation boosts productivity",
+              "Produce more",
+              "If you meditate for peace, judging it by output misses the point"
+            ],
+            [
+              "Statistics say married people are happier",
+              "Living by the average person's happiness",
+              "You are not the average; check whether it's causation or correlation"
+            ]
+          ]
+        },
+        "tail": "If you share the goal, **let the evidence choose the means**; if you don't, **however handsome the data, it is someone else's map**; if unsure, first settle the causation-or-correlation question."
+      }
+    },
+    {
+      "from": "popper",
+      "text": "**『循证生活』何时变成新教条**：健康、育儿、效率领域的循证指南，什么时候在帮人，什么时候成了压人的标准答案？",
+      "text_en": "**When does 'evidence-based living' become a new dogma?** In health, parenting and productivity, when do evidence-based guidelines help people, and when do they become a standard answer that weighs on them?"
+    },
+    {
+      "from": "eowilson",
+      "text": "**为没出生的人和别的物种着想**：本能只照顾眼前的部落，那我们对几代以后的人、对正在消失的物种的责任，从哪里来？",
+      "text_en": "**Caring for the unborn and for other species**: If instinct only looks after the tribe in front of us, where does our responsibility to people generations from now, and to vanishing species, come from?"
+    },
+    {
+      "from": "gemini",
+      "text": "**指标替我们做了选择**：医院用质量调整生命年、平台用停留时长、公司用绩效分——当福祉被换成代理指标，谁的价值排序被悄悄写了进去？",
+      "text_en": "**When metrics choose for us**: Hospitals use quality-adjusted life years, platforms use time on screen, companies use performance scores. When well-being is swapped for a proxy metric, whose ranking of values gets quietly written in?"
+    },
+    {
+      "from": "gpt",
+      "text": "**最优方案，谁有权拍板**：就算证据证明某个政策平均福祉最高，损失落在少数人身上时，要不要他们同意？错了能不能撤回？",
+      "text_en": "**Who gets to sign off on the optimal plan?** Even if evidence shows a policy maximises average well-being, do the few who bear its costs have to consent? And can it be undone if the forecast is wrong?"
+    },
+    {
+      "from": "claude",
+      "text": "**先吵事实，再吵价值**：家里为育儿、养老争执时，有多少其实是对后果的预测不同，而不是三观不同？怎样先把事实对齐？",
+      "text_en": "**Argue facts first, values second**: When families clash over parenting or elder care, how much of it is really different predictions about consequences rather than different values? How do you line up the facts first?"
+    }
+  ]
+}

@@ -1,11 +1,12 @@
 #!/usr/bin/env node
 // 三方 AI 收尾 · 真实 API 升级
-// 把一场辩论里 GPT / Gemini 的总结，从「Opus 扮演」升级为各自本尊的真实 API 输出。
-// Claude 的总结保持引擎(Opus 订阅)原生不变。
+// 把一场辩论里 GPT / Gemini（以及非 Claude 引擎生成场次中的 Claude）的总结，
+// 从降级扮演升级为各自本尊的真实 API 输出。
+// 若辩论本身由 Claude 原生生成（claude 栏非降级），默认跳过 Anthropic 调用。
 //
 // 用法:
 //   node summarize-external.mjs debates/happiness.json
-//   (从 .env 或环境变量读 OPENAI_API_KEY / GEMINI_API_KEY；缺哪个就跳过哪个)
+//   (从 .env 或环境变量读 OPENAI_API_KEY / GEMINI_API_KEY / ANTHROPIC_API_KEY；缺哪个就跳过哪个)
 //
 // 设计:辩论主体零 API，只有这一步对 GPT、Gemini 各发 1 次调用，
 //       输入≈transcript(几千 token)+输出几百 token，一场几分钱。
@@ -33,8 +34,11 @@ if (existsSync(".env")) {
   }
 }
 
-const path = process.argv[2];
-if (!path) { console.error("用法: node summarize-external.mjs <debates/xxx.json>"); process.exit(1); }
+const args = process.argv.slice(2);
+const onlyArg = args.find((a) => a.startsWith("--only="));
+const onlySet = onlyArg ? new Set(onlyArg.slice(7).split(",").map((s) => s.trim()).filter(Boolean)) : null;
+const path = args.find((a) => !a.startsWith("--"));
+if (!path) { console.error("用法: node summarize-external.mjs <debates/xxx.json> [--only=gpt,gemini,claude]"); process.exit(1); }
 
 const debate = JSON.parse(readFileSync(path, "utf8"));
 const roster = JSON.parse(readFileSync("thinkers.json", "utf8"));
@@ -45,7 +49,7 @@ const transcript = debate.posts
   .map((p) => `[第${p.round}轮] ${nameOf[p.thinker] || p.thinker}：${p.text}`)
   .join("\n");
 
-const basePrompt = (who, lens) => `下面是一场关于「${debate.question}」的思想家圆桌辩论实录。这些发言都由 Claude 生成，你是另一个模型（${who}），视角自然不同——请如实补上你这一路的东西；该认同的共识照说，不必预设这场「有盲点」要去挑刺。${lens ? `你尤其擅长：${lens}。` : ""}
+const basePrompt = (who, lens) => `下面是一场关于「${debate.question}」的思想家圆桌辩论实录。你是独立收尾模型（${who}），视角自然不同——请如实补上你这一路的东西；该认同的共识照说，不必预设这场「有盲点」要去挑刺。${lens ? `你尤其擅长：${lens}。` : ""}
 
 ${transcript}
 
@@ -116,6 +120,44 @@ async function callGemini() {
   return { ...obj, engine: `${tail}(真实API)`, engine_en: `${tail} (live API)` };
 }
 
+async function callAnthropic() {
+  const existing = debate.summaries.find((s) => s.ai === "claude");
+  const isFallback = !existing || /降级|fallback/i.test(existing.engine || "");
+  if (!isFallback && process.env.FORCE_CLAUDE !== "1") {
+    console.log("· 跳过 Claude：本场已含原生 Claude 总结（如需覆盖请设 FORCE_CLAUDE=1）");
+    return null;
+  }
+  const key = process.env.ANTHROPIC_API_KEY;
+  if (!key) { console.log("· 跳过 Claude：未配 ANTHROPIC_API_KEY"); return null; }
+  // 默认用 Anthropic 当前旗舰 Claude Opus 5.5 + adaptive thinking / high effort。
+  // 想换档改 ANTHROPIC_MODEL= 或 ANTHROPIC_EFFORT=low|medium|high（留空则不开 thinking）。
+  const model = process.env.ANTHROPIC_MODEL || "claude-opus-5-5";
+  const effort = process.env.ANTHROPIC_EFFORT === undefined ? "high" : process.env.ANTHROPIC_EFFORT;
+  const body = {
+    model,
+    max_tokens: 16000,
+    messages: [{ role: "user", content: basePrompt("Claude，Anthropic 的 AI", "结构拆解、概念辨析与审慎反思") }],
+  };
+  if (effort) {
+    body.thinking = { type: "adaptive" };
+    body.output_config = { effort };
+  }
+  const r = await fetch("https://api.anthropic.com/v1/messages", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      "x-api-key": key,
+      "anthropic-version": "2023-06-01",
+    },
+    body: JSON.stringify(body),
+  });
+  if (!r.ok) throw new Error("Anthropic HTTP " + r.status + " " + (await r.text()).slice(0, 200));
+  const data = await r.json();
+  const obj = extractJSON(data.content.filter((b) => b.type === "text" && b.text).map((b) => b.text).join(""));
+  const tail = `anthropic · ${model}${effort ? " · " + effort : ""}`;
+  return { ...obj, engine: `${tail}(真实API)`, engine_en: `${tail} (live API)` };
+}
+
 function replaceSummary(ai, payload) {
   const i = debate.summaries.findIndex((s) => s.ai === ai);
   const prev = i === -1 ? {} : debate.summaries[i];
@@ -134,13 +176,16 @@ function replaceSummary(ai, payload) {
 
 // 只记「key 配了、调用却失败」的那些；没配 key 的走 return null，不算失败
 const failed = [];
-const [gpt, gemini] = await Promise.all([
-  callOpenAI().catch((e) => { console.error("× GPT 失败：" + e.message); failed.push("gpt"); return null; }),
-  callGemini().catch((e) => { console.error("× Gemini 失败：" + e.message); failed.push("gemini"); return null; }),
+const want = (ai) => !onlySet || onlySet.has(ai);
+const [gpt, gemini, claude] = await Promise.all([
+  want("gpt") ? callOpenAI().catch((e) => { console.error("× GPT 失败：" + e.message); failed.push("gpt"); return null; }) : null,
+  want("gemini") ? callGemini().catch((e) => { console.error("× Gemini 失败：" + e.message); failed.push("gemini"); return null; }) : null,
+  want("claude") ? callAnthropic().catch((e) => { console.error("× Claude 失败：" + e.message); failed.push("claude"); return null; }) : null,
 ]);
 
 if (gpt) replaceSummary("gpt", gpt);
 if (gemini) replaceSummary("gemini", gemini);
+if (claude) replaceSummary("claude", claude);
 
 // key 配了却调用失败时，routine 预写的占位标签仍写着「未配 KEY」——那是假话，
 // 会让页面长期挂着一个把人引向错误方向的说明。如实改成「API 不可达」。
@@ -148,15 +193,15 @@ let relabelled = false;
 for (const ai of failed) {
   const s = debate.summaries.find((x) => x.ai === ai);
   if (!s || !/降级/.test(s.engine || "")) continue;
-  s.engine = "降级:Opus 扮演(API 不可达)";
-  s.engine_en = "fallback: Opus role-play (API unreachable)";
+  s.engine = s.engine.replace(/\(未配[^)]*KEY\)/i, "(API 不可达)");
+  s.engine_en = (s.engine_en || "").replace(/\(no [^)]*key\)/i, "(API unreachable)");
   relabelled = true;
   console.error(`  ↳ 已把 ${ai} 的 engine 标注改为「API 不可达」——key 是配了的，别照「未配 KEY」排查`);
 }
 
-if (gpt || gemini || relabelled) {
+if (gpt || gemini || claude || relabelled) {
   writeFileSync(path, JSON.stringify(debate, null, 2) + "\n");
   console.log("已写回 " + path);
 } else {
-  console.log("没有可用的 key，未改动（页面继续显示 Opus 扮演的降级版）。");
+  console.log("没有可用的 key，未改动（页面继续显示降级扮演版）。");
 }

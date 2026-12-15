@@ -254,6 +254,12 @@
 - [ ] 情绪都要被『看见』和说清吗？  <!--name-every-feeling-->
 - [x] 三观不合，还能做朋友吗？ — 2026-12-15  <!--friends-across-values-->
 - [ ] 未来，原则上能被预测吗？  <!--can-the-future-be-predicted-->
+- [ ] 羞耻感是该治的伤，还是护底线的刹车？  <!--shame-wound-or-brake-->
+- [ ] 竞业限制：护公司投入，还是护人才自由？  <!--noncompete-talent-freedom-->
+- [ ] 艺术家私德败坏，还该欣赏他的作品吗？  <!--art-vs-immoral-artist-->
+- [ ] 遇到不公的法律，该遵守还是违抗？  <!--obey-or-defy-unjust-law-->
+- [ ] 超级巨头该拆分，还是规模在造福普通人？  <!--break-up-monopolies-->
+- [ ] 没有宗教的社会，还需要神圣感吗？  <!--sacred-without-religion-->
 
 ---
 

@@ -1,0 +1,848 @@
+{
+  "id": "wishes-of-the-dead",
+  "question": "逝者的遗愿，活人一定要照办吗？",
+  "question_en": "Must the living carry out the wishes of the dead?",
+  "sub": "卡夫卡要好友烧掉手稿，好友没烧，世界才有了《审判》。",
+  "sub_en": "Kafka asked his friend to burn his manuscripts. The friend refused, and the world got The Trial.",
+  "date": "2026-12-16",
+  "participants": [
+    "epicurus",
+    "mozi",
+    "kant",
+    "maimonides",
+    "oconnor",
+    "benjamin",
+    "huineng"
+  ],
+  "casting": [
+    {
+      "id": "epicurus",
+      "reason": "以『死亡与我们无关』立论：死者不再有感觉，遗愿的分量全落在活人身上，照办与否只看对生者是否有益。",
+      "reason_en": "Arguing from 'death is nothing to us': the dead feel nothing, so the whole weight of a last wish falls on the living, and whether to follow it depends only on whether it does them good."
+    },
+    {
+      "id": "mozi",
+      "reason": "以『节葬』与『利』为尺，主张遗命利民则从、害民则不从，并追问遗命背后是谁在得利。",
+      "reason_en": "Using moderation in funerals and benefit as his yardstick, he follows a last wish if it helps the living and rejects it if it harms them, and asks who really gains from it."
+    },
+    {
+      "id": "kant",
+      "reason": "他把对临终者的承诺立到最硬：诺言不随死亡失效，死者对自己的名誉仍有权利。",
+      "reason_en": "He gives the deathbed promise its hardest form: a promise does not lapse at death, and the dead retain a right to their good name."
+    },
+    {
+      "id": "maimonides",
+      "reason": "以犹太律法『遵行死者之言是诫命』为据，同时给遗愿划出边界与解释规则。",
+      "reason_en": "Drawing on the Jewish legal principle that carrying out the words of the dead is a commandment, while setting limits on last wishes and rules for interpreting them."
+    },
+    {
+      "id": "oconnor",
+      "reason": "哀伤神经科学家，从大脑如何处理丧亲出发，区分维系联结的照办与困住生者的执念。",
+      "reason_en": "A neuroscientist of grief who, starting from how the brain processes loss, separates honouring a wish to keep a bond from a fixation that traps the living."
+    },
+    {
+      "id": "benjamin",
+      "reason": "以卡夫卡手稿为例，追问遗愿的字面与心意之别，以及作品与历史对后人的托付。",
+      "reason_en": "Taking Kafka's manuscripts as his case, he probes the gap between the letter and the heart of a last wish, and what works and history entrust to those who come after."
+    },
+    {
+      "id": "huineng",
+      "reason": "以自己『莫作世情悲泣』的临终嘱咐与筏喻立论：遗命是工具，照办与否在心不在事。",
+      "reason_en": "Speaking from his own deathbed instruction not to mourn as the world does, and the parable of the raft: a last wish is a tool, and what matters is the heart, not the deed."
+    }
+  ],
+  "posts": [
+    {
+      "id": "p01",
+      "round": 1,
+      "thinker": "epicurus",
+      "reply_to": null,
+      "text": "我早说过：死亡与我们无关。我在时死亡不在，死亡来时我已不在。**一个不再有感觉的人，既不会因遗愿被违背而受苦，也不会因被照办而欣慰。**所以遗愿的分量，全在活人身上。说来好笑，我自己也立过遗嘱：把花园留给朋友，嘱咐每年聚餐纪念。可那是为了让活着的朋友有个聚处，不是怕我在地下不安。照不照办，只问一句：对活人好不好。",
+      "text_en": "I said it long ago: death is nothing to us. When I am, death is not; when death comes, I am not. **A person who no longer feels anything neither suffers when a wish is ignored nor rejoices when it is honoured.** So the whole weight of a last wish rests on the living. Funnily enough, I made a will myself: I left the Garden to my friends and asked them to gather for a meal every year in my memory. But that was so the living would have a place to meet, not because I feared lying restless underground. Whether to carry out a wish comes down to one question: is it good for the living?",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "死亡与我们无关": "death is nothing to us（死亡与我们无关）：伊壁鸠鲁《致美诺寇信》的核心论证——善恶都在感觉之中，死亡是感觉的终止，因此对死者既非善也非恶。"
+      },
+      "glossary_en": {
+        "death is nothing to us": "The core argument of Epicurus's Letter to Menoeceus: good and bad lie in sensation, death is the end of sensation, so death is neither good nor bad for the one who has died."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "mozi"
+        ],
+        "轻微赞同": [
+          "oconnor"
+        ],
+        "轻微反对": [
+          "maimonides",
+          "huineng"
+        ],
+        "强烈反对": [
+          "kant"
+        ],
+        "疑惑": [
+          "benjamin"
+        ]
+      }
+    },
+    {
+      "id": "p02",
+      "round": 1,
+      "thinker": "mozi",
+      "reply_to": null,
+      "text": "古者圣王制为葬埋之法，曰：棺三寸，足以朽体；衣衾三领，足以覆恶。今王公大人厚葬久丧，细计之，**多埋赋财，久禁从事，是以死者夺生者之食也。**遗命亦然：利于天下者，从之；害于生民者，虽父命，不从。吾非薄其亲也，以利为度耳。",
+      "text_en": "The sage kings of old laid down rules for burial: a coffin three inches thick is enough for the body to decay; three layers of shroud are enough to cover what is unsightly. Today lords and grandees practise lavish burial and prolonged mourning. Count the cost: **wealth buried in the ground, years of work forbidden—this is the dead taking bread from the living.** Last wishes are no different. If a wish benefits the world, follow it; if it harms the living, do not, even if your father gave it. I am not being cold to my kin. Benefit is simply my yardstick.",
+      "vernacular": "古代圣王定下丧葬的规矩：棺木三寸厚，够遗体在里面朽烂；衣被三件，够遮住遗体。如今的王公贵人厚葬、守丧多年，仔细算算，**埋进地里的是大笔财富，耽误的是多年正事，这等于让死人抢活人的饭吃。**遗愿也一样：对天下有利的，照办；损害活人的，即使是父亲的遗命，也不照办。我不是对亲人刻薄，只是拿『利』当尺子。",
+      "vernacular_en": "",
+      "glossary": {
+        "厚葬久丧": "lavish burial and prolonged mourning（厚葬久丧）：儒家所重的丧礼规格，墨子在《节葬》篇中抨击它耗尽家财、让人多年荒废生产。",
+        "利": "benefit（利）：墨家衡量一切的标准，指对天下百姓的实际好处，而非一己私利。"
+      },
+      "glossary_en": {
+        "lavish burial and prolonged mourning": "The Confucian funeral standard that Mozi attacks in his chapter 'Moderation in Funerals' for draining family wealth and keeping people from productive work for years.",
+        "benefit": "The Mohist yardstick for everything: concrete good for the people of the world, not private gain."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "epicurus"
+        ],
+        "轻微赞同": [
+          "oconnor"
+        ],
+        "中立": [
+          "benjamin"
+        ],
+        "轻微反对": [
+          "huineng"
+        ],
+        "强烈反对": [
+          "kant",
+          "maimonides"
+        ]
+      }
+    },
+    {
+      "id": "p03",
+      "round": 1,
+      "thinker": "kant",
+      "reply_to": null,
+      "text": "对临终者许下的诺言，不因他闭眼而失效。**你若可以在他死后撕毁诺言，『向临终者许诺』这件事本身就成了谎言**——把它设想成普遍法则，安慰便不复存在。我在《道德形而上学》里还说过：死者对自己的好名声仍有权利，诽谤一个死人，冒犯的是他作为人格的尊严，哪怕他已感觉不到。遗愿不是一张财产清单，而是一个理性存在者最后一次行使意志。",
+      "text_en": "A promise made to the dying does not expire when they close their eyes. **If you may tear up the promise once they are dead, then promising the dying becomes a lie in itself**—imagine it as a universal law and the comfort it offered vanishes. In the Metaphysics of Morals I also argued that the dead keep a right to their good name: slandering a dead man violates his dignity as a person, even though he can no longer feel it. A last wish is not an inventory of property; it is a rational being's final exercise of will.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "普遍法则": "universal law（普遍法则）：康德绝对命令的第一表述——只按你同时愿意它成为普遍法则的那条准则去行动。"
+      },
+      "glossary_en": {
+        "universal law": "The first formulation of Kant's categorical imperative: act only on a maxim that you could at the same time will to become a universal law."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "maimonides"
+        ],
+        "轻微赞同": [
+          "huineng"
+        ],
+        "轻微反对": [
+          "benjamin",
+          "oconnor"
+        ],
+        "强烈反对": [
+          "epicurus",
+          "mozi"
+        ]
+      }
+    },
+    {
+      "id": "p04",
+      "round": 1,
+      "thinker": "maimonides",
+      "reply_to": null,
+      "text": "《塔木德》有一句话：遵行死者之言，是一条诫命。**这不是迷信亡魂会来讨债，而是因为一个不尊重临终之言的社会，没有人能安心地死。**我在《律法再述》里整理过临终者口头分配财物的规则：即便没有文书，他的话也与写成并交付的契约同效。但诫命有边界：遗言若要你违背律法、伤害他人，就不必遵行。尊重死者，是为了让活人彼此信得过。",
+      "text_en": "The Talmud says: it is a mitzvah to carry out the words of the dead. **This is not superstition about ghosts collecting debts; it is because in a society that ignores deathbed words, no one can die in peace.** In the Mishneh Torah I set out the rules for a dying man who divides his property by word of mouth: even without a document, his words count as if written and handed over. But the commandment has limits: if a last wish asks you to break the law or harm others, you need not obey it. We honour the dead so that the living can trust one another.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "诫命": "mitzvah（诫命）：犹太律法中的一条宗教与道德义务。",
+        "律法再述": "Mishneh Torah（律法再述）：迈蒙尼德编纂的十四卷犹太律法法典，把散见于《塔木德》的裁决系统整理成条文。"
+      },
+      "glossary_en": {
+        "mitzvah": "A commandment in Jewish law: a religious and moral obligation.",
+        "Mishneh Torah": "Maimonides's fourteen-volume code of Jewish law, which organizes rulings scattered across the Talmud into systematic statutes."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "kant"
+        ],
+        "轻微赞同": [
+          "oconnor",
+          "mozi"
+        ],
+        "中立": [
+          "huineng"
+        ],
+        "轻微反对": [
+          "epicurus"
+        ],
+        "疑惑": [
+          "benjamin"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "round": 1,
+      "thinker": "oconnor",
+      "reply_to": null,
+      "text": "我研究哀伤中的大脑。**大脑花了几十年把一个人编码成『永远在那儿』，一条死讯改不了这张地图**——所以失去亲人的人会不由自主地想『他会希望我怎么做』。照办遗愿常常是维系纽带的方式，心理学叫持续联结，多数时候是健康的。但我们在长期哀伤障碍患者身上看到，逝者的照片会激活大脑的奖赏系统，像在渴求重逢。遗愿若成了碰不得的神龛，那就不是纪念，是卡住了。",
+      "text_en": "I study the grieving brain. **For decades the brain has encoded a person as 'always there,' and a single death notice cannot redraw that map**—which is why the bereaved can't help asking, 'What would he want me to do?' Carrying out a wish is often a way of keeping the bond; psychologists call it continuing bonds, and most of the time it is healthy. But in people with prolonged grief disorder we have seen photos of the deceased activate the brain's reward system, as if craving a reunion. When a last wish becomes a shrine no one dares touch, that is not remembrance. It is being stuck.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "持续联结": "continuing bonds（持续联结）：哀伤心理学概念，指生者以纪念、对话、继承遗志等方式，与逝者保持一种转化后的关系，而非一刀两断。",
+        "长期哀伤障碍": "prolonged grief disorder（长期哀伤障碍）：丧亲一年以上仍强烈思念、难以接受死亡、生活严重受损的状态，已列入 DSM-5-TR 与 ICD-11。"
+      },
+      "glossary_en": {
+        "continuing bonds": "A concept in grief psychology: the bereaved keep a transformed relationship with the dead through remembrance, inner dialogue or carrying on their legacy, rather than cutting the tie.",
+        "prolonged grief disorder": "Intense yearning, difficulty accepting the death and serious impairment persisting a year or more after a loss; recognized in DSM-5-TR and ICD-11."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "huineng"
+        ],
+        "轻微赞同": [
+          "epicurus",
+          "benjamin"
+        ],
+        "中立": [
+          "maimonides",
+          "mozi"
+        ],
+        "疑惑": [
+          "kant"
+        ]
+      }
+    },
+    {
+      "id": "p06",
+      "round": 1,
+      "thinker": "benjamin",
+      "reply_to": null,
+      "text": "卡夫卡两次留话给布罗德：日记、手稿、信件，『一律烧掉，不要读』。布罗德没烧，我们才读到《审判》《城堡》。**可卡夫卡偏偏把手稿托付给那个早就说过『我绝不会烧』的人**——遗愿的字面与心意，未必是一回事。我在论历史的文字里写过：过去的世代与我们之间有一份秘密约定，我们是被期待着来到世上的。死者真正托付的，不总是他写下的那句，而是他没能实现的希望。",
+      "text_en": "Kafka twice left word for Brod: diaries, manuscripts, letters—'burn them all, unread.' Brod did not, and that is why we can read The Trial and The Castle. **Yet Kafka entrusted his papers to the very man who had already told him, 'I will never burn them'**—the letter of a last wish and its heart are not always the same thing. In my theses on history I wrote of a secret agreement between past generations and ours: we were expected on earth. What the dead truly entrust to us is not always the sentence they wrote, but the hopes they never fulfilled.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "秘密约定": "secret agreement（秘密约定）：本雅明《论历史的概念》第二条——过去的世代与我们之间有一份秘密约定，我们被赋予了『微弱的弥赛亚力量』，去兑现死者未竟的期待。"
+      },
+      "glossary_en": {
+        "secret agreement": "From Thesis II of Benjamin's 'On the Concept of History': past generations and ours share a secret agreement, and we have been endowed with a 'weak messianic power' to redeem the unfulfilled hopes of the dead."
+      },
+      "reactions": {
+        "轻微赞同": [
+          "oconnor",
+          "huineng"
+        ],
+        "中立": [
+          "epicurus"
+        ],
+        "轻微反对": [
+          "kant",
+          "maimonides"
+        ],
+        "疑惑": [
+          "mozi"
+        ]
+      }
+    },
+    {
+      "id": "p07",
+      "round": 1,
+      "thinker": "huineng",
+      "reply_to": null,
+      "text": "吾将灭度，嘱门人曰：**吾灭度后，莫作世情悲泣雨泪，受人吊问，身著孝服，非吾弟子。**此吾遗命也，亦只为一事：但识自本心，见自本性。遗愿如渡河之筏，过河便舍；执筏不放，反被筏缚。从与不从，不在事上，在心上。心若清净，违之亦是孝；心若执着，从之亦是缚。",
+      "text_en": "As my death approached I told my disciples: **'After I am gone, do not weep rivers of tears as the world does, receive condolences or wear mourning clothes—whoever does is no disciple of mine.'** That was my last wish, and it served one purpose only: to know your original mind and see your own nature. A last wish is a raft for crossing the river; once across, you leave it behind. Cling to the raft and it binds you. Whether to follow it is not a matter of the deed but of the heart. With a clear heart, even going against it can be devotion; with a clinging heart, even obeying it is bondage.",
+      "vernacular": "我临终前嘱咐弟子：**我死后，你们不要照世俗那样哭得泪如雨下、接受别人吊唁、穿着孝服，那样的就不是我的弟子。**这是我的遗命，也只为一件事：认识自己的本心，看见自己的本性。遗愿就像渡河的木筏，过了河就该放下；抱着筏不放，反倒被筏绑住。照不照办，关键不在事情上，而在心上。心若清净，违背了也算孝；心若执着，照办了也是束缚。",
+      "vernacular_en": "",
+      "glossary": {
+        "筏": "raft（筏）：出自《金刚经》『知我说法，如筏喻者』——佛法如渡河之筏，到岸即应舍下，喻一切教法皆是工具，不可执取。",
+        "本心": "original mind（本心）：禅宗指人人本具、清净不染的觉知，见之即悟。"
+      },
+      "glossary_en": {
+        "raft": "From the Diamond Sutra: the teaching is like a raft for crossing a river, to be left behind on the far shore—every doctrine is a tool, not something to cling to.",
+        "original mind": "In Chan Buddhism, the pure, undefiled awareness everyone already has; to see it is awakening."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "oconnor"
+        ],
+        "轻微赞同": [
+          "epicurus",
+          "benjamin"
+        ],
+        "中立": [
+          "mozi"
+        ],
+        "轻微反对": [
+          "maimonides"
+        ],
+        "疑惑": [
+          "kant"
+        ]
+      }
+    },
+    {
+      "id": "p08",
+      "round": 2,
+      "thinker": "kant",
+      "reply_to": "p01",
+      "text": "@伊壁鸠鲁 你把『被伤害』和『被亏待』混为一谈。**一个人感觉不到被骗，不等于他没有被骗。**你在病床前答应母亲不卖老宅，她一走就挂牌，她永远不会知道——可你清楚自己做了什么。照你的逻辑，对熟睡的人违约也无妨，反正他没感觉。道德不是对方的感受清单，而是你如何对待一个理性存在者的意志。",
+      "text_en": "@Epicurus You confuse being harmed with being wronged. **That someone cannot feel he has been deceived does not mean he has not been deceived.** You promise your mother at her bedside never to sell the old house, then list it the moment she is gone. She will never know—but you know what you did. By your logic, breaking a promise to someone asleep is fine too, since he feels nothing. Morality is not a list of the other person's sensations; it is how you treat the will of a rational being.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "maimonides"
+        ],
+        "轻微赞同": [
+          "benjamin"
+        ],
+        "中立": [
+          "huineng"
+        ],
+        "轻微反对": [
+          "mozi",
+          "oconnor"
+        ],
+        "强烈反对": [
+          "epicurus"
+        ]
+      }
+    },
+    {
+      "id": "p09",
+      "round": 2,
+      "thinker": "epicurus",
+      "reply_to": "p08",
+      "text": "@康德 那我问你：曾祖父遗命『子孙永不许离开本乡』，你要守几代？**一条没有期限的义务，最后就是死人替活人过日子。**老宅也一样，母亲生前若知道儿子是为了还房贷、给孙子治病才卖房，她多半会点头。真正的友谊，是相信对方会体谅我们为活下去做的变通。我爱我的朋友，所以不愿让我的遗嘱变成他们的锁链。",
+      "text_en": "@Kant Then let me ask you: if a great-grandfather decreed that 'no descendant may ever leave the home village,' for how many generations must it hold? **An obligation without an expiry date ends with the dead living the lives of the living.** The same goes for the old house. Had the mother known her son was selling to pay the mortgage or a grandchild's hospital bills, she would most likely have nodded. True friendship means trusting the other to understand the adjustments we make to go on living. I love my friends, which is why I would not let my will become their chains.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "mozi"
+        ],
+        "轻微赞同": [
+          "oconnor",
+          "huineng"
+        ],
+        "中立": [
+          "benjamin"
+        ],
+        "轻微反对": [
+          "maimonides"
+        ],
+        "强烈反对": [
+          "kant"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "round": 2,
+      "thinker": "benjamin",
+      "reply_to": "p03",
+      "text": "@康德 按你的法则，布罗德是背信者，《审判》早该化为灰烬。**一个诺言若要以烧掉一部改变了二十世纪的书为代价，守住它的那份纯洁，代价由所有读者来付。**作品一旦写成，就不再只属于作者，也属于将来会被它照亮的人。我不是说毁约无罪，布罗德为此写过长长的辩白。我说的是：有些遗愿，背弃它恰恰是在承担它。",
+      "text_en": "@Kant By your law Brod is a promise-breaker and The Trial should have gone up in flames. **If keeping a promise costs us a book that changed the twentieth century, every reader pays for the purity of that kept promise.** Once a work is written it no longer belongs to its author alone; it also belongs to those it will one day illuminate. I am not saying breaking the promise was blameless—Brod wrote a long justification of it. I am saying that with some last wishes, betraying the words is precisely how you shoulder them.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "轻微赞同": [
+          "epicurus",
+          "mozi"
+        ],
+        "中立": [
+          "oconnor"
+        ],
+        "轻微反对": [
+          "huineng"
+        ],
+        "强烈反对": [
+          "kant",
+          "maimonides"
+        ]
+      }
+    },
+    {
+      "id": "p11",
+      "round": 2,
+      "thinker": "maimonides",
+      "reply_to": "p10",
+      "text": "@本雅明 你这道口子开得太大了。今天为一部杰作违背遗愿，明天就有人以『公共利益』为名翻出别人的病历和情书。**律法讲揣度遗意：只有确有迹象表明死者另有真实意图时，才能偏离字面，而不是谁觉得更好就改。**卡夫卡选了布罗德，这本身或许就是迹象；但这个判断要交给有据可依的推断，不能交给后人的胃口。",
+      "text_en": "@Benjamin You are opening the door far too wide. Today it is breaking a last wish for a masterpiece; tomorrow someone digs up another person's medical records and love letters 'in the public interest.' **The law relies on umdena, the assessment of intent: you may depart from the letter only when there is real evidence the dead person meant otherwise—not whenever someone thinks they know better.** That Kafka chose Brod may itself be such evidence. But that call belongs to reasoned inference, not to posterity's appetite.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "揣度遗意": "umdena（揣度遗意）：犹太律法术语 umdana，指依据情境推断立约人或立遗嘱人未明言的真实意图，并据此解释其言辞。"
+      },
+      "glossary_en": {
+        "umdena": "A term in Jewish law (also umdana): inferring, from the circumstances, the unstated true intention of a party or testator, and interpreting their words accordingly."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "kant"
+        ],
+        "轻微赞同": [
+          "oconnor"
+        ],
+        "中立": [
+          "huineng"
+        ],
+        "轻微反对": [
+          "benjamin",
+          "epicurus"
+        ],
+        "疑惑": [
+          "mozi"
+        ]
+      }
+    },
+    {
+      "id": "p12",
+      "round": 2,
+      "thinker": "oconnor",
+      "reply_to": "p11",
+      "text": "@迈蒙尼德 揣度遗意在法庭上行得通，在家里很危险。**记忆不是录像，每次回想都会重写；我们以为在揣摩逝者的心意，读出来的常常是自己的愧疚和需要。**我见过三个子女各执一句『妈妈其实想要……』，吵到不再来往，其实每个人都在给自己的哀伤找出口。所以遗愿最好在生前问清、写下，留给活人的空白越少，越不会变成角力场。",
+      "text_en": "@Maimonides Assessing intent works in a courtroom; at home it is dangerous. **Memory is not a recording—it is rewritten every time we recall it, so when we think we are reading the dead person's mind we are often reading our own guilt and needs.** I have seen three siblings each clinging to a different 'Mum really wanted…' until they stopped speaking, when each was really finding an outlet for their own grief. That is why wishes are best asked about and written down while the person is alive. The fewer blanks left to the living, the less likely they become a battleground.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "mozi"
+        ],
+        "轻微赞同": [
+          "epicurus",
+          "kant"
+        ],
+        "中立": [
+          "huineng"
+        ],
+        "轻微反对": [
+          "maimonides",
+          "benjamin"
+        ]
+      }
+    },
+    {
+      "id": "p13",
+      "round": 2,
+      "thinker": "mozi",
+      "reply_to": "p07",
+      "text": "@慧能 汝言莫作世情，**而汝弟子漆汝之身，供于曹溪，千年香火不绝。**汝之遗命，且不行于汝门，况凡人乎？是知遗命之行否，不系于死者之言，系于生者之利与欲耳。故吾曰：与其信遗命，不如察其所利者何人。",
+      "text_en": "@Huineng You told them not to follow worldly custom, **yet your disciples lacquered your body and enshrined it at Caoxi, where incense has burned for over a thousand years.** If your own followers did not carry out your last wish, what hope is there for ordinary people? So whether a last wish is carried out depends not on what the dead said, but on what the living want and stand to gain. That is why I say: rather than trust a last wish, look at whom it benefits.",
+      "vernacular": "@慧能 你说别照世俗那一套，**可你的弟子把你的肉身漆好，供奉在曹溪，香火一千多年没断过。**你的遗命，连你自己门下都没执行，何况普通人？可见遗命执行不执行，不取决于死者说了什么，而取决于活人的利益和欲望。所以我说：与其相信遗命，不如看看它到底让谁得了好处。",
+      "vernacular_en": "",
+      "glossary": {
+        "曹溪": "Caoxi（曹溪）：今广东韶关南华寺所在地，慧能弘法之处；其肉身经漆布处理后供奉于此，至今尚存。"
+      },
+      "glossary_en": {
+        "Caoxi": "Site of today's Nanhua Temple in Shaoguan, Guangdong, where Huineng taught; his body, preserved with lacquered cloth, is still enshrined there."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "epicurus"
+        ],
+        "轻微赞同": [
+          "oconnor",
+          "benjamin"
+        ],
+        "中立": [
+          "kant"
+        ],
+        "疑惑": [
+          "maimonides"
+        ],
+        "轻微反对": [
+          "huineng"
+        ]
+      }
+    },
+    {
+      "id": "p14",
+      "round": 2,
+      "thinker": "huineng",
+      "reply_to": "p13",
+      "text": "@墨子 漆身供奉，是弟子之执，于我何损？**吾遗命本不为身后之事，只为生者当下识心。**弟子违之，过在弟子。汝以利计之，亦是一执——利者，谁之利？今日之利，或成明日之悔。孝子从遗命而心安，非因得利，因心不自欺。从违之间，但问此心是否自欺。",
+      "text_en": "@Mozi If my disciples lacquered my body and enshrined it, that was their clinging; what harm did it do me? **My last wish was never about what happens after death; it was so the living would know their own minds right now.** If disciples went against it, the fault is theirs. But your calculus of benefit is clinging too—benefit to whom? Today's gain may be tomorrow's regret. A devoted child who follows a last wish and feels at peace does so not for gain but because they have not deceived their own heart. Between obeying and defying, ask only whether you are fooling yourself.",
+      "vernacular": "@墨子 弟子把我的肉身漆起来供奉，是他们放不下，对我有什么损害？**我的遗命本来就不是为身后事安排的，只是为了让活着的人此刻认识自己的心。**弟子违背了，错在弟子。你拿利来算，也是一种执着——利，是谁的利？今天的利，可能成为明天的悔。孝顺的人照遗命去做而心安，不是因为得了好处，而是因为没有骗自己的心。照办与违背之间，只问这颗心有没有自欺。",
+      "vernacular_en": "",
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "oconnor"
+        ],
+        "轻微赞同": [
+          "kant",
+          "benjamin"
+        ],
+        "中立": [
+          "maimonides"
+        ],
+        "轻微反对": [
+          "epicurus"
+        ],
+        "强烈反对": [
+          "mozi"
+        ]
+      }
+    },
+    {
+      "id": "p15",
+      "round": 3,
+      "thinker": "epicurus",
+      "reply_to": null,
+      "text": "听下来，我愿意让一步：@康德 说得对，明确许下的诺言，不该当废纸。但我仍坚持，**遗愿是写给活人的信，不是给活人戴的枷。**给普通人两条建议。立遗嘱或交代后事时，加一句：『若与你们的生计、健康冲突，以你们为先。』这一句能免掉许多手足反目。处理别人的遗愿时，先分清哪些是他的心意，哪些只是习俗或面子：前者尽力，后者从简。然后和朋友吃顿饭，好好想念他。",
+      "text_en": "Having listened, I'll give some ground: @Kant is right that an explicit promise should not be treated as scrap paper. But I still hold that **a last wish is a letter to the living, not a yoke for them to wear.** Two pieces of advice for ordinary people. When you make a will or set your affairs in order, add one line: 'If this conflicts with your livelihood or health, put yourselves first.' That one line can spare many siblings a falling-out. When handling someone else's wishes, first separate what was truly theirs from what is merely custom or keeping up appearances: do your best by the former and keep the latter simple. Then share a meal with friends and remember them well.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "mozi",
+          "oconnor"
+        ],
+        "轻微赞同": [
+          "kant",
+          "huineng"
+        ],
+        "中立": [
+          "maimonides",
+          "benjamin"
+        ]
+      }
+    },
+    {
+      "id": "p16",
+      "round": 3,
+      "thinker": "mozi",
+      "reply_to": null,
+      "text": "诸子之言，吾取其三：康德守信，迈蒙尼德有度，奥康纳察心。**合而言之：遗命可从，从之以三问。**一问：利于生者否？二问：此诚死者之意，抑生者假其名以争？三问：所费几何，可减否？丧葬从简，遗物以用分之，勿使良田美宅空锁以待亡魂。死者之爱，当化为生者之食与安。",
+      "text_en": "From all of you I take three things: Kant's good faith, Maimonides's sense of limits, O'Connor's eye for the heart. **Put together: a last wish may be followed, but follow it through three questions.** First: does it benefit the living? Second: is this truly the dead person's will, or are the living borrowing their name to fight? Third: what does it cost, and can it cost less? Keep funerals simple; share out belongings according to use; do not leave good fields and fine houses locked up waiting for a ghost. The love of the dead should become bread and peace for the living.",
+      "vernacular": "各位的话，我取三点：康德讲守信，迈蒙尼德讲分寸，奥康纳讲察看人心。**合起来说：遗命可以照办，但办之前先问三个问题。**一问：对活人有没有好处？二问：这真是死者的意思，还是活人借他的名义在争？三问：要花多少钱，能不能省？丧事从简，遗物按用处分掉，别让好田好房空锁着等亡魂回来。死者的爱，应该化成活人的饭碗和安稳。",
+      "vernacular_en": "",
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "epicurus"
+        ],
+        "轻微赞同": [
+          "oconnor",
+          "maimonides",
+          "kant"
+        ],
+        "中立": [
+          "benjamin"
+        ],
+        "轻微反对": [
+          "huineng"
+        ]
+      }
+    },
+    {
+      "id": "p17",
+      "round": 3,
+      "thinker": "kant",
+      "reply_to": null,
+      "text": "我修正一点：**我坚持的是承诺，不是一切遗愿。**亲口许下的诺言必须守；死者没对你说出口、你也没答应过的，只是愿望，不构成义务。由此给两条建议。第一，别在病床前为了安慰而轻许做不到的事——『我尽力』比『我保证』诚实。第二，自己有心愿，趁清醒时说清楚、写下来，并问对方能否做到；一个对方没法答应的遗愿，就是把重担推给他。至于名誉，别在葬礼后编排死者，这一条无论如何都成立。",
+      "text_en": "Let me refine one point: **what I defend is the promise, not every last wish.** A promise you made in person must be kept; what the dead never said to you, and you never agreed to, is a wish, not a duty. Hence two pieces of advice. First, do not make promises you cannot keep at a bedside just to comfort someone—'I'll do my best' is more honest than 'I promise.' Second, if you have wishes of your own, state them clearly and write them down while your mind is clear, and ask whether the other person can actually do it; a wish they cannot agree to simply shifts the burden onto them. As for reputation: do not spin stories about the dead after the funeral. That holds whatever else you decide.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "maimonides",
+          "oconnor"
+        ],
+        "轻微赞同": [
+          "epicurus",
+          "benjamin",
+          "mozi"
+        ],
+        "中立": [
+          "huineng"
+        ]
+      }
+    },
+    {
+      "id": "p18",
+      "round": 3,
+      "thinker": "maimonides",
+      "reply_to": null,
+      "text": "把诸位的意见放进律法的框架，可分三层。**关于他自己的身体、名誉和遗物，尽量照办；要求别人改变人生的，不必照办；字面与真意冲突时，有据可依才可揣度。**我们的传统里还有一样好东西：伦理遗嘱。除了分财产，再给孩子写一封信，讲你信什么、希望他们怎样待人。我的建议是：今年就写一封，不必等到老。它让遗愿从命令变成祝福，也让孩子将来不必去猜。",
+      "text_en": "Fitting your views into the framework of the law, I see three tiers. **Wishes about the person's own body, reputation and belongings: honour them as far as you can. Wishes that require others to change their lives: you need not. Where the letter and the intent clash: interpret only with evidence.** Our tradition has one more good thing to offer: the ethical will. Besides dividing property, write your children a letter about what you believe and how you hope they will treat people. My advice: write one this year; don't wait until you are old. It turns a last wish from a command into a blessing, and spares your children from having to guess.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "伦理遗嘱": "ethical will（伦理遗嘱）：犹太传统中的 tzava'ah，父母留给子女的书信，传承的不是财产，而是信念、价值与人生嘱托。"
+      },
+      "glossary_en": {
+        "ethical will": "In Jewish tradition, a tzava'ah: a letter from parents to children that passes on not property but beliefs, values and guidance for life."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "kant",
+          "oconnor"
+        ],
+        "轻微赞同": [
+          "epicurus",
+          "mozi",
+          "benjamin"
+        ],
+        "中立": [
+          "huineng"
+        ]
+      }
+    },
+    {
+      "id": "p19",
+      "round": 3,
+      "thinker": "oconnor",
+      "reply_to": null,
+      "text": "大脑需要时间重绘地图，所以我从哀伤研究里给三条建议。**头半年别做不可逆的大决定：不急着卖房、烧信、清空房间，也不急着发誓『一辈子照他说的做』。**照办那些象征性的心愿——一首歌、一次旅行、一顿家宴——它们维系联结而不绑住生活。如果一年后仍不敢碰遗物、一想到违背遗愿就心慌，那可能是长期哀伤，值得找专业人士谈谈。纪念是让爱换一种形式活下去，不是让你停在原地。",
+      "text_en": "The brain needs time to redraw its map, so here are three suggestions from grief research. **For the first six months, make no irreversible decisions: don't rush to sell the house, burn the letters or clear out the room—and don't rush to vow you'll 'do exactly as he said for the rest of my life.'** Do carry out the symbolic wishes—a song, a trip, a family dinner. They keep the bond without binding your life. If after a year you still can't bear to touch their things, or panic at the thought of going against a wish, that may be prolonged grief and worth talking through with a professional. Remembrance lets love live on in another form; it should not keep you standing still.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "huineng",
+          "epicurus"
+        ],
+        "轻微赞同": [
+          "maimonides",
+          "benjamin",
+          "kant"
+        ],
+        "中立": [
+          "mozi"
+        ]
+      }
+    },
+    {
+      "id": "p20",
+      "round": 3,
+      "thinker": "benjamin",
+      "reply_to": null,
+      "text": "@迈蒙尼德 的担心我接受：后人的胃口确实危险。所以我收回『背弃即承担』的豪言，换一条更朴素的路——**封存而不焚毁，延迟而不公开。**日记、书信、手稿，与其烧掉，不如密封交给可信之人，约定若干年后再定去留。时间会替我们分开私密与遗产。给普通人的建议：整理父母遗物时，先别扔照片和信，拍下来、装箱、写上日期，等你准备好了再读。焚毁不可逆，留存还有选择。",
+      "text_en": "I accept @Maimonides's worry: posterity's appetite really is dangerous. So I withdraw my grand claim that betrayal can be a way of shouldering, and offer a plainer path—**seal rather than burn, delay rather than publish.** Diaries, letters, manuscripts: instead of burning them, seal them and give them to someone you trust, agreeing to decide their fate after a set number of years. Time will separate the private from the legacy for us. Advice for ordinary people: when sorting your parents' things, don't throw out photos and letters yet. Photograph them, box them, write the date on the box, and read them when you're ready. Burning cannot be undone; keeping still leaves you a choice.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "oconnor",
+          "maimonides"
+        ],
+        "轻微赞同": [
+          "kant",
+          "epicurus"
+        ],
+        "中立": [
+          "huineng"
+        ],
+        "轻微反对": [
+          "mozi"
+        ]
+      }
+    },
+    {
+      "id": "p21",
+      "round": 3,
+      "thinker": "huineng",
+      "reply_to": null,
+      "text": "诸君所言，各有其筏。**遗命从也好，违也好，莫令此心随遗命而缚。**世人送别，多问礼数，少问本心。吾劝诸君：亲人在时，多问其愿，当面应诺，能行者行；亲人去后，行其可行，舍其不可行，舍时不必自责。自家亦莫留执着之命，以身后事缚子孙。哭则哭，笑则笑，但莫自欺。",
+      "text_en": "Each of you has offered a raft of your own. **Whether you follow a last wish or set it aside, do not let your heart be bound by it.** When people say farewell they ask much about ritual and little about their own minds. My counsel: while your loved ones are alive, ask often what they wish, give your word face to face, and do what can be done. After they are gone, carry out what you can, let go of what you cannot, and when you let go, do not blame yourself. Nor should you leave clinging commands of your own that tie your children to what comes after you. Weep when you weep, laugh when you laugh—only do not deceive yourself.",
+      "vernacular": "各位说的，各有各的渡河之筏。**遗命照办也好，违背也好，别让自己的心被遗命捆住。**世人送别亲人，多问礼数，少问本心。我劝各位：亲人在世时，多问问他的心愿，当面答应，能做的就做；亲人走后，做能做的，放下做不到的，放下时不必自责。自己也别留下执着的遗命，用身后事拴住子孙。想哭就哭，想笑就笑，只是别骗自己。",
+      "vernacular_en": "",
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "oconnor"
+        ],
+        "轻微赞同": [
+          "epicurus",
+          "mozi",
+          "benjamin"
+        ],
+        "中立": [
+          "kant",
+          "maimonides"
+        ]
+      }
+    }
+  ],
+  "summaries": [
+    {
+      "ai": "claude",
+      "engine": "Opus 5.5 · 订阅(原生)",
+      "engine_en": "Opus 5.5 · subscription (native)",
+      "summary": "**遗愿的约束力不来自死者还能感受什么，而来自活人之间的诚实与信任**，这是全桌最后的落点：康德讲守诺，迈蒙尼德讲『让人能安心地死』，伊壁鸠鲁和墨子讲对生者的利益，奥康纳和慧能讲不自欺。由此还有一条共识：亲口答应过的事和后人揣测的心意，分量不同；生前问清，胜过死后猜测。分歧有三处：死者能否『被亏待』（康德对伊壁鸠鲁）；公共价值能否压过私人遗愿（本雅明对迈蒙尼德，最后以『封存而不焚毁』折中）；判断的尺子是『利』还是『心』（墨子对慧能），至终没有收口。",
+      "summary_en": "**The binding force of a last wish comes not from anything the dead can still feel, but from honesty and trust among the living**: that is where the whole table landed. Kant spoke of keeping promises, Maimonides of letting people die in peace, Epicurus and Mozi of what benefits the living, O'Connor and Huineng of not deceiving yourself. A second point of agreement followed: a promise made in person weighs differently from a wish the survivors infer, and asking while the person is alive beats guessing afterwards. Three disagreements remained. Can the dead be wronged (Kant against Epicurus)? Can public value override a private wish (Benjamin against Maimonides, settled halfway with 'seal rather than burn')? And is the yardstick benefit or the heart (Mozi against Huineng)? That last one never closed.",
+      "insight": "伊壁鸠鲁和康德的僵局，其实可以从时间上拆开：**临终承诺的价值，在病人还活着时就已经兑现了**——那份安心是在他最后几天里被感受到的。所以事后违约，伤害的不是一个已经没有感觉的人，而是让那几天的安慰追溯成了一场骗局。这样看，伊壁鸠鲁说对了『死者不受苦』，康德也说对了『违约是错的』，错处落在许诺那一刻是否诚实。对普通人的含义很直接：真正该谨慎的是病床前开口的那一刻，而不是葬礼之后。做不到的，当时就别答应；答应了，就把它当成对一个活人许下的话。",
+      "insight_en": "The deadlock between Epicurus and Kant can be untangled in time: **the value of a deathbed promise is delivered while the patient is still alive**—the reassurance is felt in those last days. Breaking it later therefore hurts no one who can feel, but it retroactively turns that comfort into a deception. Seen this way, Epicurus is right that the dead do not suffer, and Kant is right that breaking the promise is wrong; the fault lies in whether the promise was honest when it was made. For ordinary people the implication is simple: the moment to be careful is at the bedside, not after the funeral. If you can't do it, don't promise it then; if you did promise, treat it as a word given to a living person.",
+      "advice": "趁父母或自己还清醒健康，这周就约一次『后事谈话』，按迈蒙尼德的三层问清：自己的身体、名誉、遗物怎么处理，哪些只是希望、不必勉强别人。谈完，在自己的遗嘱或交代里加上伊壁鸠鲁那句：『若与你们的生计、健康冲突，以你们为先。』**把放手的许可，提前写给活人。**如果你正在处理亲人遗物，就照奥康纳和本雅明的办法：头半年不做不可逆的决定，照片书信先拍照、装箱、写上日期，等准备好了再决定去留。下次在病床前被请求许诺时，宁说『我尽力』，不说『我保证』。",
+      "advice_en": "While your parents or you are still healthy and clear-headed, set up a conversation about end-of-life wishes this week, using Maimonides's three tiers: how to handle your own body, reputation and belongings, and which wishes are only hopes that no one should be forced to fulfil. Afterwards, add Epicurus's line to your own will or instructions: 'If this conflicts with your livelihood or health, put yourselves first.' **Give the living permission to let go, in writing, in advance.** If you are sorting a loved one's belongings now, follow O'Connor and Benjamin: make no irreversible decisions for six months, and photograph, box and date the photos and letters before deciding their fate. And the next time someone asks you for a promise at a bedside, say 'I'll do my best' rather than 'I promise.'"
+    },
+    {
+      "ai": "gpt",
+      "engine": "openai · gpt-5.6-sol · high(真实API)",
+      "engine_en": "openai · gpt-5.6-sol · high (live API)",
+      "summary": "死者不能再感受，并不等于遗愿毫无道德分量；承诺、社会信任、人格尊重与哀伤安顿，都使活人有理由认真对待它。讨论也大体承认边界：违法、伤人、耗尽生者资源或永久支配后代的要求，不应机械执行。**因此，遗愿应享有“优先尊重”，而不是“绝对服从”。**真正的分歧在其分量从何而来：是生者福祉、已作承诺、法律秩序、逝者真实意图，还是作品与记忆的公共价值；以及证据不足时，谁有资格解释、何时可以变通。",
+      "insight": "判断遗愿前，还应先问一个比“他是否真心”更基础的问题：这件事原本是不是他有权决定的。一个人可以安排自己的遗体、个人物品和适度的纪念，却不能仅凭临终一句话处分配偶的共有住房、要求子女不婚不迁，或替他人公开隐私。**遗愿不能把逝者生前没有的权力，死后凭空变成义务。**这一区分也能化解许多内疚：拒绝越界要求，不是在否定感情，而是在承认活人同样拥有自主权。遗愿的道德重量还应由承担成本者的同意来校准，而非由亲疏或哭得多寡决定。",
+      "advice": "今天可先做一张“三栏表”：①有法律效力或你明确答应过的；②成本低、可替代的纪念心愿；③会伤害他人、动用共有财产或长期改变人生的要求。本周与相关家人核对原话、文件和见证，逐项写下费用、受影响者及替代方案。**执行顺序是：先守法律与明确承诺，再做低成本纪念；高负担事项须获承担者同意。**焚信、捐空遗物、卖房等不可逆决定先暂停并备份，但别错过申报、继承等法定期限。若争议持续，请律师处理权利问题，请调解员或心理咨询师处理关系与哀伤。",
+      "summary_en": "Death ends sensation, but it does not erase every moral reason to take a final wish seriously. Promises, social trust, respect for personhood, and the needs of grieving survivors all give such wishes real weight. There is also broad agreement on limits: a request should not be followed mechanically when it is unlawful, harms others, consumes resources needed by the living, or attempts to govern descendants indefinitely. **A final wish therefore deserves a presumption of respect, not unconditional obedience.** The central disagreement concerns where that presumption comes from and how strong it is: the welfare of survivors, a promise already made, legal and social stability, evidence of the deceased’s actual intention, or the public value of writings and memories. The hardest questions arise when those grounds conflict—especially when evidence is thin, costs fall unevenly, and no neutral person has authority to interpret what the deceased truly meant.",
+      "insight_en": "Before asking whether a wish was sincere, ask a more basic question: was this ever the deceased’s decision to make? A person may ordinarily direct the handling of their own body, personal belongings, and a modest memorial. They cannot, merely by speaking at the end of life, dispose of a spouse’s share of a home, require a child never to marry or move away, or authorize disclosure of someone else’s private information. **Death cannot turn authority a person never possessed in life into an obligation for others.** This distinction can relieve unnecessary guilt. Refusing an overreaching request need not deny love or respect; it can affirm that survivors remain full moral agents. It also suggests a fair rule: the heavier and longer the burden, the more the consent of those who must carry it matters. Emotional closeness, family rank, or visible grief should not give anyone extra power to impose that burden.",
+      "advice_en": "Today, make a three-column list: legally binding instructions or promises you explicitly made; low-cost symbolic wishes; and requests that harm someone, use jointly owned property, expose private information, or reshape another person’s life. This week, gather the exact wording, documents, and witnesses, then hold one focused family meeting. For each disputed item, record the cost, who bears it, relevant deadlines, and the least burdensome substitute. **Use this order: satisfy the law and clear promises first, honor modest symbolic wishes next, and require the consent of burden-bearers for major demands.** Pause irreversible acts such as burning letters, donating all possessions, or selling a home; photograph, scan, box, and date materials instead. Do not let that pause cause missed probate, tax, medical, or housing deadlines. If conflict persists, ask a lawyer about rights, a mediator about shared decisions, and a grief professional when fear or guilt makes ordinary choices impossible."
+    },
+    {
+      "ai": "gemini",
+      "engine": "google · gemini-4-argon · high(真实API)",
+      "engine_en": "google · gemini-4-argon · high (live API)",
+      "summary": "遗愿绝非允许死者透支生者人生的空白支票。无论重诺如康德、守律如迈蒙尼德，还是务实如墨子与奥康纳，各方在底线上殊途同归：**死者可处分自己的身体、名誉与遗物，但凡损害生者生计、违背伦理或企图遥控后人命运的要求，活人皆不必照办。**真正的分歧在于底线之上遗愿的约束力锚定何处：康德与迈蒙尼德守住“承诺与社会信任”，认为亲口许诺不因闭眼而失效；伊壁鸠鲁、墨子、慧能与奥康纳则将标尺交还生者，视遗愿为安顿哀伤与生活的渡筏；本雅明也在“毁稿与传世”的张力中退守“封存延迟”，为私密与公共留出缓冲。",
+      "insight": "现代人最撕裂的遗愿冲突，往往不在老宅或手稿，而在ICU门口。全场多在防范“死者用遗愿绑架活人”，但在现代医疗与器官捐献的现实中，剧本常常是反过来的：**最易被推翻的，恰恰是逝者关于“临终不插管、不做无谓抢救”或捐献器官的身体自主权。**许多家属因当下不舍或怕担“不孝”骂名而强行抢救，结果既增加了逝者临终的肉体痛苦，也让自己陷入长期的创伤与懊悔。这意味着，守护身体退场的遗愿不能只靠口头嘱托，而需要借助“生前预嘱”等制度工具——明确那是逝者自己的决定，才能替活人卸下“签字放弃”的千钧负罪感。",
+      "advice": "本周就能落地的三件事：第一，建一份“生前预嘱与家书”，写明临终是否接受插管抢救等医疗意愿，并照伊壁鸠鲁的建议加上一句松绑条款——**“其余身后事，若与你们的生计和健康冲突，一律以你们为先”**，发给家人留底。第二，若正处理亲人后事，照奥康纳与本雅明的办法设一个“半年缓冲箱”：拿不准去留的信件、账号或房产决定先封存贴上日期，头半年只挑一顿家宴或一首歌来完成纪念。第三，与长辈谈及心愿时保持康德式的诚实，做不到的当面商量折中，别用轻率的“我保证”给余生埋下愧疚。",
+      "summary_en": "A dying wish is never a blank check entitling the dead to mortgage the lives of the living. From deontologists like Kant and jurists like Maimonides to pragmatists like Mozi and O'Connor, everyone converges on a clear baseline: **the deceased have a right to dispose of their own body, reputation, and belongings, but the living are under no obligation to obey wishes that threaten their livelihood, violate ethics, or dictate their future.** The real divide lies in what anchors a wish's moral weight above that baseline. Kant and Maimonides ground it in promise-keeping and social trust, arguing that an explicit commitment does not expire at death. Epicurus, Mozi, Huineng, and O'Connor hand the yardstick back to the survivors, treating last wishes as rafts meant to carry the living through grief. Meanwhile, Benjamin's tension between destroying private papers and saving cultural heritage finds a measured truce in \"sealing and delaying,\" letting time separate privacy from legacy.",
+      "insight_en": "Today, the most agonizing clashes over last wishes rarely happen over ancestral homes or manuscripts—they happen outside the ICU. While the roundtable mostly guarded against the dead trapping the living with heavy demands, modern medicine and organ donation often flip the script: **the wishes most routinely overridden are precisely those where the dying exercise bodily autonomy to let go peacefully—refusing intubation, futile resuscitation, or donating organs.** Overwhelmed by acute grief or terrified of appearing unfilial to relatives, families frequently veto these wishes at the bedside. Violating them liberates no one; instead, it prolongs physical suffering at the end of life and leaves survivors with lasting moral trauma and regret. Honoring how someone exits their body cannot rely on casual bedside talk alone—it requires formal tools like living wills and healthcare proxies, locking the choice in as the patient's own decision so loved ones aren't crushed by the guilt of \"signing away\" a life.",
+      "advice_en": "Three concrete steps you can take this week: First, draft a brief \"advance directive and family memo\" stating your medical red lines—such as end-of-life intubation and organ donation—and add Epicurus's release clause at the bottom: **\"For everything else after I'm gone, if my wishes ever conflict with your livelihood or health, put yourselves first,\"** then share a copy with your family. Second, if you are currently grieving, combine O'Connor's and Benjamin's wisdom by setting up a \"six-month buffer box\": pack away undecided letters, digital accounts, or property choices with a date on top, and spend the first half-year honoring your loved one through a simple symbolic ritual, like cooking their favorite meal or playing a meaningful song. Third, practice Kantian honesty whenever older relatives bring up final wishes—negotiate realistic compromises face-to-face rather than uttering an easy \"I promise\" that plants a lifetime of guilt."
+    }
+  ],
+  "hooks": [
+    {
+      "from": "maimonides",
+      "text": "**这条遗愿该不该照办**：身体、遗物、名誉、私人文字、对他人的要求，各该照办到什么程度？",
+      "text_en": "**Should this particular wish be followed?** Body, belongings, reputation, private papers, demands on others: how far should each be honoured?",
+      "answer": {
+        "lead": "把全场的意见合起来：**先看这件事是不是死者生前就有权决定的，再看代价落在谁身上。**",
+        "table": {
+          "head": [
+            "遗愿类型",
+            "默认做法",
+            "为什么"
+          ],
+          "rows": [
+            [
+              "遗体、葬礼方式、临终医疗",
+              "尽量照办",
+              "这是他本人的身体，生前就由他做主"
+            ],
+            [
+              "个人遗物的分配",
+              "照办；不清楚处按用处分",
+              "财产处分是他的权利，留空才会起争执"
+            ],
+            [
+              "名誉：不许编排、不许抹黑",
+              "无论如何都守",
+              "康德：名誉的权利不随死亡消失"
+            ],
+            [
+              "日记、书信、手稿",
+              "先封存，过几年再定去留",
+              "焚毁不可逆，私密与遗产要靠时间分开"
+            ],
+            [
+              "要求他人：不许卖房、不许离乡、必须结婚",
+              "不必照办，可以商量折中",
+              "生前他也无权替别人决定人生"
+            ],
+            [
+              "代价很高的纪念或仪式",
+              "从简，保留心意",
+              "墨子：别让死者夺生者之食"
+            ]
+          ]
+        },
+        "tail": "亲口答应过的，**守住或当面说清**；只是揣测的心意，**有据才推断**；拿不准的，**先放半年再决定**。"
+      },
+      "answer_en": {
+        "lead": "Putting the whole table's views together: **first ask whether this was the dead person's to decide while alive, then ask who bears the cost.**",
+        "table": {
+          "head": [
+            "Type of wish",
+            "Default",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Body, funeral, end-of-life care",
+              "Honour it as far as possible",
+              "It was their own body, theirs to decide while alive"
+            ],
+            [
+              "Distribution of personal belongings",
+              "Honour it; where unclear, divide by use",
+              "Disposing of property is their right; blanks are what cause fights"
+            ],
+            [
+              "Reputation: no slander, no spin",
+              "Keep it, whatever else you decide",
+              "Kant: the right to a good name does not die with the person"
+            ],
+            [
+              "Diaries, letters, manuscripts",
+              "Seal first; decide after some years",
+              "Burning can't be undone; time separates the private from the legacy"
+            ],
+            [
+              "Demands on others: never sell the house, never move, must marry",
+              "Not binding; look for a compromise",
+              "Even alive, they had no right to decide someone else's life"
+            ],
+            [
+              "Costly memorials or rituals",
+              "Keep it simple, keep the intent",
+              "Mozi: don't let the dead take bread from the living"
+            ]
+          ]
+        },
+        "tail": "If you promised in person, **keep it or say so plainly**; if it's an inferred wish, **infer only on evidence**; if unsure, **wait six months before deciding**."
+      }
+    },
+    {
+      "from": "gemini",
+      "text": "**ICU 门口的遗愿**：『不插管、不抢救』是最常被家属推翻的遗愿，生前预嘱能卸下签字者的负罪感吗？",
+      "text_en": "**Last wishes at the ICU door**: 'No intubation, no resuscitation' is the wish families most often override. Can an advance directive lift the guilt from whoever has to sign?"
+    },
+    {
+      "from": "gpt",
+      "text": "**遗愿不能扩权**：生前无权替配偶、子女做的决定，临终一句话能让它变成义务吗？",
+      "text_en": "**A last wish can't expand someone's rights**: if a decision about a spouse or child wasn't theirs to make in life, can a deathbed sentence turn it into a duty?"
+    },
+    {
+      "from": "benjamin",
+      "text": "**手机里的遗物**：相册、聊天记录、云盘、社交账号，人走后该删除、封存，还是交给家人？",
+      "text_en": "**What's left on the phone**: photos, chats, cloud drives, social accounts. After a death, should they be deleted, sealed or handed to the family?"
+    },
+    {
+      "from": "mozi",
+      "text": "**谁在借死者之名**：兄弟姐妹各执一句『爸爸说过』时，争的是遗愿，还是照护付出与亏欠的旧账？",
+      "text_en": "**Who is speaking in the dead person's name?** When siblings each quote 'Dad said,' are they fighting over a wish, or over old accounts of caregiving and resentment?"
+    }
+  ]
+}

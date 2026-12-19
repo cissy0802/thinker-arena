@@ -2,15 +2,6 @@
   "_comment": "议题投票数据。candidates=未辩候选(供投票)，debated=已辩(链到辩论)。投票免 GitHub 登录，存于自建后端(Cloudflare Worker + D1，见 ~/Desktop/cissy0802.github.io/engage-backend/)：每候选一个 poll，key='topic:'+id，choice up/down，净票=👍−👎。votes 字段由 routine 每次跑 `python3 refresh_votes.py`(读后端 /votes-net) 回写；页面 ideas.js 也会实时拉取覆盖显示。观众自提议题在评论 page='thinker-open-questions'，各候选下讨论 page='topic:'+id——routine 读这些把好提案提炼成新 candidates。新候选加进 candidates 即可。",
   "candidates": [
     {
-      "id": "secrets-between-close",
-      "q": "亲密的人之间，该不该有秘密？",
-      "q_en": "Should people who are close keep secrets from each other?",
-      "note": "伴侣查手机、父母翻日记，说是关心；可人总需要一块只属于自己的地方。亲密是彼此透明，还是彼此留白？",
-      "note_en": "Partners check phones, parents read diaries, all in the name of caring; yet everyone needs some ground that is theirs alone. Is intimacy about being transparent to each other, or leaving each other room?",
-      "cat": "life",
-      "votes": 0
-    },
-    {
       "id": "siblings-as-adults",
       "votes": 0,
       "q": "兄弟姐妹长大后，还欠彼此什么？",
@@ -1772,6 +1763,13 @@
       "q_en": "Is a company a family, or a team?",
       "date": "2026-12-18",
       "cat": "work"
+    },
+    {
+      "id": "secrets-between-close",
+      "q": "亲密的人之间，该不该有秘密？",
+      "q_en": "Should people who are close keep secrets from each other?",
+      "date": "2026-12-19",
+      "cat": "life"
     }
   ]
 }

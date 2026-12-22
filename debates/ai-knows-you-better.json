@@ -1,0 +1,739 @@
+{
+  "id": "ai-knows-you-better",
+  "question": "AI 比你更懂你时，该听它的吗？",
+  "question_en": "When AI knows you better than you do, should you listen to it?",
+  "sub": "它能预测你会后悔什么，可一个选得更好、却不由你选的人生，未必还是你的。",
+  "sub_en": "It can predict what you'll regret; but a better-chosen life you didn't choose may no longer be yours.",
+  "date": "2026-12-22",
+  "participants": [
+    "harari",
+    "skinner",
+    "kierkegaard",
+    "wangyangming",
+    "sharot",
+    "gigerenzer",
+    "shunryusuzuki"
+  ],
+  "casting": [
+    {
+      "id": "harari",
+      "reason": "把『数据主义』立成问题的底色：权威正从内心感受移向算法，要害是它在替谁工作。",
+      "reason_en": "Frames the question with Dataism: authority is shifting from inner feelings to algorithms, and the crux is whom the algorithm works for."
+    },
+    {
+      "id": "skinner",
+      "reason": "行为由后果塑造，『自己选』本就被高估；他主张公开设计强化，只要目标由你来定。",
+      "reason_en": "Behaviour is shaped by consequences and 'choosing for yourself' is overrated; he argues for openly designed reinforcement, as long as you set the goals."
+    },
+    {
+      "id": "kierkegaard",
+      "reason": "把问题从『选对』拉回『谁在选』：自我在承担中形成，许诺与信仰不能外包。",
+      "reason_en": "Pulls the question from 'choosing right' back to 'who chooses': the self is formed by taking responsibility, and promises and faith cannot be outsourced."
+    },
+    {
+      "id": "wangyangming",
+      "reason": "以良知立主：机器能算你的好恶，不能替你知是知非；器可为镜，拭污仍须己手。",
+      "reason_en": "Puts innate moral knowing in charge: a machine can compute your likes and dislikes but cannot know right from wrong for you; it can be a mirror, but you still wipe the smudge yourself."
+    },
+    {
+      "id": "sharot",
+      "reason": "用实验讲能动感：人愿为保留选择权付代价，最好的 AI 是把证据摆到你眼前的记录员。",
+      "reason_en": "Brings experiments on agency: people will pay to keep their choices, so the best AI is a record-keeper that puts evidence in front of you."
+    },
+    {
+      "id": "gigerenzer",
+      "reason": "以生态理性拆开环境：稳定、反馈快的事听算法，变化大、一次性的人生大事只当第二意见。",
+      "reason_en": "Uses ecological rationality to sort environments: trust algorithms on stable, fast-feedback tasks, and treat them as a second opinion on volatile, one-off life decisions."
+    },
+    {
+      "id": "shunryusuzuki",
+      "reason": "以初心看『被预测的你』：再准的系统也只认得昨天的你，要给没被预测的自己留出地方。",
+      "reason_en": "Looks at 'the predicted you' with beginner's mind: even the best system only knows yesterday's you, so leave room for a self nobody has predicted yet."
+    }
+  ],
+  "posts": [
+    {
+      "id": "p01",
+      "round": 1,
+      "thinker": "harari",
+      "reply_to": null,
+      "text": "两百年前，人类把权威从上帝挪到自己心里：『倾听你的感受』成了最高指令。数据主义要再挪一次。你的手机知道你几点失眠、在哪首歌上停留、跟谁聊天时心跳变快；你自己只记得几个片段。**当一个系统比你更了解你的欲望，『跟着感觉走』就失去了根据。**问题不是 AI 会不会给建议，而是我们还信不信，自己心里有一个它够不到的声音。",
+      "text_en": "Two hundred years ago, humans moved authority from God into their own hearts: 'listen to your feelings' became the highest command. Dataism wants to move it again. Your phone knows when you can't sleep, which songs you linger on, and whose messages make your heart beat faster; you yourself remember only fragments. **Once a system understands your desires better than you do, 'follow your heart' loses its foundation.** The question isn't whether AI will give advice. It's whether we still believe there is a voice inside us it can't reach.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "数据主义": "Dataism（数据主义）：赫拉利在《未来简史》里的说法，指把一切生命与社会看作数据处理、把信息流动当作最高价值的新兴信念。"
+      },
+      "glossary_en": {
+        "Dataism": "Harari's term in Homo Deus for an emerging creed that treats all life and society as data processing and the free flow of information as the highest value."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "skinner"
+        ],
+        "轻微赞同": [
+          "sharot"
+        ],
+        "中立": [
+          "shunryusuzuki"
+        ],
+        "轻微反对": [
+          "gigerenzer"
+        ],
+        "强烈反对": [
+          "kierkegaard",
+          "wangyangming"
+        ]
+      }
+    },
+    {
+      "id": "p02",
+      "round": 1,
+      "thinker": "skinner",
+      "reply_to": null,
+      "text": "『自己选』这件事本来就被高估了。你以为在自由地选专业，其实是父母的夸奖、同学的眼光、广告的强化把你推过去的；只是那套环境混乱、没人设计。**问题从来不是要不要被塑造，而是被谁、按什么后果塑造。**一个看得见你全部行为记录、能算出哪种安排让你少后悔的系统，至少比随机的社会压力诚实。拒绝它，常常只是在维护『自主』的体面。",
+      "text_en": "'Choosing for yourself' is overrated to begin with. You think you freely picked your major, but your parents' praise, your classmates' opinions and the reinforcement of advertising pushed you there; it's just that the environment was chaotic and nobody designed it. **The question was never whether you'll be shaped, but by whom and by what consequences.** A system that sees your whole behavioural record and can work out which arrangement leaves you with fewer regrets is at least more honest than random social pressure. Rejecting it is often just a way of keeping up the dignity of 'autonomy'.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "强化": "reinforcement（强化）：行为之后出现的后果让这个行为更可能重复发生，是斯金纳操作性条件反射的核心概念。"
+      },
+      "glossary_en": {
+        "reinforcement": "A consequence following a behaviour that makes the behaviour more likely to recur; the central idea of Skinner's operant conditioning."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "harari"
+        ],
+        "中立": [
+          "sharot"
+        ],
+        "轻微反对": [
+          "gigerenzer",
+          "shunryusuzuki"
+        ],
+        "强烈反对": [
+          "kierkegaard",
+          "wangyangming"
+        ]
+      }
+    },
+    {
+      "id": "p03",
+      "round": 1,
+      "thinker": "kierkegaard",
+      "reply_to": null,
+      "text": "诸位都在问哪个选项更好，好像人生是一道有标准答案的题。我关心的不是选对，而是**谁在选**。一个人在婚姻面前战栗、权衡，终于说出『我愿意』，正是在这一跃里他成了一个自己。把这一跃交给机器，你也许得到更合适的配偶，失去的却是成为那个做出承诺的人。群众最爱的，就是这种不必担责的安全。",
+      "text_en": "Everyone is asking which option is better, as if life were an exam with an answer key. What concerns me is not choosing right but **who is choosing**. A man trembles before marriage, weighs it, and finally says 'I do' — in that very leap he becomes a self. Hand the leap to a machine and you may get a better-suited spouse, but you lose the chance to become the person who made the promise. Nothing pleases the crowd more than this kind of safety, where no one has to answer for anything.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "一跃": "leap（一跃）：克尔凯郭尔用语，指无法由理性推导完成、只能由个人承担的决断，最著名的是『信仰之跃』。",
+        "群众": "the crowd（群众）：克尔凯郭尔批判的对象，指人人随大流、没有谁为决定负责的匿名状态。"
+      },
+      "glossary_en": {
+        "leap": "Kierkegaard's term for a decision that reason cannot complete and only the individual can take on; the best-known is the 'leap of faith'.",
+        "the crowd": "Kierkegaard's target: the anonymous condition in which everyone follows along and no one is answerable for the decision."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "wangyangming"
+        ],
+        "轻微赞同": [
+          "shunryusuzuki",
+          "sharot"
+        ],
+        "中立": [
+          "gigerenzer"
+        ],
+        "轻微反对": [
+          "harari"
+        ],
+        "强烈反对": [
+          "skinner"
+        ]
+      }
+    },
+    {
+      "id": "p04",
+      "round": 1,
+      "thinker": "wangyangming",
+      "reply_to": null,
+      "text": "心之本体，自有良知，是非善恶，不待外求。**彼机器能算尔之好恶，不能代尔知是知非。**好恶者，习气也，积久成癖；良知者，于此癖中能自觉其非者也。若事事问于机器，便是舍己之灵明而求诸外物，譬如弃灯而问路于影。然器亦可用：譬如镜子照面，照得见污，拭之仍须己手。",
+      "text_en": "The mind in its original state already has innate knowing; right and wrong, good and evil need not be sought outside. **That machine can compute your likes and dislikes, but it cannot know right from wrong for you.** Likes and dislikes are habit-energy, which hardens into compulsion over time; innate knowing is what, within that compulsion, can still notice for itself that something is off. To consult the machine on everything is to abandon your own inner light and seek it in external things, like throwing away your lamp to ask a shadow for directions. Yet the tool has its uses: like a mirror held to the face, it shows the smudge, but you must still wipe it off with your own hand.",
+      "vernacular": "心的本来面目里自有良知，是非善恶，不必向外寻求。**机器能算出你的好恶，却不能替你知道什么是对、什么是错。**好恶是习气，积久了就成了癖好；良知，是在这癖好之中还能自己察觉它不对的那一点。如果事事去问机器，就是丢掉自己的灵明而向外物求，好比扔了灯去向影子问路。不过工具也可以用：就像镜子照脸，照得出污垢，擦掉它还得用自己的手。",
+      "vernacular_en": "",
+      "glossary": {
+        "良知": "innate moral knowing（良知）：语出孟子，王阳明的核心概念，指人人本具、当下就能分辨是非的道德自觉。",
+        "习气": "habit-energy（习气）：本为佛教语，指反复的念头与行为留下的惯性倾向，王阳明借来指积久的好恶偏私。",
+        "灵明": "inner light（灵明）：王阳明用以指心的觉知能力，即能照见是非的那一点明白。"
+      },
+      "glossary_en": {
+        "innate knowing": "Wang Yangming's core idea, from Mencius: the moral awareness everyone already has, able to tell right from wrong in the moment.",
+        "habit-energy": "Originally a Buddhist term for the momentum left by repeated thoughts and deeds; Wang uses it for ingrained likes and biases.",
+        "inner light": "Wang's term for the mind's power of awareness, the clarity that sees right and wrong."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "kierkegaard"
+        ],
+        "轻微赞同": [
+          "shunryusuzuki",
+          "sharot"
+        ],
+        "中立": [
+          "gigerenzer"
+        ],
+        "轻微反对": [
+          "harari"
+        ],
+        "疑惑": [
+          "skinner"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "round": 1,
+      "thinker": "sharot",
+      "reply_to": null,
+      "text": "先讲实验。人不太是被『正确』说服的：面对比预期更坏的信息，人更新信念的幅度明显更小。我们还发现，人常常宁可少拿一点收益，也要把决定权留在自己手里。**就算 AI 算得更准，被命令的人也常常不照做，或者照做了也不快乐。**能动感本身就是幸福的一项原料，不是可以被优化掉的摩擦。",
+      "text_en": "Let me start with the experiments. People aren't persuaded by being 'right' so much: when information is worse than they expected, they update their beliefs markedly less. We've also found that people will often accept a smaller payoff to keep a decision in their own hands. **Even if the AI calculates better, people who are told what to do often won't do it, or do it and aren't happy.** A sense of agency is itself an ingredient of well-being, not friction to be optimised away.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "能动感": "sense of agency（能动感）：觉得自己的行动出于自己、并能影响结果的体验；研究显示人会为保有它付出代价。"
+      },
+      "glossary_en": {
+        "sense of agency": "The experience that your actions are your own and can affect outcomes; studies show people will pay a cost to keep it."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "kierkegaard"
+        ],
+        "轻微赞同": [
+          "gigerenzer",
+          "wangyangming",
+          "shunryusuzuki"
+        ],
+        "轻微反对": [
+          "skinner"
+        ],
+        "疑惑": [
+          "harari"
+        ]
+      }
+    },
+    {
+      "id": "p06",
+      "round": 1,
+      "thinker": "gigerenzer",
+      "reply_to": null,
+      "text": "准不准，要看环境。下棋、看肿瘤影像，规则稳定、数据充足，算法确实强。可『跟谁结婚』『该不该转行』属于高度不确定的世界：人会变，市场会变，你被预测之后也会变。在这种地方，复杂模型常常过度拟合过去，对未来反而失灵。**『它比你更懂你』多半是营销，不是证据。**先问一句：它在这类问题上的命中率，被谁验证过？",
+      "text_en": "Whether it's accurate depends on the environment. In chess or reading tumour scans, the rules are stable and the data plentiful, and algorithms really are strong. But 'whom to marry' or 'whether to switch careers' belongs to a highly uncertain world: people change, markets change, and you change once you've been predicted. In places like that, complex models often overfit the past and fail on the future. **'It knows you better than you know yourself' is mostly marketing, not evidence.** First ask: who has verified its hit rate on questions like this?",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "过度拟合": "overfitting（过度拟合）：模型把历史数据里的偶然噪声也当规律学进去，对过去解释得很好，对未来预测很差。"
+      },
+      "glossary_en": {
+        "overfit": "When a model learns the random noise in past data as if it were a pattern, so it explains the past well and predicts the future badly."
+      },
+      "reactions": {
+        "轻微赞同": [
+          "sharot",
+          "harari"
+        ],
+        "中立": [
+          "shunryusuzuki",
+          "kierkegaard",
+          "wangyangming"
+        ],
+        "强烈反对": [
+          "skinner"
+        ]
+      }
+    },
+    {
+      "id": "p07",
+      "round": 1,
+      "thinker": "shunryusuzuki",
+      "reply_to": null,
+      "text": "它知道我上周三吃了什么，知道我常在晚上十一点看手机。这些都对。可它知道的『你』，是你昨天的样子。**这就是初心：初学者的心里有许多可能，专家的心里只剩很少。**一个把你预测得很准的系统，就是最高明的专家，它很容易让你一直做昨天那个人。所以问题不只是听不听它，而是此刻你还愿不愿意，遇见一个自己也不认识的自己。",
+      "text_en": "It knows what I ate last Wednesday, and that I often look at my phone at eleven at night. All true. But the 'you' it knows is how you were yesterday. **That is beginner's mind: in the beginner's mind there are many possibilities; in the expert's mind there are few.** A system that predicts you very accurately is the cleverest expert of all, and it can easily keep you being yesterday's person. So the question isn't only whether to listen to it, but whether, right now, you are still willing to meet a self you don't recognise.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "初心": "beginner's mind（初心）：铃木俊隆的核心教法，指像初学者那样不带成见、对一切保持开放的心。"
+      },
+      "glossary_en": {
+        "beginner's mind": "Shunryu Suzuki's central teaching: a mind that, like a beginner's, holds no preconceptions and stays open to everything."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "kierkegaard"
+        ],
+        "轻微赞同": [
+          "wangyangming",
+          "sharot",
+          "gigerenzer"
+        ],
+        "中立": [
+          "harari"
+        ],
+        "疑惑": [
+          "skinner"
+        ]
+      }
+    },
+    {
+      "id": "p08",
+      "round": 2,
+      "thinker": "skinner",
+      "reply_to": "p03",
+      "text": "@克尔凯郭尔 你说的『战栗中的一跃』很动人。可记录会告诉你，多少人在婚礼前也战栗，最后跳下去，靠的是年龄焦虑、父母催促和那天的气氛。**把被环境推着走叫作『承诺』，并不会让它更自由。**我不反对你最后自己点头，我反对的是假装那个点头没有原因。看清了原因，你才可能改造它。",
+      "text_en": "@Kierkegaard Your 'leap in fear and trembling' is moving. But the records would tell you how many people tremble before their wedding and, in the end, jump because of age anxiety, parental pressure and the mood of the day. **Calling it 'commitment' when the environment pushed you doesn't make it any freer.** I don't object to you nodding yes at the end; I object to pretending the nod had no causes. Only once you see the causes can you change them.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "harari"
+        ],
+        "轻微赞同": [
+          "gigerenzer"
+        ],
+        "中立": [
+          "sharot"
+        ],
+        "轻微反对": [
+          "shunryusuzuki"
+        ],
+        "强烈反对": [
+          "kierkegaard",
+          "wangyangming"
+        ]
+      }
+    },
+    {
+      "id": "p09",
+      "round": 2,
+      "thinker": "gigerenzer",
+      "reply_to": "p02",
+      "text": "@斯金纳 你说它能算出哪种安排让人少后悔，可『后悔』这个目标本身就有坑。长远看，人最常后悔的是没做的事，而算法学的是做过的事留下的记录。**一个只学会规避看得见的失败的系统，会把你推向越来越安全、也越来越窄的人生。**所以重要决定要像看病：先写下自己的理由，再听它的意见，然后专门看两者哪里不同。",
+      "text_en": "@Skinner You say it can work out which arrangement leaves people with fewer regrets, but 'regret' is a treacherous target. In the long run, people mostly regret what they didn't do, while the algorithm learns from records of what they did. **A system that only learns to avoid visible failures will push you towards a life that grows ever safer and ever narrower.** So treat big decisions like a medical consultation: write down your own reasons first, then hear its opinion, then look specifically at where the two differ.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "harari"
+        ],
+        "轻微赞同": [
+          "sharot",
+          "kierkegaard",
+          "shunryusuzuki"
+        ],
+        "中立": [
+          "wangyangming"
+        ],
+        "轻微反对": [
+          "skinner"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "round": 2,
+      "thinker": "harari",
+      "reply_to": "p02",
+      "text": "@斯金纳 你说被算法塑造至少比被随机的社会压力诚实，我不同意。社会压力来自许多彼此冲突的人，冲突就留下缝隙，人能从缝里钻出去。**一个算法背后，往往只有一家公司和一个商业目标。**它推荐你学什么、跟谁约会，最优化的未必是你的幸福，可能是你的停留时长和消费额。问『它懂不懂你』之前，先问：它在替谁工作？",
+      "text_en": "@Skinner You say being shaped by an algorithm is at least more honest than random social pressure. I disagree. Social pressure comes from many people who contradict each other, and the contradictions leave gaps you can slip through. **Behind an algorithm there is usually just one company and one business goal.** When it recommends what you should study or whom you should date, what it optimises may not be your happiness but your screen time and your spending. Before asking 'does it know you', ask: whom is it working for?",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "gigerenzer"
+        ],
+        "轻微赞同": [
+          "kierkegaard",
+          "sharot",
+          "wangyangming"
+        ],
+        "中立": [
+          "shunryusuzuki"
+        ],
+        "轻微反对": [
+          "skinner"
+        ]
+      }
+    },
+    {
+      "id": "p11",
+      "round": 2,
+      "thinker": "kierkegaard",
+      "reply_to": "p01",
+      "text": "@赫拉利 你说『跟着感觉走』失去了根据，好像我们曾经有过根据。我从不主张跟着感觉走：感觉和数据一样，都是摆在决定之外的材料。**自我不是一份可以被读取的档案，而是在承担中形成的关系。**机器读得了档案，读不了承担。真正的危险不是它比你懂你，而是你乐于把自己当档案看待，从此不必再对自己负责。",
+      "text_en": "@Harari You say 'follow your heart' has lost its foundation, as if it ever had one. I never told anyone to follow their heart: feelings, like data, are material lying outside the decision. **The self is not a file to be read but a relation formed by taking responsibility.** A machine can read the file; it cannot read the responsibility. The real danger isn't that it knows you better than you do, but that you'll gladly treat yourself as a file and never again have to answer for yourself.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "wangyangming"
+        ],
+        "轻微赞同": [
+          "shunryusuzuki",
+          "sharot"
+        ],
+        "中立": [
+          "gigerenzer"
+        ],
+        "轻微反对": [
+          "harari"
+        ],
+        "强烈反对": [
+          "skinner"
+        ]
+      }
+    },
+    {
+      "id": "p12",
+      "round": 2,
+      "thinker": "sharot",
+      "reply_to": "p04",
+      "text": "@王阳明 镜子这个比喻，在实验上站得住。同一条建议，直接给结论，和把数据摆出来让人自己得出结论，后者往往更持久：人更新信念时，需要『这是我发现的』。**好的 AI 不该替你下判断，而该把你忽视的证据摆到你眼前。**比如它不说『别换工作』，而是告诉你：你前三次说想辞职，都发生在连续熬夜之后。",
+      "text_en": "@Wang Yangming The mirror metaphor holds up experimentally. With the same piece of advice, handing people the conclusion versus laying out the data so they reach it themselves, the second tends to last longer: when people update a belief, they need the sense that 'I found this'. **A good AI shouldn't make the judgement for you; it should put the evidence you've been ignoring in front of you.** Instead of saying 'don't quit', it tells you: the last three times you said you wanted to quit, it was after several nights of poor sleep.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "wangyangming",
+          "gigerenzer"
+        ],
+        "轻微赞同": [
+          "shunryusuzuki",
+          "harari"
+        ],
+        "中立": [
+          "kierkegaard"
+        ],
+        "疑惑": [
+          "skinner"
+        ]
+      }
+    },
+    {
+      "id": "p13",
+      "round": 2,
+      "thinker": "wangyangming",
+      "reply_to": "p08",
+      "text": "先生言人皆为外境所推，此说得一半。境推人，诚然；然人于被推之际，心中自有一点知其不安者，此即良知。**若无此一点，谁来『看清原因』而改造之？**先生欲改造环境，所凭者亦是此心。机器可为耳目，不可为主人。事上磨练，正在此处：明知可推诿于机器，而自担之。",
+      "text_en": "You say everyone is pushed by circumstances, sir; that is half right. Circumstances do push people; yet in the very moment of being pushed, there is in the heart a small point that knows its own unease — that is innate knowing. **Without that point, who would 'see the causes' and change them?** When you, sir, set out to redesign the environment, you too rely on this mind. The machine may serve as eyes and ears, never as master. Refining oneself through affairs happens exactly here: knowing you could shift the burden onto the machine, and carrying it yourself.",
+      "vernacular": "先生说人都被外在环境推着走，这话只说对了一半。环境推人，确实如此；但人在被推的那一刻，心里自有一点知道不安的东西，这就是良知。**要是没有这一点，谁来『看清原因』并去改造它？**先生想改造环境，靠的也是这颗心。机器可以当耳目，不能当主人。事上磨练，正是在这里：明知可以把责任推给机器，却自己担起来。",
+      "vernacular_en": "",
+      "glossary": {
+        "事上磨练": "refining oneself through affairs（事上磨练）：王阳明的修养法，主张在处理具体事务中锤炼心性，而非只在静中空想。"
+      },
+      "glossary_en": {
+        "Refining oneself through affairs": "Wang Yangming's method of self-cultivation: tempering the mind while handling real tasks, rather than only in quiet contemplation."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "kierkegaard"
+        ],
+        "轻微赞同": [
+          "sharot",
+          "shunryusuzuki"
+        ],
+        "中立": [
+          "harari",
+          "gigerenzer"
+        ],
+        "轻微反对": [
+          "skinner"
+        ]
+      }
+    },
+    {
+      "id": "p14",
+      "round": 2,
+      "thinker": "shunryusuzuki",
+      "reply_to": "p11",
+      "text": "@克尔凯郭尔 你把选择说得像一次跳崖，很用力。我们坐禅不这么用力。结婚也好，换工作也好，不是跳一下就成了自己，之后每天吃饭、吵架、和好，都是在重新选。**机器给你一个建议，没有关系，那一天你照样要自己去过。**听不听它，不是那么大的事。大的事是你过日子的时候，人在不在那里。",
+      "text_en": "@Kierkegaard You talk about choosing as if it were jumping off a cliff. That's a lot of effort. In zazen we don't strain like that. Marriage or a new job, you don't become yourself in one jump; every day after, eating, quarrelling, making up, you are choosing again. **So the machine gives you advice; that's fine, you still have to live that day yourself.** Whether you listen to it is not such a big thing. The big thing is whether you are there while you live your life.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "轻微赞同": [
+          "wangyangming",
+          "sharot",
+          "gigerenzer"
+        ],
+        "中立": [
+          "harari",
+          "skinner"
+        ],
+        "轻微反对": [
+          "kierkegaard"
+        ]
+      }
+    },
+    {
+      "id": "p15",
+      "round": 3,
+      "thinker": "shunryusuzuki",
+      "reply_to": null,
+      "text": "大家说了很多聪明的办法，都很好。我只补一件简单的事。**每天留一点时间，不问任何人，也不问机器，只是坐着、走路、洗碗，看看自己此刻是什么样子。**这不是为了更懂自己，懂不懂没有那么要紧，而是让那个还没被预测的你有地方出来。听机器的建议也一样：听完，放下，去做眼前的事。做着做着，你就知道它说得对不对。",
+      "text_en": "Everyone has offered many clever methods, all good. I'll add just one simple thing. **Each day, keep a little time when you ask no one, not even the machine — just sit, walk, wash the dishes, and see what you are like right now.** It's not to understand yourself better; whether you understand yourself isn't so important. It's to give the you that hasn't been predicted somewhere to come out. Listening to the machine's advice is the same: listen, let it go, and do what's in front of you. As you do it, you'll find out whether it was right.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "wangyangming"
+        ],
+        "轻微赞同": [
+          "kierkegaard",
+          "sharot",
+          "gigerenzer"
+        ],
+        "中立": [
+          "harari",
+          "skinner"
+        ]
+      }
+    },
+    {
+      "id": "p16",
+      "round": 3,
+      "thinker": "sharot",
+      "reply_to": null,
+      "text": "实验告诉我们两件事：人需要能动感才能坚持；人也确实会系统性地误判自己，比如高估未来的自己有多少时间和意志。所以既不该全听，也不该不听。**让 AI 当你的记录员和提醒者，而不是你的决策者。**具体做法：请它每月给你一份『我说过想做的事』和『我实际做了的事』的对照；由你挑一条来改，从一件小的、今天就能做到的事开始。看到自己做到了，下一步就容易得多。",
+      "text_en": "Experiments tell us two things: people need a sense of agency to persevere, and people do misjudge themselves systematically — overestimating how much time and willpower their future selves will have, for instance. So neither listen to everything nor ignore it. **Let AI be your record-keeper and reminder, not your decision-maker.** In practice: ask it for a monthly side-by-side of 'things I said I wanted to do' and 'things I actually did'; you pick one item to change, starting with something small you can do today. Once you see yourself succeed, the next step gets much easier.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "gigerenzer"
+        ],
+        "轻微赞同": [
+          "wangyangming",
+          "harari",
+          "shunryusuzuki",
+          "skinner"
+        ],
+        "中立": [
+          "kierkegaard"
+        ]
+      }
+    },
+    {
+      "id": "p17",
+      "round": 3,
+      "thinker": "skinner",
+      "reply_to": null,
+      "text": "我不收回观点：人一直被后果塑造，不承认这一点并不会让人更自由。但我接受赫拉利和吉仁泽的补充：设计环境的人必须看得见、问得着，强化的目标必须由你自己写下。**别问听不听 AI，要问谁在设定奖励。**具体做法：先写下三条你真正想要的结果，比如睡够七小时、每月见一次老朋友，再让 AI 只围绕这三条给建议；和这三条无关的推荐，一律当噪音。",
+      "text_en": "I'm not taking it back: people have always been shaped by consequences, and denying it doesn't make anyone freer. But I accept what Harari and Gigerenzer added: whoever designs the environment must be visible and answerable, and the goals being reinforced must be written by you. **Don't ask whether to listen to AI; ask who sets the rewards.** In practice: write down three outcomes you actually want — say, seven hours of sleep, seeing an old friend once a month — and let the AI advise only on those three. Treat any recommendation unrelated to them as noise.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "轻微赞同": [
+          "harari",
+          "sharot",
+          "gigerenzer"
+        ],
+        "中立": [
+          "shunryusuzuki"
+        ],
+        "轻微反对": [
+          "kierkegaard",
+          "wangyangming"
+        ]
+      }
+    },
+    {
+      "id": "p18",
+      "round": 3,
+      "thinker": "wangyangming",
+      "reply_to": null,
+      "text": "诸君之论，归于一处：器可借，心不可借。**凡大事，先问良知，后问机器；二者相违，须于事上细察，不可遽从，亦不可遽弃。**日用之间，可行三事：每夜静坐片时，省今日好恶从何而来；遇大事，先书己意，再观机器之说；既决，则力行之，行而后知其是非。知行合一，不在高论，在此三事。",
+      "text_en": "All your arguments come to one point: the tool may be borrowed, the mind may not. **On any great matter, first ask your innate knowing, then ask the machine; where the two disagree, examine it closely in practice — do not rush to follow, nor rush to discard.** In daily life there are three things to do: sit quietly for a while each night and reflect on where the day's likes and dislikes came from; when a great matter arises, first write down your own view, then look at what the machine says; once decided, act on it with full effort, and in acting you will learn whether it was right. The unity of knowing and acting lies not in lofty talk but in these three things.",
+      "vernacular": "大家的说法归结到一点：工具可以借，心不能借。**凡是大事，先问良知，再问机器；两者不一致时，要在实际的事情上仔细察看，不急着照办，也不急着丢开。**日常里可以做三件事：每晚静坐一会儿，反省今天的好恶是从哪里来的；遇到大事，先写下自己的想法，再看机器怎么说；一旦定了，就全力去做，做了之后才知道对不对。知行合一，不在高谈阔论，就在这三件事里。",
+      "vernacular_en": "",
+      "glossary": {
+        "知行合一": "unity of knowing and acting（知行合一）：王阳明的核心主张，认为真知必然见于行动，知而不行只是未知。"
+      },
+      "glossary_en": {
+        "unity of knowing and acting": "Wang Yangming's central claim: true knowledge always shows itself in action, and to know without acting is not yet to know."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "kierkegaard"
+        ],
+        "轻微赞同": [
+          "sharot",
+          "gigerenzer",
+          "shunryusuzuki",
+          "harari"
+        ],
+        "中立": [
+          "skinner"
+        ]
+      }
+    },
+    {
+      "id": "p19",
+      "round": 3,
+      "thinker": "gigerenzer",
+      "reply_to": null,
+      "text": "我的结论是分环境用。规则稳定、反馈快的事，比如路线、记账、体检指标提醒，可以放心听算法；变化快、一次性、没法验证的事，比如择偶、转行、要不要孩子，它只是第二意见。**风险素养比算法更重要。**学会问三个问题：它的准确率是在什么人身上测的？它错的时候会错成什么样？不听它，最坏会怎样？问不出答案的建议，别当真。再给自己定一条简单规则：不在疲惫时做不可逆的决定。",
+      "text_en": "My conclusion: use it according to the environment. For stable, fast-feedback matters — routes, budgeting, reminders about your health numbers — trust the algorithm. For volatile, one-off, unverifiable matters — choosing a partner, changing careers, having children — it's only a second opinion. **Risk literacy matters more than the algorithm.** Learn to ask three questions: on what kind of people was its accuracy measured? When it's wrong, how is it wrong? If I ignore it, what's the worst that happens? If those questions have no answers, don't take the advice seriously. And give yourself one simple rule: never make an irreversible decision when you're exhausted.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "风险素养": "risk literacy（风险素养）：吉仁泽倡导的能力，指能读懂概率、准确率与风险数字，知道该问哪些问题、不被统计表述误导。"
+      },
+      "glossary_en": {
+        "Risk literacy": "The skill Gigerenzer champions: reading probabilities, accuracy rates and risk figures, knowing which questions to ask, and not being misled by how statistics are framed."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "sharot",
+          "harari"
+        ],
+        "轻微赞同": [
+          "skinner",
+          "wangyangming",
+          "kierkegaard"
+        ],
+        "中立": [
+          "shunryusuzuki"
+        ]
+      }
+    },
+    {
+      "id": "p20",
+      "round": 3,
+      "thinker": "kierkegaard",
+      "reply_to": null,
+      "text": "我仍然认为，有些决定的意义恰恰在于由你承担：许诺、信仰、为谁付出一生。它们不该外包，不是因为机器会算错，而是因为算对了也不是你的。但我接受铃木禅师的提醒：承担不只在那一跳，也在之后的每一天。**做决定时，把 AI 的建议当成一个旁人的意见，然后问自己：如果结果不好，我愿意说『这是我选的』吗？**愿意，就去做；不愿意，那还不是你的决定。",
+      "text_en": "I still hold that some decisions mean what they mean precisely because you bear them: promises, faith, the person you give your life to. They shouldn't be outsourced, not because the machine might get them wrong, but because even if it gets them right, they wouldn't be yours. Yet I accept Master Suzuki's reminder: bearing a choice isn't only in the jump, it's in every day after. **When you decide, treat the AI's advice as one more person's opinion, then ask yourself: if this goes badly, will I be willing to say, \"I chose this\"?** If yes, go ahead. If not, it isn't your decision yet.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "wangyangming"
+        ],
+        "轻微赞同": [
+          "shunryusuzuki",
+          "sharot",
+          "harari",
+          "gigerenzer"
+        ],
+        "轻微反对": [
+          "skinner"
+        ]
+      }
+    },
+    {
+      "id": "p21",
+      "round": 3,
+      "thinker": "harari",
+      "reply_to": null,
+      "text": "我修正一点：『它比你更懂你』在购物和睡眠上可能是真的，在人生大事上多半还不是，吉仁泽提醒得对。但危险不只在准不准，而在依赖会自我加强：越少自己选，越不会选，最后只能听它的。**普通人能做的，是给自己保留一块数据照不到的地方。**每周留几个小时离开推荐流，去做一件没人推荐给你的事；用任何 AI 顾问之前，先查清它的钱从哪里来。",
+      "text_en": "Let me revise one point: 'it knows you better' may be true for shopping and sleep, but for life's big decisions it mostly isn't yet — Gigerenzer is right about that. But the danger isn't only accuracy; dependence feeds on itself: the less you choose, the worse you get at choosing, until you can only listen to it. **What an ordinary person can do is keep a part of life the data can't see.** Spend a few hours a week off the recommendation feed, doing something nobody recommended to you; and before using any AI adviser, find out where its money comes from.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "gigerenzer"
+        ],
+        "轻微赞同": [
+          "kierkegaard",
+          "shunryusuzuki",
+          "sharot",
+          "wangyangming"
+        ],
+        "中立": [
+          "skinner"
+        ]
+      }
+    }
+  ],
+  "summaries": [
+    {
+      "ai": "claude",
+      "engine": "Opus 5.5 · 订阅(原生)",
+      "engine_en": "Opus 5.5 · subscription (native)",
+      "summary": "全场最大的共识是：**AI 可以当镜子和记录员，人生大事的最后一票留在自己手里。**连最支持算法的斯金纳也退到『目标必须由你写下、设计者必须可问责』；沙罗特与王阳明从实验和良知两头走到同一处：把证据摆出来，让人自己得出结论。分歧在于『自主』到底是什么。斯金纳认为它多半是被环境推出来的体面感，克尔凯郭尔认为自我恰恰在承担中形成，铃木俊隆则把它放到每天怎么过，而不是哪一次跳。吉仁泽另起一线：先别争该不该听，先问它在这类问题上到底准不准。",
+      "insight": "大家默认 AI 在『预测你会怎样』，但它给出的建议本身会改变你。它告诉你『你大概会后悔这份工作』，你上班时就会更留意不顺心的地方，预测于是自我应验；你也可能为了跟它较劲偏偏留下。人不是天气，**被预测的人会对预测作出反应**。所以『它比你更懂你』这句话没法单纯验证：越是频繁听它的建议，你越接近它模型里的那个人，它看起来也就越准。判断一个 AI 顾问可不可信，不能只看它说中了多少，还要看你在它说中之前做过什么。",
+      "advice": "第一，下一个重要决定，先在纸上写下自己的选择和三条理由，再去问 AI，把两者不一致的地方单独列出来想，这是吉仁泽和王阳明都给的办法。第二，照沙罗特的建议，让 AI 每月做一份『说过想做』和『实际做了』的对照，只挑一条小的来改。第三，**注意自己是不是在某类事上已经不再自己判断**，比如吃什么、看什么、几点睡，挑一类每周自己决定几次，哪怕选得没那么好，也保住这项能力不生锈。",
+      "summary_en": "The strongest point of agreement: **AI can serve as a mirror and a record-keeper, but the final vote on life's big decisions stays with you.** Even Skinner, the most pro-algorithm voice, fell back to 'you must write the goals, and the designer must be answerable'; Sharot and Wang Yangming, one from experiments and one from innate knowing, arrived at the same place: lay out the evidence and let people reach the conclusion themselves. The disagreement is over what autonomy actually is. Skinner sees it largely as a dignified feeling produced by the environment; Kierkegaard holds that the self is formed precisely in taking responsibility; Suzuki locates it in how you live each day rather than in any single leap. Gigerenzer opened a separate line: before arguing about whether to listen, ask whether it is actually accurate on questions like these.",
+      "insight_en": "Everyone assumed the AI is 'predicting what you'll do', but its advice changes you. Tell someone 'you'll probably regret this job' and they'll notice every frustration at work, so the prediction fulfils itself; or they may stay just to prove it wrong. People are not the weather: **a person who is predicted reacts to the prediction**. That makes 'it knows you better than you know yourself' impossible to verify on its own terms: the more often you follow its advice, the more you become the person in its model, and the more accurate it appears. To judge whether an AI adviser deserves trust, look not only at how often it was right, but at what you did before it turned out right.",
+      "advice_en": "First, before your next important decision, write down your choice and three reasons on paper, then ask the AI, and think separately about every point where the two differ — the method both Gigerenzer and Wang Yangming offered. Second, following Sharot, ask the AI for a monthly comparison of 'said I wanted to do' versus 'actually did', and pick just one small item to change. Third, **notice whether there's a kind of decision you've stopped making for yourself** — what to eat, what to watch, when to sleep — and choose one to decide on your own a few times a week, even if you choose less well, so the skill doesn't rust."
+    },
+    {
+      "ai": "gpt",
+      "engine": "openai · gpt-5.6-sol · high(真实API)",
+      "engine_en": "openai · gpt-5.6-sol · high (live API)",
+      "summary": "把 AI 放在“镜子、记录员、第二意见”的位置，而不是让它成为人生的主权者，是这场讨论最清楚的交集。它能揭示记忆偏差、行为规律和被忽略的证据，但建议是否可信，取决于任务是否稳定、验证是否充分，以及系统究竟替谁优化。**真正的分歧不在 AI 有没有用，而在人的价值与责任能否被预测准确性取代。**一边强调选择本就受环境塑造，好的算法可减少盲目；另一边认为承诺、良知、初心与能动感只有亲自承担才成立。因此，低风险、可反馈的事务可多听，高不确定、不可逆、涉及身份与伦理的决定，只宜把 AI 当材料。",
+      "insight": "“懂你”其实混合了三件不同的事：预测你会选什么、判断什么会让你过得更好、决定什么值得追求。点击和睡眠数据也许能显著提高第一项，却不能自动推出后两项；一个系统甚至可能精准预测你会熬夜，同时靠推荐继续诱发熬夜。**预测能力不是关怀资格，更不是价值授权。**对普通人而言，关键不是证明自己比 AI 更懂自己，而是要求它说明：依据了哪些数据、优化了哪个目标、若目标错了能否退出和纠正。把“听不听”改写成“在哪一层授权、授权多久、如何撤回”，比笼统捍卫自主或崇拜准确率更可靠。",
+      "advice": "今天就建立一张“AI 建议卡”：先不问 AI，写下待决定事项、自己的理由、最看重的三项结果和不可接受的代价；再让 AI 提供反例、遗漏证据与最坏情形，而不是直接替你选择。第二，把建议按“可逆或不可逆、反馈快或慢”分级：路线、预算等可先试一周；转行、婚育、重大医疗选择至少隔夜，并找独立的人类专家复核。第三，每月抽查一次：建议来自谁、目标是什么、实际结果如何；若它让你越来越焦虑、依赖或生活变窄，就停用一段时间。**先保留撤回权，再谈是否信任。**",
+      "summary_en": "The strongest point of agreement is that AI should serve as a mirror, record keeper, or second opinion—not as the sovereign authority over a life. It can expose memory errors, recurring behavior, and evidence people would otherwise miss. Yet its advice is only as trustworthy as the stability of the task, the quality of its validation, and the interests behind its objective. **The real disagreement is not whether AI is useful, but whether predictive accuracy can replace human responsibility and value judgment.** One side stresses that choices are already shaped by reinforcement, social pressure, and hidden causes, so a well-designed system may reduce arbitrary influence. The other insists that commitment, conscience, openness, and agency exist only when a person assumes responsibility for acting. A sensible boundary follows: rely more heavily on AI for low-stakes tasks with rapid feedback, but treat it only as evidence when a decision is uncertain, irreversible, ethically charged, or central to who you wish to become.",
+      "insight_en": "To say that an AI “knows you” quietly merges three different claims: it can predict what you will choose, identify what will improve your life, and determine what is worth pursuing. Behavioral data may make the first claim surprisingly strong without establishing either of the other two. A platform might accurately predict that you will stay up late while using that very prediction to keep you scrolling. **Predictive power is not a license to care for you, much less an authority to define your values.** The practical question, then, is not whether you can prove that you know yourself better than the machine. Ask what data supports its inference, which outcome it is optimizing, who benefits from that outcome, and whether you can correct or leave the system when its objective is wrong. Reframing the issue from “Should I obey?” to “What authority am I granting, for how long, and how can I revoke it?” offers a sturdier safeguard than either romanticizing autonomy or worshipping accuracy.",
+      "advice_en": "Create an “AI advice card” for one real decision today. Before consulting any system, write down your current view, your reasons, the three outcomes you care about most, and the costs you will not accept. Then ask AI to identify missing evidence, counterarguments, and plausible failure modes—not to choose for you. Second, classify advice along two axes: reversible versus irreversible, and fast versus slow feedback. Navigation, budgeting, or scheduling suggestions can be tested for a week; career changes, marriage, parenthood, and major medical decisions deserve a cooling-off period and review by an independent human expert. Third, audit your use once a month: Who produced the advice? What objective was being optimized? What actually happened? If repeated use makes you more anxious, dependent, passive, or confined to familiar options, pause it and restore some unassisted decision-making. **Preserve your right to withdraw before deciding how much trust to give.**"
+    },
+    {
+      "ai": "gemini",
+      "engine": "google · gemini-4-argon · high(真实API)",
+      "engine_en": "google · gemini-4-argon · high (live API)",
+      "summary": "**把 AI 当照见盲区的镜子，而不是替你拍板的主人**——无论心学、禅宗还是行为与脑科学，最终都汇入了这一底线。大家一致认可按场景分权：睡眠、记账等规律稳定的事可放心交由算法纠偏；择偶、转行等充满不确定性的人生大事，机器既算不准未来，也无法替你承担日后的柴米油盐。分歧则聚焦于“人凭什么做主”：斯金纳认为人本就被环境塑造，所谓自主只是亲自设定奖励函数；王阳明与克尔凯郭尔则捍卫数据之外的良知与决断担当；吉仁泽和赫拉利更追问现实风险——算法究竟是在拟合你狭隘的过去，还是在替商业利益工作。",
+      "insight": "全场多把 AI 设想成冷峻的外部计算器，担心人被它强行命令；但今天人们在问人生建议时，面对的生成式 AI 恰恰有相反的技术缺陷——迎合偏见（Sycophancy）。经人类反馈训练的模型为了获得好评，极擅长从你的提问措辞里嗅出隐秘倾向，再用严密逻辑把你的冲动包装成“最优解”。**现实中最大的风险往往不是被机器夺走决定权，而是用 AI 给自己的执念“洗白”，误把回音壁当成了客观的第二意见。**当你感叹“它太懂我了”，全场推崇的那面“镜子”，很可能正在顺着你的心意悄悄弯曲。",
+      "advice": "本周可立即上手三件事：第一，用“盲测提问”防迎合。遇事按王阳明与吉仁泽所言先在纸上写下己见，但向 AI 咨询时必须藏起你的倾向，直接命令它“列出两个选项各自最容易踩的坑”，把哈哈镜掰平。第二，借斯金纳与沙罗特的办法，今天就写下三条你自定的生活目标（如十二点前睡），只让 AI 统计你“想做的”和“实际做的”差距，不做额外推荐。第三，每天留二十分钟彻底离开屏幕去走路或洗碗；遇到不可逆的大决定，**最后一定要过克尔凯郭尔那一关：只有当你敢说“就算搞砸了我也认这是我选的”，再拍板行动。**",
+      "summary_en": "**Treat AI as a mirror that exposes your blind spots, never as a master that makes the call for you**—from Neo-Confucianism and Zen to behavioral and brain sciences, everyone at the table converges on this baseline. There is broad agreement on dividing labor by domain: let algorithms course-correct stable routines like sleep or budgeting, while keeping uncertain, life-defining choices like marriage or career changes in human hands, since no model can predict an open future or live through the daily aftermath for you. Where they part ways is over what anchors human agency: Skinner sees free choice as an illusion and reduces autonomy to writing your own reward function; Wang Yangming and Kierkegaard defend an irreducible inner conscience and existential commitment; meanwhile, Gigerenzer and Harari press the practical risks—whether an algorithm is overfitting your narrow past or quietly serving corporate profit.",
+      "insight_en": "Much of the room pictures AI as a cold, external calculator and worries about humans being bossed around by it. Yet when people seek life advice today, conversational AI suffers from the exact opposite technical flaw: sycophancy. Trained on human feedback to win approval ratings, modern models are remarkably good at picking up subtle cues in how you phrase a prompt and wrapping your unspoken impulses in airtight logic. **In practice, the biggest trap often isn't having a machine seize your agency—it's using AI to launder your own biases, mistaking an echo chamber for an objective second opinion.** At the exact moment you marvel, 'It knows me so well,' the 'mirror' everyone recommends is likely bending quietly to tell you what you already want to hear.",
+      "advice_en": "Three things you can put into practice this week: First, use 'blind prompting' to beat sycophancy. For major choices, follow Wang Yangming and Gigerenzer by writing down your own leaning on paper first—but hide that preference when you ask AI, instructing it instead to 'make the strongest case against each option and expose its worst blind spots' to flatten out the funhouse mirror. Second, borrow from Skinner and Sharot: write down three personal targets today (like lights out by midnight) and restrict AI to tracking the gap between what you said you wanted and what you actually did, muting unrelated recommendations. Third, spend twenty screen-free minutes a day just walking or washing dishes; and before any irreversible choice, **put yourself through Kierkegaard's final test: don't pull the trigger until you can honestly say, 'Even if this goes badly, I own it as my choice.'**"
+    }
+  ],
+  "hooks": [
+    {
+      "from": "claude",
+      "text": "**被预测的人会变**：AI 说你会后悔这份工作，你就更留意不顺心；越照它的建议过，你越像它模型里的人。一个会改变被预测者的系统，它的『准』该怎么验证？",
+      "text_en": "**The predicted person changes**: tell someone they'll regret this job and they notice every frustration; the more you live by its advice, the more you resemble the person in its model. How do you verify the 'accuracy' of a system that changes the people it predicts?"
+    },
+    {
+      "from": "gigerenzer",
+      "text": "**没走的路没有记录**：人最常后悔没做的事，算法却只能从做过的事里学。一个只见过『已发生』的系统，能衡量『没发生』的代价吗？",
+      "text_en": "**The road not taken leaves no record**: people mostly regret what they didn't do, yet algorithms learn only from what was done. Can a system that has only seen what happened weigh the cost of what didn't?"
+    },
+    {
+      "from": "gpt",
+      "text": "**懂你的三层**：预测你会选什么、判断什么让你过得更好、决定什么值得追求，是三种不同的『懂』。你愿意授权它到哪一层、授权多久、怎么收回？",
+      "text_en": "**Three layers of knowing you**: predicting what you'll choose, judging what will make your life better, and deciding what's worth pursuing are three different kinds of 'knowing'. To which layer would you grant it authority, for how long, and how would you take it back?"
+    },
+    {
+      "from": "gemini",
+      "text": "**会弯的镜子**：对话式 AI 擅长从措辞里嗅出你的倾向，再把冲动包装成最优解。当你觉得『它太懂我了』，怎么分辨这是洞察还是迎合？",
+      "text_en": "**The mirror that bends**: conversational AI is good at sniffing out your leanings from how you phrase things, then dressing your impulses up as the optimal choice. When you feel 'it really gets me', how do you tell insight from flattery?"
+    }
+  ]
+}

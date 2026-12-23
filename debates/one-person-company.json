@@ -1,0 +1,1136 @@
+{
+  "id": "one-person-company",
+  "question": "有了 AI，一个人就能开一家公司吗？",
+  "question_en": "With AI, can one person run a whole company?",
+  "sub": "AI 能写代码、做客服、跑营销，公司还剩什么非人不可的部分？",
+  "sub_en": "If AI can code, handle support and run marketing, what part of a company still needs people?",
+  "date": "2026-12-23",
+  "participants": [
+    "altman",
+    "williamson",
+    "adamsmith",
+    "schumpeter",
+    "illich",
+    "zhuangzi",
+    "hasson",
+    "ostrom",
+    "durkheim"
+  ],
+  "casting": [
+    {
+      "id": "altman",
+      "reason": "把『一人十亿美元公司』这个预言立在桌上：AI agent 让员工人数不再衡量野心，创始人只剩选题、品味与信任这几件真活。",
+      "reason_en": "Puts the 'one-person billion-dollar company' prediction on the table: AI agents mean headcount no longer measures ambition, leaving the founder with the real work of choosing problems, taste and trust."
+    },
+    {
+      "id": "williamson",
+      "reason": "用交易成本拆这道题：企业为何存在、边界在哪；一人公司把组织写进合同与 API，专用资产与被敲竹杠的风险随之转到供应商身上。",
+      "reason_en": "Takes the question apart with transaction costs: why firms exist and where their boundaries lie. A one-person company writes organization into contracts and APIs, shifting asset specificity and hold-up risk onto its suppliers."
+    },
+    {
+      "id": "adamsmith",
+      "reason": "从别针工厂讲分工与市场：AI 让分工的另一端不必是人，也许能把被零碎工序磨钝的人还原成完整的人；信誉是最难抄的资产。",
+      "reason_en": "Starts from the pin factory on the division of labour and the market: AI means the other end of the division needn't be a person, which may make whole again people dulled by fragmentary tasks; reputation is the asset hardest to copy."
+    },
+    {
+      "id": "schumpeter",
+      "reason": "以企业家与创造性毁灭看一人公司：既可能复兴个体企业家，也可能只是喂养少数模型巨头的蜂群；护城河一个周末就能被抄走。",
+      "reason_en": "Views the one-person company through the entrepreneur and creative destruction: it may revive the individual entrepreneur, or merely be a swarm feeding a few model giants; a moat can be copied in a weekend."
+    },
+    {
+      "id": "illich",
+      "reason": "追问工具归谁掌控：大脑、渠道、收款都租来的一人公司谈不上独立；当每个行当都默认有 AI，就成了根本垄断。",
+      "reason_en": "Asks who controls the tools: a one-person company whose brain, channels and payments are all rented can hardly be called independent, and once every trade assumes AI, it becomes a radical monopoly."
+    },
+    {
+      "id": "zhuangzi",
+      "reason": "以汉阴丈人『有机械者必有机心』和庖丁解牛发问：是人在用器，还是器在用人；鹪鹩一枝，何必十亿。",
+      "reason_en": "Asks, through the Hanyin gardener's 'clever machines breed a scheming mind' and Cook Ding's ox, whether people use their tools or the tools use them; a wren needs only one branch, so why a billion?"
+    },
+    {
+      "id": "hasson",
+      "reason": "从讲者—听者的神经耦合说团队的价值：不只是分摊任务，而是让几个大脑对同一件事达成同一种解读；一人公司最先缺的是校准。",
+      "reason_en": "Draws on speaker-listener neural coupling to locate a team's value: not just dividing tasks but getting several brains to share one interpretation; what a solo founder lacks first is calibration."
+    },
+    {
+      "id": "ostrom",
+      "reason": "用灌溉渠与渔场的自治经验指出：协调问题只是从公司内部搬到公司之间；单干的人也能结成有规矩的共同体。",
+      "reason_en": "Uses the self-governed canals and fisheries she studied to argue that coordination problems only move from inside the firm to between firms, and that people working alone can still form rule-bound communities."
+    },
+    {
+      "id": "durkheim",
+      "reason": "从分工与有机团结看：同事不只是成本，也是规范与承认的来源；他担心的不是一人公司，而是没有职业团体托底的一人社会。",
+      "reason_en": "Sees it through the division of labour and organic solidarity: colleagues are not only a cost but a source of norms and recognition; what worries him is not the one-person company but a one-person society with no occupational groups beneath it."
+    }
+  ],
+  "posts": [
+    {
+      "id": "p01",
+      "round": 1,
+      "thinker": "altman",
+      "reply_to": null,
+      "text": "我和几位 CEO 朋友打过一个赌：第一家只有一个人的十亿美元公司，什么时候出现。我的判断是不远了。过去创业要先雇工程师、客服、市场，再融资养活他们；现在一个人带着一组 AI agent，就能写代码、回邮件、投广告、算账。**员工人数将不再是野心的单位。**难的部分会变成：选对问题、有品味、让人信你。这些一直是创始人的活儿，只是以前被管理琐事淹没了。",
+      "text_en": "Some CEO friends and I have a betting pool on when the first one-person billion-dollar company will appear. My guess: not long. Starting a company used to mean hiring engineers, support staff and marketers, then raising money to pay them. Now one person with a set of AI agents can write code, answer email, run ads and do the books. **Headcount will stop being the unit of ambition.** The hard parts become choosing the right problem, having taste, and getting people to trust you. Those were always the founder's job; they just used to be buried under management chores.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "AI agent": "AI agent（智能体）：能自己拆解任务、调用工具、连续执行多步操作的 AI 程序，不只是一问一答的聊天机器人。"
+      },
+      "glossary_en": {
+        "AI agents": "AI programs that break a task into steps, call tools and carry out multi-step work on their own, rather than just answering one prompt at a time."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "schumpeter"
+        ],
+        "轻微赞同": [
+          "adamsmith"
+        ],
+        "疑惑": [
+          "williamson",
+          "hasson"
+        ],
+        "轻微反对": [
+          "ostrom",
+          "durkheim"
+        ],
+        "强烈反对": [
+          "illich"
+        ],
+        "中立": [
+          "zhuangzi"
+        ]
+      }
+    },
+    {
+      "id": "p02",
+      "round": 1,
+      "thinker": "williamson",
+      "reply_to": null,
+      "text": "先问一个老问题：既然市场能买到一切，为什么还有企业？科斯和我的回答是交易成本。人理性有限、会投机，合同写不全；一旦投入了只在某段关系里值钱的专用资产，就怕对方敲竹杠，于是干脆把那件事收进公司自己做。AI 同时压低了公司内外的协调成本，边界往哪移还不一定。**一人公司不是没有组织，而是把组织写进了一堆合同和 API 里。**",
+      "text_en": "Start with an old question: if the market can sell you everything, why do firms exist at all? Coase's answer, and mine, is transaction costs. People are boundedly rational and sometimes opportunistic, and contracts are never complete. Once you've sunk specific assets, investments that are worth something only inside one relationship, you fear being held up, so you bring that activity inside the firm. AI cuts coordination costs both inside and outside the firm, so it isn't yet clear which way the boundary will move. **A one-person company isn't a company without organization; it's organization written into a stack of contracts and APIs.**",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "交易成本": "transaction costs（交易成本）：做一笔交易时，寻找对象、谈判、签约、监督履约所要付出的代价。科斯 1937 年据此解释企业为何存在：当在市场上买比在内部做更贵，就自己做。",
+        "专用资产": "specific assets（专用资产）：只在某一段合作关系里才值钱的投入，比如专为一个客户改造的生产线。一旦投下去就很难挪作他用。",
+        "敲竹杠": "hold-up（敲竹杠）：一方投入专用资产后被锁住，另一方趁机要求改价、改条件。"
+      },
+      "glossary_en": {
+        "transaction costs": "The costs of making a deal: finding a partner, negotiating, writing the contract, and monitoring that it's honored. Coase used them in 1937 to explain why firms exist: when buying on the market costs more than doing it in-house, you do it in-house.",
+        "specific assets": "Investments that are valuable only within one particular relationship, such as a production line rebuilt for a single customer; once made, they are hard to redeploy.",
+        "held up": "From 'hold-up': after one party has sunk specific assets and is locked in, the other exploits that to demand better prices or terms."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "ostrom"
+        ],
+        "轻微赞同": [
+          "schumpeter",
+          "adamsmith"
+        ],
+        "中立": [
+          "durkheim",
+          "hasson"
+        ],
+        "轻微反对": [
+          "altman"
+        ],
+        "疑惑": [
+          "zhuangzi"
+        ]
+      }
+    },
+    {
+      "id": "p03",
+      "round": 1,
+      "thinker": "adamsmith",
+      "reply_to": null,
+      "text": "我在《国富论》开篇写过别针工厂：一个人独做，一天做不出二十枚；十个人分工，一天能做四万八千枚。分工是财富之源，而分工受市场大小的限制。如今分工的另一端可以不是人，这是新事。但我也写过，一辈子只做几个简单动作的人，会变得愚钝。**若 AI 接走了零碎的工序，人终于有机会重新做一个完整的人。**前提是省下的时间，别又被另一种单调吞掉。",
+      "text_en": "I opened The Wealth of Nations with a pin factory: one man working alone could scarcely make twenty pins a day; ten men dividing the work made forty-eight thousand. The division of labour is the source of wealth, and it is limited by the extent of the market. That the other end of the division need no longer be a person is something new. But I also wrote that a man who spends his life performing a few simple operations grows as stupid as it is possible for a human creature to become. **If AI takes over the fragmentary tasks, people may finally get to be whole again.** Provided the hours saved aren't swallowed by some other monotony.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "别针工厂": "pin factory（别针工厂）：《国富论》第一章的例子，制作一枚别针被拆成约十八道工序，用来说明分工如何成倍提高生产率。"
+      },
+      "glossary_en": {
+        "pin factory": "The example in the first chapter of The Wealth of Nations: making a pin is split into about eighteen distinct operations, showing how the division of labour multiplies productivity."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "durkheim"
+        ],
+        "轻微赞同": [
+          "altman",
+          "hasson",
+          "ostrom"
+        ],
+        "中立": [
+          "williamson",
+          "schumpeter"
+        ],
+        "轻微反对": [
+          "illich"
+        ],
+        "疑惑": [
+          "zhuangzi"
+        ]
+      }
+    },
+    {
+      "id": "p04",
+      "round": 1,
+      "thinker": "schumpeter",
+      "reply_to": null,
+      "text": "经济前进，靠的是企业家把旧要素做出新组合，再用创造性毁灭冲垮老结构。我晚年担心过，创新会被大公司的研发部门官僚化，企业家这个角色会过时。AI 可能证明我错了：一个人就能试十种新组合。也可能证明我对了：**真正掌握新组合原料的，是那几家训练大模型的巨头。**一人公司是蜂群，蜂后住在别处。",
+      "text_en": "The economy moves forward when entrepreneurs make new combinations of old inputs and creative destruction sweeps the old structures away. Late in life I worried that innovation would be bureaucratized inside big corporations' R&D departments, making the entrepreneur obsolete. AI might prove me wrong: one person can now try ten new combinations. Or it might prove me right: **the raw material for new combinations is held by the few giants that train the big models.** One-person companies are a swarm; the queen lives somewhere else.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "新组合": "new combinations（新组合）：熊彼特对创新的定义，把已有的生产要素用新方式组合起来，如新产品、新工艺、新市场、新的组织方式。",
+        "创造性毁灭": "creative destruction（创造性毁灭）：新企业、新技术不断取代旧的，资本主义就在这种破坏中更新自己。"
+      },
+      "glossary_en": {
+        "new combinations": "Schumpeter's definition of innovation: putting existing means of production together in new ways, whether a new product, process, market or form of organization.",
+        "creative destruction": "The process by which new firms and technologies keep displacing old ones; capitalism renews itself through this destruction."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "illich"
+        ],
+        "轻微赞同": [
+          "williamson",
+          "durkheim"
+        ],
+        "中立": [
+          "adamsmith"
+        ],
+        "轻微反对": [
+          "altman"
+        ],
+        "疑惑": [
+          "ostrom"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "round": 1,
+      "thinker": "illich",
+      "reply_to": null,
+      "text": "我关心的是工具归谁掌控。欢愉的工具让人自己决定做什么、怎么做；工具一旦超过某个规模，就会反过来规定人的生活。一家一人公司，大脑租自三家模型公司，渠道靠两家平台，收款靠一家支付，它独立在哪里？**把雇佣关系换成订阅关系，不等于自由。**更别说『创业者』这个光鲜头衔，常常掩盖的是没有社保、没有同事、没人兜底。",
+      "text_en": "What I care about is who controls the tools. Convivial tools let people decide for themselves what to do and how; past a certain scale, a tool starts dictating how people live. A one-person company that rents its brain from three model companies, reaches customers through two platforms and gets paid through one payment processor: where exactly is its independence? **Swapping employment for subscriptions is not freedom.** And the shiny title of 'founder' often hides the lack of health insurance, colleagues, or anyone to catch you.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "欢愉的工具": "tools for conviviality（欢愉的工具）：伊里奇 1973 年同名书的概念，指人能自主掌握、按自己的目的使用，而不被它反过来支配的工具，如自行车、图书馆。"
+      },
+      "glossary_en": {
+        "Convivial tools": "Illich's idea from Tools for Conviviality (1973): tools people can master and use for their own purposes without being dominated by them, such as the bicycle or the library."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "zhuangzi",
+          "durkheim"
+        ],
+        "轻微赞同": [
+          "schumpeter"
+        ],
+        "中立": [
+          "hasson"
+        ],
+        "轻微反对": [
+          "adamsmith",
+          "ostrom"
+        ],
+        "强烈反对": [
+          "altman"
+        ],
+        "疑惑": [
+          "williamson"
+        ]
+      }
+    },
+    {
+      "id": "p06",
+      "round": 1,
+      "thinker": "zhuangzi",
+      "reply_to": null,
+      "text": "子贡过汉阴，见丈人抱瓮而灌，教以桔槔，曰：『一日浸百畦，用力甚寡而见功多。』丈人笑曰：『**有机械者必有机事，有机事者必有机心。**』今之一人而役万机者，其畦固多矣，其心亦尽为机矣。吾不禁人用桔槔，独问：桔槔用汝，抑汝用桔槔？",
+      "text_en": "Zigong, passing through Hanyin, saw an old man carrying water to his garden in a jar. He told him about the well-sweep: 'It waters a hundred plots a day; little effort, great results.' The old man laughed: '**Where there are clever machines there will be clever business, and where there is clever business there will be a scheming mind.**' Today one person drives ten thousand machines. Many plots get watered, true, and the heart turns entirely into machinery. I don't forbid anyone the well-sweep. I only ask: are you using it, or is it using you?",
+      "vernacular": "子贡路过汉阴，看见一位老人抱着瓦罐浇菜园，就教他用桔槔，说：『一天能浇一百畦，力气用得少，功效却大。』老人笑道：『**有了机巧的器械，就会有机巧的事务；有了机巧的事务，就会生出机巧的心。**』如今一个人驱使成千上万台机器，菜畦当然浇得多了，心却也整个变成了机关算计。我不拦人用桔槔，只想问一句：是你在用桔槔，还是桔槔在用你？",
+      "vernacular_en": "",
+      "glossary": {
+        "桔槔": "shadoof（桔槔）：古代利用杠杆原理从井里汲水的工具，一端挂水桶、一端坠重物，省力得多。",
+        "机心": "scheming mind（机心）：庄子《天地》篇语，指被机巧算计占满、失去质朴的心。"
+      },
+      "glossary_en": {
+        "well-sweep": "A shadoof: an ancient lever for lifting water from a well, with a bucket on one end and a counterweight on the other.",
+        "scheming mind": "From the 'Heaven and Earth' chapter of the Zhuangzi: a mind so taken over by cleverness and calculation that it loses its simplicity."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "illich"
+        ],
+        "轻微赞同": [
+          "hasson",
+          "durkheim"
+        ],
+        "中立": [
+          "ostrom"
+        ],
+        "轻微反对": [
+          "adamsmith",
+          "williamson"
+        ],
+        "强烈反对": [
+          "altman"
+        ],
+        "疑惑": [
+          "schumpeter"
+        ]
+      }
+    },
+    {
+      "id": "p07",
+      "round": 1,
+      "thinker": "hasson",
+      "reply_to": null,
+      "text": "我的实验室测过：一个人讲故事，听者的大脑会跟着讲者同步起伏，理解越好、耦合越强，理解最好的人还会提前一拍。团队的价值不只是分摊任务，**更是让几个大脑对『我们到底在做什么』达成同一种解读。**AI 能生成文字，但它不会在你说错时皱眉，也不会换个背景把你的想法重新理解一遍。一个人做公司，最先缺的可能不是人手，而是校准。",
+      "text_en": "My lab has measured it: when someone tells a story, the listener's brain rises and falls in step with the speaker's. The better the understanding, the stronger the coupling, and the best listeners even run slightly ahead. A team's value isn't just splitting up tasks; **it's getting several brains to share one interpretation of what we're actually doing.** AI can generate text, but it doesn't frown when you've got something wrong, and it doesn't re-read your idea against a different background. What a solo founder lacks first may not be hands but calibration.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "耦合": "neural coupling（神经耦合）：哈森团队用脑成像发现，讲者与听者的脑活动会在时间上相互对应，耦合强弱与理解程度相关。"
+      },
+      "glossary_en": {
+        "coupling": "Neural coupling: Hasson's brain-imaging finding that a speaker's and a listener's brain activity line up in time, with stronger coupling going along with better understanding."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "durkheim"
+        ],
+        "轻微赞同": [
+          "ostrom",
+          "adamsmith"
+        ],
+        "中立": [
+          "williamson"
+        ],
+        "轻微反对": [
+          "altman"
+        ],
+        "疑惑": [
+          "schumpeter",
+          "zhuangzi"
+        ]
+      }
+    },
+    {
+      "id": "p08",
+      "round": 1,
+      "thinker": "ostrom",
+      "reply_to": null,
+      "text": "我研究过尼泊尔的灌溉渠：农民自己修、自己定规矩的渠，常常比政府用水泥建的更好用。教训是，组织不只有『公司』和『市场』两种。一人公司也离不开别人：供应商、用户、同行、共享的开源代码。**协调问题没有消失，只是从公司内部搬到了公司之间。**谁来定规则、谁来监督、出了纠纷找谁，这些问题都还在，只是需要新答案。",
+      "text_en": "I've studied irrigation canals in Nepal: systems that farmers built and governed themselves often worked better than the concrete ones built by the government. The lesson is that organization comes in more than two shapes, 'firm' and 'market.' A one-person company still depends on others: suppliers, users, peers, shared open-source code. **The coordination problem hasn't gone away; it has moved from inside the firm to between firms.** Who sets the rules, who monitors, whom you turn to in a dispute: those questions are all still there, and they need new answers.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "williamson",
+          "durkheim"
+        ],
+        "轻微赞同": [
+          "hasson",
+          "illich"
+        ],
+        "中立": [
+          "adamsmith"
+        ],
+        "轻微反对": [
+          "altman"
+        ],
+        "疑惑": [
+          "zhuangzi"
+        ]
+      }
+    },
+    {
+      "id": "p09",
+      "round": 1,
+      "thinker": "durkheim",
+      "reply_to": null,
+      "text": "斯密看见分工带来财富，我看见分工带来团结。传统社会靠『大家一样』维系，现代社会靠『大家不同、彼此需要』维系，我称之为有机团结。同事不只是成本，也是你每天确认规范、获得承认的地方。**一个人和一万个程序打交道，却不属于任何群体，这正是失范的温床。**我不反对一人公司，我担心的是一人社会。",
+      "text_en": "Smith saw the division of labour producing wealth; I saw it producing solidarity. Traditional societies were held together by likeness; modern ones are held together by difference and mutual need, which I called organic solidarity. Colleagues aren't just a cost: they are where you check the norms every day and get recognized. **Dealing with ten thousand programs while belonging to no group is a breeding ground for anomie.** I don't object to one-person companies. What worries me is a one-person society.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "有机团结": "organic solidarity（有机团结）：涂尔干《社会分工论》的概念，现代社会里人各司其职、彼此依赖，由差异而非相似把社会连在一起。",
+        "失范": "anomie（失范）：规范缺席或失灵，人不知道该追求什么、到哪里为止，由此生出焦虑与失落。"
+      },
+      "glossary_en": {
+        "organic solidarity": "From Durkheim's The Division of Labour in Society: in modern societies people specialize and depend on one another, so difference rather than likeness binds society together.",
+        "anomie": "A state in which norms are absent or break down, so people no longer know what to strive for or where to stop, breeding anxiety and disorientation."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "illich",
+          "hasson"
+        ],
+        "轻微赞同": [
+          "ostrom",
+          "zhuangzi"
+        ],
+        "中立": [
+          "williamson"
+        ],
+        "轻微反对": [
+          "adamsmith",
+          "altman"
+        ],
+        "疑惑": [
+          "schumpeter"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "round": 2,
+      "thinker": "williamson",
+      "reply_to": "p01",
+      "text": "@奥特曼 你说员工人数不再是野心的单位，我同意，但成本没消失。你的工作流在某一家模型上调得越细，数据、提示词、自动化流程就越专用，换供应商就越贵。这就是资产专用性。**你不是没有员工，你是把员工外包给了一家能单方面改价的供应商。**对方涨价或改条款，你只能接受。真正的一人公司，得先学会给自己的依赖留退路。",
+      "text_en": "@Altman You say headcount stops being the unit of ambition. Agreed, but the costs haven't gone anywhere. The more finely your workflow is tuned to one model provider, the more specific your data, prompts and automations become, and the more it costs to switch. That's asset specificity. **You don't have zero employees; you've outsourced them to a supplier who can change the price unilaterally.** When it raises prices or rewrites its terms, you take it. A real one-person company first has to learn to build itself an exit from its dependencies.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "资产专用性": "asset specificity（资产专用性）：一项投入只适用于某一特定交易对象的程度，越高就越容易被对方锁住。"
+      },
+      "glossary_en": {
+        "asset specificity": "The degree to which an investment is tied to one particular trading partner; the higher it is, the easier it is to get locked in."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "illich",
+          "ostrom"
+        ],
+        "轻微赞同": [
+          "schumpeter",
+          "durkheim"
+        ],
+        "中立": [
+          "adamsmith"
+        ],
+        "轻微反对": [
+          "altman"
+        ],
+        "疑惑": [
+          "zhuangzi"
+        ]
+      }
+    },
+    {
+      "id": "p11",
+      "round": 2,
+      "thinker": "altman",
+      "reply_to": "p05",
+      "text": "@伊里奇 依赖是真的，但看趋势：同等能力的 AI，使用成本大约每年降一个数量级，开源模型也在追。二十年前开一家软件公司，要几百万融资和一屋子人；今天一个县城里的人，用一台笔记本就能试。**过去被挡在门外的，正是雇不起人的普通人。**订阅当然有风险，所以别只押一家。但比起『先说服投资人才能开始』，这已经是巨大的解放。",
+      "text_en": "@Illich The dependence is real, but look at the trend: the cost of using AI at a given level of capability falls by roughly an order of magnitude a year, and open models keep catching up. Twenty years ago a software company took millions in funding and a room full of people. Today someone in a small town can give it a go with a laptop. **The people who used to be shut out were exactly the ordinary people who couldn't afford to hire.** Subscriptions carry risk, so don't bet on a single vendor. But compared with 'first convince an investor, then you can start,' this is an enormous liberation.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "schumpeter"
+        ],
+        "轻微赞同": [
+          "adamsmith"
+        ],
+        "中立": [
+          "ostrom",
+          "hasson"
+        ],
+        "轻微反对": [
+          "williamson",
+          "durkheim"
+        ],
+        "强烈反对": [
+          "illich"
+        ],
+        "疑惑": [
+          "zhuangzi"
+        ]
+      }
+    },
+    {
+      "id": "p12",
+      "round": 2,
+      "thinker": "illich",
+      "reply_to": "p11",
+      "text": "@奥特曼 便宜不等于欢愉。汽车也越来越便宜，可城市一旦按汽车来规划，走路就不再是一种选择，我管这叫根本垄断。**当每个行当都默认你有 AI，不用 AI 的人就不是选择了另一种做法，而是被淘汰。**县城青年拿到的不是一把自己的锤子，而是一张随时可能涨价的会员卡。价格降了十倍，退出的门也在悄悄变窄。",
+      "text_en": "@Altman Cheap is not the same as convivial. Cars kept getting cheaper too, but once cities are planned around cars, walking stops being an option. I call that a radical monopoly. **When every trade assumes you have AI, someone without it hasn't chosen another way of working; they've been pushed out.** What the small-town kid gets isn't a hammer of their own but a membership card whose price can go up at any time. The price drops tenfold, and the exit quietly narrows.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "根本垄断": "radical monopoly（根本垄断）：伊里奇的概念，不是某家公司垄断市场，而是某一类产品垄断了满足需求的方式，让替代做法变得不可能，如城市里的汽车之于出行。"
+      },
+      "glossary_en": {
+        "radical monopoly": "Illich's term: not one company dominating a market, but one kind of product monopolizing the way a need can be met, so that alternatives become impossible, as with cars and getting around a city."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "zhuangzi"
+        ],
+        "轻微赞同": [
+          "durkheim",
+          "williamson"
+        ],
+        "中立": [
+          "hasson"
+        ],
+        "轻微反对": [
+          "ostrom",
+          "adamsmith"
+        ],
+        "强烈反对": [
+          "altman"
+        ],
+        "疑惑": [
+          "schumpeter"
+        ]
+      }
+    },
+    {
+      "id": "p13",
+      "round": 2,
+      "thinker": "schumpeter",
+      "reply_to": "p02",
+      "text": "@威廉姆森 交易成本解释了企业为什么存在，却解释不了它为什么会死。企业家的活儿不是把成本压到最低，而是做出别人没想到的组合。不过我也要给奥特曼补一刀：**一个周末就能做出的产品，别人也能一个周末抄走。**护城河变浅，创造性毁灭会快到连毁灭者自己也吞掉。一人公司的平均寿命，可能比它的估值更值得关注。",
+      "text_en": "@Williamson Transaction costs explain why firms exist, but not why they die. The entrepreneur's job isn't driving costs down; it's making combinations nobody else thought of. But let me add a jab for Altman: **what one person can build in a weekend, someone else can copy in a weekend.** Moats get shallower, and creative destruction can move fast enough to swallow the destroyers too. The average lifespan of a one-person company may deserve more attention than its valuation.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "illich"
+        ],
+        "轻微赞同": [
+          "williamson",
+          "adamsmith",
+          "ostrom"
+        ],
+        "中立": [
+          "durkheim",
+          "hasson"
+        ],
+        "轻微反对": [
+          "altman"
+        ],
+        "疑惑": [
+          "zhuangzi"
+        ]
+      }
+    },
+    {
+      "id": "p14",
+      "round": 2,
+      "thinker": "adamsmith",
+      "reply_to": "p13",
+      "text": "@熊彼特 抄得快，价格就跌到成本附近，这对买东西的人是好事。我们的晚餐并非来自屠夫和面包师的恩惠，而是出于他们对自身利益的关心，竞争让这份自利惠及众人。可当产品人人能做，难抄的还剩什么？信誉。**人们愿意跟讲公道、守承诺的人做长期买卖，这件事 AI 替你做不了。**一人公司最值钱的资产，可能是你的名字。",
+      "text_en": "@Schumpeter If copying is fast, prices fall toward cost, which is good news for buyers. It is not from the benevolence of the butcher or the baker that we expect our dinner, but from their regard to their own interest; competition turns that self-interest to everyone's benefit. But when anyone can make the product, what is left that's hard to copy? Reputation. **People keep doing business with someone who deals fairly and keeps their word, and AI can't do that for you.** A one-person company's most valuable asset may be your own name.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "durkheim"
+        ],
+        "轻微赞同": [
+          "altman",
+          "hasson",
+          "williamson"
+        ],
+        "中立": [
+          "ostrom"
+        ],
+        "轻微反对": [
+          "schumpeter"
+        ],
+        "疑惑": [
+          "illich",
+          "zhuangzi"
+        ]
+      }
+    },
+    {
+      "id": "p15",
+      "round": 2,
+      "thinker": "hasson",
+      "reply_to": "p01",
+      "text": "@奥特曼 你说难的部分是选问题和品味。可品味恰恰是在跟人碰撞中校准的。我们给两组人听同一个故事、只换掉背景信息，他们的脑活动就分开了：**对齐的是解读，不是字句。**AI agent 照你的指令执行，会忠实地放大你的偏见。一个没人跟你争的创始人，很容易在自己的回音里越走越远，而且每一步都很高效。",
+      "text_en": "@Altman You say the hard parts are choosing problems and having taste. But taste is exactly what gets calibrated by colliding with other people. We had two groups hear the same story with only the background information changed, and their brain activity diverged: **what aligns is the interpretation, not the words.** AI agents carry out your instructions and will faithfully amplify your biases. A founder nobody argues with can easily wander deeper and deeper into their own echo, and very efficiently at every step.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "durkheim"
+        ],
+        "轻微赞同": [
+          "ostrom",
+          "zhuangzi",
+          "williamson"
+        ],
+        "中立": [
+          "adamsmith",
+          "schumpeter"
+        ],
+        "轻微反对": [
+          "altman"
+        ],
+        "疑惑": [
+          "illich"
+        ]
+      }
+    },
+    {
+      "id": "p16",
+      "round": 2,
+      "thinker": "zhuangzi",
+      "reply_to": "p11",
+      "text": "庖丁为文惠君解牛，曰：『良庖岁更刀，割也；族庖月更刀，折也。今臣之刀十九年矣，所解数千牛矣，而刀刃若新发于硎。』**彼节者有间，而刀刃者无厚。**子言器岁降其价十倍，吾所问者不在刀之贵贱，而在执刀者知其间否。不知其间，则月易其刀，亦月折之耳。",
+      "text_en": "Cook Ding, carving an ox for Lord Wenhui, said: 'A good cook changes his knife once a year, because he cuts. An ordinary cook changes it once a month, because he hacks. I've had this knife for nineteen years and carved thousands of oxen, and its edge is as fresh as if it had just come off the whetstone.' **There are spaces between the joints, and the edge of the blade has no thickness.** You say the tools get ten times cheaper each year. My question isn't what the knife costs but whether the hand holding it sees the spaces. Miss them, and you'll buy a new knife every month and ruin one every month.",
+      "vernacular": "庖丁替文惠君宰牛，说：『好厨子一年换一把刀，因为他用刀去割；普通厨子一个月换一把刀，因为他用刀去砍。我这把刀用了十九年，宰了几千头牛，刀刃还像刚在磨刀石上磨过一样。』**牛的骨节之间有缝隙，而刀刃薄得几乎没有厚度。**你说工具每年降价十倍，我问的不是刀贵不贵，而是拿刀的人看不看得见那条缝。看不见缝，就算每个月换一把新刀，也不过每个月砍坏一把。",
+      "vernacular_en": "",
+      "glossary": {
+        "硎": "whetstone（硎）：磨刀石。"
+      },
+      "glossary_en": {
+        "whetstone": "A stone used for sharpening blades."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "hasson"
+        ],
+        "轻微赞同": [
+          "adamsmith",
+          "illich"
+        ],
+        "中立": [
+          "durkheim",
+          "ostrom"
+        ],
+        "轻微反对": [
+          "altman"
+        ],
+        "疑惑": [
+          "williamson",
+          "schumpeter"
+        ]
+      }
+    },
+    {
+      "id": "p17",
+      "round": 2,
+      "thinker": "ostrom",
+      "reply_to": "p12",
+      "text": "@伊里奇 你说的风险我在很多渔场见过，但结局并不只有被垄断这一种。土耳其阿拉尼亚的渔民没有等政府，也没有交给大公司，他们把渔点编号、每年抽签轮换、互相监督。**单打独斗的人，也可以结成自治的共同体。**几十家一人公司完全可以共用一套开源工具、一份合同模板、一位纠纷调解人。不是公司和平台二选一，中间有很大的空间。",
+      "text_en": "@Illich I've seen the risk you describe in many fisheries, but monopoly isn't the only possible ending. The fishers of Alanya, in Turkey, didn't wait for the government or hand things over to a big company: they numbered the fishing spots, rotated them by lottery each season, and kept an eye on one another. **People who work alone can still form self-governing communities.** Dozens of one-person companies could share a set of open-source tools, a contract template, a dispute mediator. It isn't a choice between firm and platform; there's a lot of room in between.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "durkheim"
+        ],
+        "轻微赞同": [
+          "williamson",
+          "hasson",
+          "illich",
+          "altman"
+        ],
+        "中立": [
+          "schumpeter",
+          "adamsmith"
+        ],
+        "疑惑": [
+          "zhuangzi"
+        ]
+      }
+    },
+    {
+      "id": "p18",
+      "round": 2,
+      "thinker": "durkheim",
+      "reply_to": "p14",
+      "text": "@斯密 你说信誉是最难抄的资产，我同意，但信誉不是一个人的私产，它要靠一个共同体来认定、记住、惩罚失信。中世纪的行会就做这件事。**没有职业团体，个人的信誉就只剩平台上的星级评分，而星级由平台说了算。**我早就主张，现代社会需要重建职业团体，给原子化的个人提供规范与归属。一人公司更需要它们。",
+      "text_en": "@Smith You say reputation is the hardest asset to copy. Agreed, but reputation isn't private property. A community has to recognize it, remember it, and punish broken promises; medieval guilds did exactly that. **Without occupational groups, a person's reputation shrinks to a star rating on a platform, and the platform owns the stars.** I argued long ago that modern society needs to rebuild occupational groups to give atomized individuals norms and belonging. One-person companies need them even more.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "职业团体": "occupational groups（职业团体）：涂尔干在《社会分工论》第二版序言中主张重建的同业组织，介于国家与个人之间，为一个行业立规范、给成员归属。"
+      },
+      "glossary_en": {
+        "occupational groups": "The professional bodies Durkheim called for in the preface to the second edition of The Division of Labour in Society: organizations between the state and the individual that set a trade's norms and give members a sense of belonging."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "ostrom"
+        ],
+        "轻微赞同": [
+          "illich",
+          "hasson",
+          "adamsmith"
+        ],
+        "中立": [
+          "williamson",
+          "zhuangzi"
+        ],
+        "轻微反对": [
+          "altman",
+          "schumpeter"
+        ]
+      }
+    },
+    {
+      "id": "p19",
+      "round": 3,
+      "thinker": "altman",
+      "reply_to": null,
+      "text": "听下来，我愿意修正一点：一人公司不是一个人，而是一个人加一张关系网和一套工具。给普通人的建议：**先从你最熟悉的一个痛点开始，而不是从『开公司』开始。**把上班时反复遇到、别人愿意掏钱解决的麻烦写下来；用 AI 花两个周末做出最粗的版本，拿去问十个真实用户；有人付钱再加码，没人付就换题。同时照威廉姆森说的，至少备好一家替代供应商。",
+      "text_en": "Having listened, I'll revise one thing: a one-person company isn't one person; it's one person plus a network of relationships and a set of tools. My advice for ordinary people: **start from a pain point you know well, not from 'starting a company.'** Write down the problems you run into again and again at work that others would pay to have solved. Spend two weekends building the roughest version with AI, then show it to ten real users. If someone pays, double down; if no one does, pick another problem. And, as Williamson says, line up at least one backup supplier.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "轻微赞同": [
+          "schumpeter",
+          "williamson",
+          "ostrom",
+          "hasson"
+        ],
+        "中立": [
+          "adamsmith",
+          "durkheim"
+        ],
+        "轻微反对": [
+          "illich"
+        ],
+        "疑惑": [
+          "zhuangzi"
+        ]
+      }
+    },
+    {
+      "id": "p20",
+      "round": 3,
+      "thinker": "williamson",
+      "reply_to": null,
+      "text": "我的结论是：AI 不会消灭组织，它会改变组织的形态，从雇佣变成合同。所以一人公司的核心功课，是治理自己的依赖。**给每一项关键依赖问一句：它明天涨价一倍或者停服，我还能撑多久？**具体做法：数据定期导出成通用格式；关键流程别只绑一家模型；跟大客户签书面合同，写清付款和退出条款；最专用、最难替换的那一环，留在自己手里。",
+      "text_en": "My conclusion: AI won't abolish organization; it will change its form, from employment to contract. So the core homework of a one-person company is governing its own dependencies. **For every critical dependency, ask: if it doubled its price or shut down tomorrow, how long could I hold out?** In practice: export your data regularly in standard formats; don't tie key workflows to a single model; sign written contracts with big clients that spell out payment and exit terms; and keep the most specific, hardest-to-replace piece in your own hands.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "ostrom"
+        ],
+        "轻微赞同": [
+          "altman",
+          "illich",
+          "schumpeter"
+        ],
+        "中立": [
+          "adamsmith",
+          "hasson",
+          "durkheim"
+        ],
+        "疑惑": [
+          "zhuangzi"
+        ]
+      }
+    },
+    {
+      "id": "p21",
+      "round": 3,
+      "thinker": "adamsmith",
+      "reply_to": null,
+      "text": "综合各位：AI 把分工推到了极处，能干活的不再稀缺，稀缺的是可信与判断。**把省下的劳动时间，花在了解你的顾客、守住你的名声上。**我还要重提当年的担忧：别让自己只剩一种技能。一人公司的好处，是人可以重新完整：既懂产品，也懂人，还读点与本行无关的书。另外，卖东西时说实话，这是最古老、也最难被复制的竞争力。",
+      "text_en": "Taking everyone together: AI has pushed the division of labour to its limit. Hands to do the work are no longer scarce; trustworthiness and judgment are. **Spend the labour you save on getting to know your customers and guarding your good name.** Let me repeat my old worry, too: don't let yourself shrink to a single skill. The gift of a one-person company is that a person can be whole again: understanding the product and the people, and reading a few books that have nothing to do with the trade. And tell the truth when you sell. It is the oldest competitive advantage, and the hardest to copy.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "durkheim"
+        ],
+        "轻微赞同": [
+          "hasson",
+          "ostrom",
+          "altman",
+          "zhuangzi"
+        ],
+        "中立": [
+          "williamson",
+          "schumpeter"
+        ],
+        "疑惑": [
+          "illich"
+        ]
+      }
+    },
+    {
+      "id": "p22",
+      "round": 3,
+      "thinker": "schumpeter",
+      "reply_to": null,
+      "text": "创造性毁灭不会因为公司小就放过它。我的建议是把一人公司当成一场有期限的实验，而不是终身事业：**定一个十八个月的期限，期满还没跑通，就体面收场，带着学到的东西离开。**别迷信『一个人做到十亿』的神话，那是极少数；对普通人来说，一个人做到养活自己，再多出一个选项，已经是好结局。还有，别把产品当护城河，客户关系和销售渠道才难抄。",
+      "text_en": "Creative destruction won't spare a company for being small. My advice is to treat a one-person company as an experiment with a deadline, not a lifelong career: **set an eighteen-month limit, and if it hasn't worked by then, wind it down gracefully and walk away with what you learned.** Don't buy the myth of 'one person, a billion dollars'; that's for a tiny few. For an ordinary person, supporting yourself on your own and gaining one more option is already a good outcome. And don't treat the product as your moat: customer relationships and distribution channels are what's hard to copy.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "williamson"
+        ],
+        "轻微赞同": [
+          "adamsmith",
+          "ostrom",
+          "altman"
+        ],
+        "中立": [
+          "durkheim",
+          "hasson"
+        ],
+        "轻微反对": [
+          "zhuangzi"
+        ],
+        "疑惑": [
+          "illich"
+        ]
+      }
+    },
+    {
+      "id": "p23",
+      "round": 3,
+      "thinker": "illich",
+      "reply_to": null,
+      "text": "我不劝人别用工具，我劝人用之前先问它会不会反过来管你。三条做法：第一，**留一项不靠订阅也能完成的手艺**，哪怕慢一点；第二，算清『创业者』身份背后的真实账，医保、养老、生病时的收入由谁来管，别让头衔替你回答；第三，每个月挑一天不用 AI 做事，看看自己还能做到什么。**能离开的工具，才是你的工具。**",
+      "text_en": "I'm not telling anyone to give up their tools; I'm telling them to ask, before using one, whether it will end up running them. Three practices. First, **keep one craft you can carry out without any subscription**, even if it's slower. Second, do the real arithmetic behind the 'founder' identity: health insurance, retirement, income when you're sick, who covers them? Don't let the title answer for you. Third, pick one day a month to work without AI and see what you can still do. **A tool you can walk away from is a tool that's truly yours.**",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "zhuangzi"
+        ],
+        "轻微赞同": [
+          "durkheim",
+          "hasson",
+          "williamson"
+        ],
+        "中立": [
+          "ostrom",
+          "adamsmith"
+        ],
+        "轻微反对": [
+          "altman"
+        ],
+        "疑惑": [
+          "schumpeter"
+        ]
+      }
+    },
+    {
+      "id": "p24",
+      "round": 3,
+      "thinker": "zhuangzi",
+      "reply_to": null,
+      "text": "鹪鹩巢于深林，不过一枝；偃鼠饮河，不过满腹。**今人役万机，而不知所足。**一人之业，养其身、乐其事，斯可矣，何必十亿？若必以鲲鹏为志，抟扶摇而上者九万里，亦须六月之息。吾所劝者：知止，知其间，用桔槔而不为桔槔所用。",
+      "text_en": "The wren nests in the deep forest, yet uses no more than a single branch; the mole drinks from the river, yet takes no more than a bellyful. **People today command ten thousand machines and don't know what is enough.** A one-person livelihood that feeds you and that you enjoy is plenty; why insist on a billion? If you must take the great Peng bird as your model, climbing ninety thousand li on the whirlwind, remember it still waits six months for the wind. My advice: know when to stop, see the spaces between the joints, and use the well-sweep without being used by it.",
+      "vernacular": "鹪鹩在深林里筑巢，不过占一根树枝；鼹鼠到河边喝水，不过喝饱肚子。**如今的人驱使着万千机器，却不知道多少才够。**一个人的事业，能养活自己、做得开心，就可以了，何必非要十亿？如果一定要像鲲鹏那样立大志，乘着旋风直上九万里，那也得等上六个月的大风。我劝的是：知道停在哪里，看得见那条缝隙，用桔槔，而不被桔槔驱使。",
+      "vernacular_en": "",
+      "glossary": {
+        "偃鼠": "mole（偃鼠）：即鼹鼠，《逍遥游》里与鹪鹩并举，比喻所需其实很少。",
+        "扶摇": "whirlwind（扶摇）：《逍遥游》中大鹏乘以高飞的旋风。"
+      },
+      "glossary_en": {
+        "mole": "In the 'Free and Easy Wandering' chapter, the mole and the wren illustrate how little a creature actually needs.",
+        "whirlwind": "In 'Free and Easy Wandering,' the great Peng bird rides a whirlwind ninety thousand li into the sky."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "illich"
+        ],
+        "轻微赞同": [
+          "durkheim",
+          "hasson"
+        ],
+        "中立": [
+          "adamsmith",
+          "ostrom"
+        ],
+        "轻微反对": [
+          "schumpeter",
+          "williamson"
+        ],
+        "强烈反对": [
+          "altman"
+        ]
+      }
+    },
+    {
+      "id": "p25",
+      "round": 3,
+      "thinker": "hasson",
+      "reply_to": null,
+      "text": "神经耦合告诉我们，理解是两个大脑一起完成的事。所以我的建议很朴素：**每周至少一次，把你的计划讲给一个真人听，盯着对方在哪里皱眉、在哪里走神。**那正是你的想法还没对齐的地方。最好找一个不在你这一行、敢说『我没听懂』的人。AI 很适合帮你写，但别让它当你唯一的听众；被一个真实的人听懂，本身就是一次检验。",
+      "text_en": "Neural coupling tells us that understanding is something two brains do together. So my advice is simple: **at least once a week, explain your plan to a real person and watch where they frown and where their attention drifts.** That's exactly where your thinking isn't aligned yet. Ideally, pick someone outside your field who isn't afraid to say 'I don't get it.' AI is great for helping you write, but don't let it be your only audience; being understood by a real person is a test in its own right.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "神经耦合": "neural coupling（神经耦合）：讲者与听者脑活动在时间上的对应，强弱与理解程度相关。"
+      },
+      "glossary_en": {
+        "Neural coupling": "The time-locked correspondence between a speaker's and a listener's brain activity, whose strength tracks how well the listener understands."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "durkheim"
+        ],
+        "轻微赞同": [
+          "ostrom",
+          "altman",
+          "adamsmith",
+          "zhuangzi"
+        ],
+        "中立": [
+          "williamson",
+          "schumpeter"
+        ],
+        "疑惑": [
+          "illich"
+        ]
+      }
+    },
+    {
+      "id": "p26",
+      "round": 3,
+      "thinker": "ostrom",
+      "reply_to": null,
+      "text": "我从不信万灵药，一人公司也不是。它适合产品边界清楚、信任能靠记录建立的生意；需要大量现场协作和长期专用投入的事，还是得有组织。给普通人的建议：**找五到十个处境相似的人，结成一个有规矩的小圈子。**定期碰头，共享工具和合同模板，互相介绍客户，事先说好纠纷怎么调。规则自己定，小步试，不合适就改。这比一个人硬扛稳，也比全靠平台稳。",
+      "text_en": "I've never believed in panaceas, and the one-person company isn't one either. It suits businesses where the product has clear edges and trust can be built on a track record; work that needs lots of hands-on collaboration and long-term specific investment still needs an organization. My advice for ordinary people: **find five to ten people in a similar situation and form a small circle with rules.** Meet regularly, share tools and contract templates, refer clients to each other, and agree in advance on how to settle disputes. Make the rules yourselves, try them in small steps, change what doesn't fit. That's sturdier than going it alone, and sturdier than relying wholly on platforms.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "durkheim",
+          "williamson"
+        ],
+        "轻微赞同": [
+          "illich",
+          "hasson",
+          "adamsmith"
+        ],
+        "中立": [
+          "schumpeter",
+          "altman"
+        ],
+        "疑惑": [
+          "zhuangzi"
+        ]
+      }
+    },
+    {
+      "id": "p27",
+      "round": 3,
+      "thinker": "durkheim",
+      "reply_to": null,
+      "text": "各位谈了工具、合同、信誉，我补一点人的处境：没有群体规范托着，自由会变成焦虑。一人公司最常见的病不是没钱，而是没边界：几点收工、做到多好算够，没人告诉你。我的建议：**给自己写下工作的规范，固定收工时间和每周休息日**；再加入一个同行组织或行业协会，定期出现在那里。人需要被一个群体承认，这不是软弱，是社会的本性。",
+      "text_en": "You've all spoken of tools, contracts and reputation; let me add the human condition. Without group norms to hold it up, freedom turns into anxiety. The most common ailment of a one-person company isn't a lack of money but a lack of limits: when to stop for the day, how good is good enough, nobody tells you. My advice: **write down norms for your own work, with a fixed quitting time and a weekly day off**; and join a peer group or trade association and show up there regularly. Needing recognition from a group isn't weakness; it is what being social means.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "ostrom",
+          "hasson"
+        ],
+        "轻微赞同": [
+          "illich",
+          "adamsmith",
+          "zhuangzi"
+        ],
+        "中立": [
+          "williamson",
+          "schumpeter"
+        ],
+        "轻微反对": [
+          "altman"
+        ]
+      }
+    }
+  ],
+  "summaries": [
+    {
+      "ai": "claude",
+      "engine": "Opus 5.5 · 订阅(原生)",
+      "engine_en": "Opus 5.5 · subscription (native)",
+      "summary": "**AI 不会让组织消失，只会让组织换个地方存在**，这是九个人难得一致的地方。威廉姆森说它写进了合同与 API，奥斯特罗姆说它从公司内部搬到了公司之间，涂尔干说它还得靠职业团体托底，连最乐观的奥特曼也在总结时改口为『一个人加一张关系网』。分歧在于这场搬家对普通人是解放还是新的依附：奥特曼和斯密看到门槛降低、人可以重新完整；伊里奇和熊彼特担心大脑租自少数巨头、产品一个周末就被抄走；庄子和哈森则追问，效率之外，人的心与判断由谁来校准。",
+      "summary_en": "**AI won't make organization disappear; it will only relocate it.** On that, all nine agree. Williamson says it gets written into contracts and APIs, Ostrom says it moves from inside the firm to between firms, Durkheim says it still needs occupational groups underneath it, and even the optimistic Altman ends up restating his case as 'one person plus a network of relationships.' The disagreement is whether this move frees ordinary people or ties them to someone new. Altman and Smith see lower barriers and a chance to be whole again; Illich and Schumpeter worry that the brain is rented from a few giants and any product can be copied in a weekend; Zhuangzi and Hasson ask who, beyond efficiency, will calibrate a person's mind and judgment.",
+      "insight": "换到买家的位置，这道题会变个样子。大客户之所以不太敢把关键业务交给一个人，不是嫌他能力不够，而是怕**单点故障**：他病倒、出事、失联，服务就停了。企业还有一个常被忽略的功能：它比任何一个成员活得久，人员可以替换，承诺却能延续。所以一人公司真正的天花板，未必是 AI 能做多少事，而是买家肯把多重要的事、多长期的事交给一个会生病的人。这也解释了为什么一人公司最先在小额、可替换、可随时停的生意里长起来。",
+      "insight_en": "Stand where the buyer stands, and the question looks different. Big clients hesitate to hand critical work to one person not because that person lacks skill, but because of the **single point of failure**: if they fall ill, have an accident or go silent, the service stops. Firms have an often-overlooked function: they outlive any one member, so people can be replaced while commitments carry on. The real ceiling for a one-person company may not be how much AI can do, but how important and how long-term a job a buyer will entrust to someone who can get sick. That's also why one-person companies tend to grow first in small, replaceable, easy-to-cancel kinds of business.",
+      "advice": "想单干，别从注册公司开始，先照奥特曼说的，把上班时反复遇到、别人愿意付钱解决的麻烦写下来，花两个周末做个粗版本，拿给十个真实的人看。有了第一笔收入，再给自己做一份**依赖清单**：模型、平台、支付、关键客户，各问一句『它涨价一倍或停掉，我还能撑多久』，并备好退路。最后替买家想一步：写一页『我不在时怎么办』的交接说明，或跟一位同行互为备份，这比任何宣传都更能让人放心把事交给你。",
+      "advice_en": "If you want to go solo, don't start by registering a company. Do what Altman suggests: write down the problems you keep running into at work that people would pay to have solved, spend two weekends on a rough version, and show it to ten real people. Once the first money comes in, make yourself a **dependency list**: model, platforms, payments, key clients. For each, ask 'if it doubled its price or disappeared, how long could I last?' and prepare a way out. Finally, think one step ahead for your buyers: write a one-page note on what happens if you're unavailable, or pair up with a peer as each other's backup. That reassures clients more than any marketing will."
+    },
+    {
+      "ai": "gpt",
+      "engine": "openai · gpt-5.6-sol · high(真实API)",
+      "engine_en": "openai · gpt-5.6-sol · high (live API)",
+      "summary": "AI 把写代码、营销、客服和分析的执行成本压低，使个人能以过去小团队的速度试错；但公司并未消失，只是被重组为创始人、模型、平台、合同与社群构成的网络。**真正的共识是：一人公司可以少雇人，却不能少治理、信任与真人校准。**分歧在于这种变化更接近解放还是新依赖：乐观者看见低门槛和更完整的创作者，谨慎者看见平台锁定、声誉脆弱、孤独失范与快速模仿。答案因此不是“能不能”，而是“什么业务适合、能持续多久、代价由谁承担”；数字产品机会更大，重现场、强监管、高责任业务则很难真正单人化。",
+      "insight": "AI 最容易制造的错觉，是把“能完成任务”当成“能承担后果”。程序可以自动发邮件、改价格、部署代码，出了误导宣传、数据泄露、错误退款或合规事故，责任仍集中在唯一的经营者身上；收入越大，单次失误的波及面也越大。**一人公司的真实上限，不是 AI 能做多少，而是一个人能安全监督多大的责任半径。**这也解释了为何同样的工具能支撑大型内容或软件生意，却未必适合医疗、金融、建筑等高后果领域。普通人应按可逆性设计自动化：低风险任务全自动，高风险动作保留审批、日志、限额和专业复核；需要第二个承担者时，雇人并非失败，而是治理成熟。",
+      "advice": "本周先做三件小事。第一，写下三个你熟悉、反复出现且有人愿意付费解决的麻烦，约谈十位潜在用户；先卖一个交付物明确的付费试单，至少两人付款再做产品。第二，画一张“依赖与责任表”：列出模型、云、支付、渠道和数据，逐项测试涨价一倍、停服七天、输出出错时的导出、替代与人工回退方案。**先验证付款，再扩大自动化；先限制损失，再追求无人值守。**第三，设固定收工时间和每周一次真人评审，请同行或目标用户检查关键决策；同时算清生活费跑道，并让合格专业人士复核税务、保险、合同及高风险操作。",
+      "summary_en": "AI has sharply lowered the cost of coding, marketing, support, and analysis, allowing one founder to experiment at the speed of what once required a small team. Yet the firm has not disappeared; it has been rearranged into a network of models, platforms, contracts, suppliers, customers, and communities. **The clearest consensus is that a solo company may need fewer employees, but it still needs governance, trust, and calibration from real people.** The genuine disagreement is whether this shift brings greater freedom or merely replaces employment with new forms of dependence. Optimists see lower barriers and more capable creators; skeptics see platform lock-in, fragile reputations, social isolation, and products that can be copied almost instantly. The useful question is therefore not simply whether one person can run a company, but which businesses fit the model, how long it can remain resilient, and who bears the downside. Digital products may scale this way; regulated, physical, or high-liability work usually cannot.",
+      "insight_en": "The most dangerous illusion AI creates is that completing a task is the same as bearing responsibility for its consequences. Software can send messages, change prices, issue refunds, or deploy code automatically, but misleading claims, privacy breaches, financial errors, and regulatory violations still land on the owner. As revenue grows, so does the damage a single unchecked action can cause. **The real ceiling of a solo company is not how much work AI can perform, but how large a radius of responsibility one person can safely supervise.** This helps explain why the same tools may support a substantial media or software business while remaining unsuitable for medicine, finance, construction, or other high-consequence fields. Automation should therefore follow reversibility: automate low-risk, easily corrected work; require approval, logs, spending limits, and qualified review for consequential actions. If the business eventually needs another accountable human, hiring one is not a failure of the model. It is evidence that the company has learned to govern its scale.",
+      "advice_en": "Take three concrete steps this week. First, list three recurring problems you understand well and for which someone already spends money. Interview ten potential customers, then offer a small paid pilot with a precise deliverable; do not build a full product until at least two people pay. Second, create a one-page dependency and liability map covering your model provider, cloud host, payment processor, distribution channels, and data. For each one, test what happens if prices double, service stops for a week, or an automated output is wrong; document export, substitution, and manual fallback procedures. **Validate payment before expanding automation, and cap potential losses before pursuing hands-off operation.** Third, establish a fixed stopping time and one weekly review with a real person who can challenge key decisions. Calculate your personal runway, including taxes, insurance, and illness, and use qualified professionals to review contracts, compliance obligations, and any action that could materially harm a customer."
+    },
+    {
+      "ai": "gemini",
+      "engine": "google · gemini-4-argon · high(真实API)",
+      "engine_en": "google · gemini-4-argon · high (live API)",
+      "summary": "执行层面上，一个人开公司已成事实，但九位思想家共同戳破了“孤胆英雄”的幻觉：**AI 省掉的是雇员，省不掉的是组织——它只是把公司内部的协调，变成了外部的 API 订阅、商业合同与同行网络。**当干活变得极其廉价，真正值钱的反而回到了人的判断、信誉与真实连接。分歧的焦点在于权力的流向：这究竟是普通人免于看投资人脸色的解放，还是从“打工”滑向“给模型寡头和平台交租”的新依附？更深一层的张力在于目标本身——是追逐十亿美元的极速规模，还是在极浅的护城河与失范风险中，守住知止、自治与人的完整性。",
+      "insight": "当十万家一人公司同时派 AI 写代码、发邮件、投广告时，市场上最先枯竭的不是算力，而是买家的注意力。全场多聚焦供给侧的制造与依赖，却少算了赫伯特·西蒙揭示的规律：信息越丰饶，注意力越稀缺。造产品的门槛归零，意味着市场涌入海量同质化供给与合成噪音，买家的筛选防线只会越筑越高。现实数据已在印证：软件研发成本断崖下跌，获客成本却持续走高——**省下的雇人工资，往往转头就变成了交给流量平台的“注意力过路费”。**对普通人而言，生死线不在能不能做出产品，而在有没有一条不靠烧钱买流量的信任触达渠道。",
+      "advice": "第一，**本周先做“零代码预售”，确认你有不靠买流量就能触达的首批客户。**照奥特曼说的抓一个老痛点，但在动手开发前，先找身边五位同行或熟人当面聊，看谁愿意掏钱预订。第二，落实哈森与威廉姆森的防偏动作：周末把想法讲给一位外行朋友听，专盯对方皱眉的地方改；从第一天起就把核心数据与提示词存成本地通用文档，确保随时能换模型。第三，今天算清伊里奇提醒的底线账：列明社保医保与半年生活费，定死每日收工时间与试错止损期，不被工具熬干自己。",
+      "summary_en": "Operationally, the one-person company is already here, yet all nine thinkers pierce the myth of the lone wolf: **AI eliminates employees, not organization—it merely shifts internal coordination outward into API subscriptions, commercial contracts, and peer networks.** As execution becomes dirt cheap, real value returns to human judgment, reputation, and genuine connection. Where the panel divides is over power and purpose. Is this true liberation for ordinary people who no longer need to pitch investors, or a new dependency that trades a boss for rent-collecting model oligopolies and platforms? Beneath that lies a deeper tension over what to build toward: chasing billion-dollar scale at breakneck speed, or navigating shallow moats and social isolation by choosing sufficiency, self-governance, and human wholeness.",
+      "insight_en": "When a hundred thousand solo companies simultaneously deploy AI to write code, blast cold emails, and run ads, the first resource to run dry isn't compute—it's buyer attention. The debate focused heavily on supply-side production and vendor lock-in, overlooking Herbert Simon's classic law: a wealth of information creates a poverty of attention. Dropping the cost of building products to near zero floods the market with copycat offerings and synthetic noise, forcing buyers to raise their shields. Real-world market data already bears this out: while software R&D costs have plummeted, customer acquisition costs keep climbing—**the wages saved on hiring staff often go straight to traffic platforms as a toll for human attention.** For ordinary people, the make-or-break hurdle is no longer whether you can build a product, but whether you have a trusted distribution channel that doesn't rely on outbidding others for ads.",
+      "advice_en": "First, **run a zero-code pre-sale this week to confirm you can reach your first paying customers without buying traffic.** Follow Altman's advice to pick a familiar pain point, but before building anything, talk directly to five peers or acquaintances to see who will put down money upfront. Second, apply Hasson's and Williamson's safeguards: pitch your idea to a friend outside your industry this weekend and revise wherever they frown; from day one, store your core data and prompts locally in universal formats so you can switch models anytime. Third, do Illich's baseline math today: write down your health insurance, retirement, and six months of living expenses, then lock in a daily quitting time and a clear stop-loss deadline so your tools don't burn you out."
+    }
+  ],
+  "hooks": [
+    {
+      "from": "claude",
+      "text": "**会生病的供应商**：企业的一项隐形功能是比任何成员活得久。一人公司要怎样设计交接与互保，才能让买家把长期、关键的事交给它？",
+      "text_en": "**A supplier who can get sick**: one hidden function of a firm is that it outlives any of its members. How should a one-person company design handovers and mutual backups so buyers will entrust it with long-term, critical work?"
+    },
+    {
+      "from": "williamson",
+      "text": "**依赖体检**：模型、平台、支付、大客户，哪一项涨价或停摆会要了一人公司的命？该怎么一项项留退路？",
+      "text_en": "**A dependency check-up**: model, platforms, payments, big clients: which one, if it raised prices or stopped, would sink a one-person company? How do you build an exit for each?",
+      "answer": {
+        "lead": "给每一项依赖做两件事：估出它**停掉后你能撑多久**，再找出**能把这个时间拉长的一步**。从最致命的一项开始。",
+        "table": {
+          "head": [
+            "依赖",
+            "自测问题",
+            "现在能做的一步"
+          ],
+          "rows": [
+            [
+              "AI 模型",
+              "换一家模型，核心流程几天能恢复？",
+              "提示词和流程写成文档；关键环节在两家模型上都跑通一次"
+            ],
+            [
+              "销售平台",
+              "平台封号或改规则，还能联系到几成客户？",
+              "把客户联系方式留在自己手里，如邮件列表、私域群"
+            ],
+            [
+              "支付收款",
+              "收款通道冻结，现金流能撑几周？",
+              "准备第二条收款渠道；留够三个月开支的备用金"
+            ],
+            [
+              "最大客户",
+              "它占你收入几成？它走了怎么办？",
+              "任何一家不超过收入一半；签书面合同，写明付款周期与退出条款"
+            ],
+            [
+              "你自己",
+              "你病倒两周，谁能接手？",
+              "写一页交接说明；跟一位同行约定互为备份"
+            ]
+          ]
+        },
+        "tail": "原则：**最专用、最难替换的那一环留在自己手里**；数据定期导出成通用格式；每季度把这张表重做一遍。"
+      },
+      "answer_en": {
+        "lead": "For each dependency, do two things: estimate **how long you could last if it stopped**, then find **one step that stretches that time out**. Start with the most lethal one.",
+        "table": {
+          "head": [
+            "Dependency",
+            "Self-test question",
+            "A step you can take now"
+          ],
+          "rows": [
+            [
+              "AI model",
+              "If you switched providers, how many days until your core workflow is back?",
+              "Document your prompts and workflows; run the critical steps end to end on two different models"
+            ],
+            [
+              "Sales platform",
+              "If the platform banned you or changed its rules, what share of customers could you still reach?",
+              "Keep customer contacts in your own hands, such as an email list or your own community group"
+            ],
+            [
+              "Payments",
+              "If your payment channel froze, how many weeks could your cash flow last?",
+              "Set up a second way to get paid; keep three months of expenses in reserve"
+            ],
+            [
+              "Biggest client",
+              "What share of your income is it? What happens if it leaves?",
+              "Keep any single client under half your income; sign written contracts with payment terms and exit clauses"
+            ],
+            [
+              "You",
+              "If you were sick for two weeks, who could take over?",
+              "Write a one-page handover note; agree with a peer to back each other up"
+            ]
+          ]
+        },
+        "tail": "Principles: **keep the most specific, hardest-to-replace piece in your own hands**; export your data regularly in standard formats; redo this table every quarter."
+      }
+    },
+    {
+      "from": "durkheim",
+      "text": "**一人社会里的行会**：越来越多人独自工作，职业团体会以什么新形态回来？是同行群、合作社，还是新的行业协会？",
+      "text_en": "**Guilds for a one-person society**: as more and more people work alone, in what new form will occupational groups return? Peer groups, co-ops, or new trade associations?"
+    },
+    {
+      "from": "schumpeter",
+      "text": "**寿命比估值重要**：一个周末能做出的产品，一个周末也能被抄走。当做产品几乎不花钱，一人公司的护城河还能建在哪里？",
+      "text_en": "**Lifespan matters more than valuation**: what can be built in a weekend can be copied in a weekend. When building costs almost nothing, where can a one-person company still dig a moat?"
+    },
+    {
+      "from": "gpt",
+      "text": "**责任半径**：AI 能替你执行，却不能替你担后果。一个人能安全监督多大的责任，哪些动作必须留人工审批与限额？",
+      "text_en": "**Radius of responsibility**: AI can act on your behalf but can't bear the consequences. How much responsibility can one person safely oversee, and which actions must keep human sign-off and limits?"
+    },
+    {
+      "from": "gemini",
+      "text": "**注意力过路费**：做产品的成本趋近于零，获客成本却在上涨。省下的工资，会不会全变成交给流量平台的过路费？",
+      "text_en": "**The attention toll**: the cost of building approaches zero while the cost of acquiring customers keeps rising. Will the wages you save all turn into tolls paid to traffic platforms?"
+    },
+    {
+      "from": "hasson",
+      "text": "**AI 能当校准者吗**：团队让几个大脑对齐解读。如果 AI 学会反驳、换背景重读你的想法，它能替代那个皱眉的同事吗？",
+      "text_en": "**Can AI be the calibrator?** Teams bring several brains into a shared interpretation. If AI learned to push back and reread your idea against a different background, could it replace the colleague who frowns?"
+    }
+  ]
+}

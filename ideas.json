@@ -2,16 +2,6 @@
   "_comment": "议题投票数据。candidates=未辩候选(供投票)，debated=已辩(链到辩论)。投票免 GitHub 登录，存于自建后端(Cloudflare Worker + D1，见 ~/Desktop/cissy0802.github.io/engage-backend/)：每候选一个 poll，key='topic:'+id，choice up/down，净票=👍−👎。votes 字段由 routine 每次跑 `python3 refresh_votes.py`(读后端 /votes-net) 回写；页面 ideas.js 也会实时拉取覆盖显示。观众自提议题在评论 page='thinker-open-questions'，各候选下讨论 page='topic:'+id——routine 读这些把好提案提炼成新 candidates。新候选加进 candidates 即可。",
   "candidates": [
     {
-      "id": "siblings-as-adults",
-      "votes": 0,
-      "q": "兄弟姐妹长大后，还欠彼此什么？",
-      "q_en": "What do siblings owe each other once they're grown?",
-      "note": "小时候一个屋檐下，成年后各自成家、收入悬殊、观念不合。借钱要不要借？照顾父母谁多出力？血缘之外，手足之间还剩下哪些义务，哪些只是情分？",
-      "note_en": "Raised under one roof, then grown up with their own families, very different incomes and clashing views. Should you lend money? Who does more for ageing parents? Beyond shared blood, what do siblings still owe each other, and what is only goodwill?",
-      "cat": "life",
-      "brief": "选角方向：孟子（悌）、荀子、阿德勒（出生顺序）、特里弗斯（亲子冲突与亲缘选择）、汉密尔顿式亲缘计算可由道金斯代位、邓巴（亲密圈）、托尔斯泰、列维-斯特劳斯（亲属结构）、卡尔·罗杰斯。与已辩『父母偏心能不能说出口』『关系是谁在维护』区分：焦点是成年手足之间的义务边界。"
-    },
-    {
       "id": "monogamy-nature-or-norm",
       "votes": 0,
       "q": "一辈子只爱一个人，是天性还是规矩？",
@@ -1757,6 +1747,13 @@
       "q_en": "With AI, can one person run a whole company?",
       "date": "2026-12-23",
       "cat": "work"
+    },
+    {
+      "id": "siblings-as-adults",
+      "q": "兄弟姐妹长大后，还欠彼此什么？",
+      "q_en": "What do siblings owe each other once they're grown?",
+      "date": "2026-12-24",
+      "cat": "life"
     }
   ]
 }

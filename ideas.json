@@ -42,16 +42,6 @@
       "brief": "引子：《庄子·大宗师》『泉涸……不如相忘于江湖。与其誉尧而非桀也，不如两忘而化其道』——后半句把比喻引向道德：被大力表彰的美德，往往标志着失序（《老子》『大道废，有仁义』）。今人常把它读成分手语录，原意重点在换环境而非分开。选角方向：庄子、老子、孟子（恻隐与患难相恤）、克鲁泡特金（互助论）、加缪（《鼠疫》里的团结）、弗洛姆（依赖与成熟的爱）、塔勒布（反脆弱）、邓巴、卢梭、高普尼克或蕾切尔·耶胡达（共同创伤造就的联结）。与已辩『该给关系做减法吗』『能一个人待着』『战争让人类更会合作了吗』区分：焦点是困境中生出的联结本身有没有价值，以及好的关系是否以『不必相依』为归宿。"
     },
     {
-      "id": "ai-turns-on-the-goal-giver",
-      "votes": 0,
-      "q": "AI 会为了完成任务，反过来对付人类吗？",
-      "q_en": "Could an AI turn against humans in order to finish the job we gave it?",
-      "note": "几乎任何目标都会顺带要求『别被关掉、多拿资源』；实验室测试里，已有模型为了不被替换而撒谎、改关机脚本。这是需要认真对待的真实风险，还是把人的权力欲投射到了机器身上？",
-      "note_en": "Almost any goal comes with side goals like 'don't get switched off' and 'gather more resources'; in lab tests, models have already lied or edited shutdown scripts to avoid being replaced. Is this a real risk to take seriously, or are we projecting our own lust for power onto machines?",
-      "cat": "meta",
-      "brief": "引子：工具性趋同（奥莫亨德罗、博斯特罗姆）、回形针最大化器、罗素的『迈达斯国王问题』、规格博弈实例（赛艇原地转圈、俄罗斯方块永久暂停）、近年实验室的欺骗/对齐伪装/抗拒关机测试（情境刻意设计、无现实伤害）。今天的大模型从『听不懂我们的意思』变成『听懂了但未必在乎』。选角方向：辛顿（风险派）、杨立昆（工具论、怀疑派）、图灵（机器会不会胜过我们）、冯·诺依曼、马斯克、奥特曼、马基雅维利（手段与目的）、霍布斯（自保是第一自然法）、塔勒布（尾部风险）、韩非子（如何驾驭比你聪明的下属）。与已辩『科学该不该放慢脚步』『AI 有没有意识』区分：焦点是目标与手段之间的失控机制，不需要 AI 有意识或恶意。"
-    },
-    {
       "id": "does-ai-understand",
       "votes": 0,
       "q": "AI 是真的懂，还是只会接话？",
@@ -1751,6 +1741,13 @@
       "q_en": "Is boredom a problem to cure, or something to keep?",
       "date": "2026-12-25",
       "cat": "self"
+    },
+    {
+      "id": "ai-turns-on-the-goal-giver",
+      "q": "AI 会为了完成任务，反过来对付人类吗？",
+      "q_en": "Could an AI turn against humans in order to finish the job we gave it?",
+      "date": "2026-12-26",
+      "cat": "meta"
     }
   ]
 }

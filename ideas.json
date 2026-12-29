@@ -2,16 +2,6 @@
   "_comment": "议题投票数据。candidates=未辩候选(供投票)，debated=已辩(链到辩论)。投票免 GitHub 登录，存于自建后端(Cloudflare Worker + D1，见 ~/Desktop/cissy0802.github.io/engage-backend/)：每候选一个 poll，key='topic:'+id，choice up/down，净票=👍−👎。votes 字段由 routine 每次跑 `python3 refresh_votes.py`(读后端 /votes-net) 回写；页面 ideas.js 也会实时拉取覆盖显示。观众自提议题在评论 page='thinker-open-questions'，各候选下讨论 page='topic:'+id——routine 读这些把好提案提炼成新 candidates。新候选加进 candidates 即可。",
   "candidates": [
     {
-      "id": "monogamy-nature-or-norm",
-      "votes": 0,
-      "q": "一辈子只爱一个人，是天性还是规矩？",
-      "q_en": "Loving one person for life: human nature, or social rule?",
-      "note": "一夫一妻被当成爱情的标准答案，可人类学和生物学给出的图景复杂得多。专一是人性里本有的，还是财产、宗教与育儿需要规定出来的？承诺能对抗本能吗？",
-      "note_en": "Monogamy is treated as love's default answer, but anthropology and biology paint a far messier picture. Is fidelity part of human nature, or a rule set by property, religion and child-rearing? Can commitment outlast instinct?",
-      "cat": "life",
-      "brief": "选角方向：恩格斯式家庭起源可由马克思代位、达尔文、特里弗斯（亲代投资）、弗洛伊德、波伏娃（《第二性》论婚姻）、罗素（《婚姻与道德》）、列维-斯特劳斯（婚姻交换）、奥古斯丁、孔子、萨波尔斯基（田鼠与配偶纽带）。与已辩『真爱是发现还是培养』区分：焦点是排他性的来源与正当性。"
-    },
-    {
       "id": "stay-for-the-kids",
       "votes": 0,
       "q": "为了孩子，该维持一段不幸的婚姻吗？",
@@ -1742,6 +1732,13 @@
       "q_en": "Should a founder step aside at their peak?",
       "date": "2026-12-28",
       "cat": "work"
+    },
+    {
+      "id": "monogamy-nature-or-norm",
+      "q": "一辈子只爱一个人，是天性还是规矩？",
+      "q_en": "Loving one person for life: human nature, or social rule?",
+      "date": "2026-12-29",
+      "cat": "life"
     }
   ]
 }

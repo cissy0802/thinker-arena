@@ -1,0 +1,953 @@
+{
+  "id": "sleep-or-pedal",
+  "question": "AI 一直在变强，该先睡一觉，还是现在就使劲蹬？",
+  "question_en": "AI keeps getting better: sleep on it, or pedal hard now?",
+  "sub": "今天苦学的本事，下一代模型可能就用不上。哪些会过期，哪些不会？等得起的又是谁？",
+  "sub_en": "What you sweat to learn today may be useless with the next model. Which skills expire, which don't, and who can afford to wait?",
+  "date": "2026-12-30",
+  "participants": [
+    "keynes",
+    "zhuangzi",
+    "taleb",
+    "hobson",
+    "wolf",
+    "zhuxi",
+    "schumpeter",
+    "marx"
+  ],
+  "casting": [
+    {
+      "id": "keynes",
+      "reason": "1930年预言过每天三小时工作的人。他认为只值三个月的本事不配拿睡眠去换，真正要早练的是闲下来怎么过日子。",
+      "reason_en": "The man who foresaw the three-hour day in 1930. He holds that a skill good for three months isn't worth losing sleep over, and that what needs early practice is living well with free time."
+    },
+    {
+      "id": "zhuangzi",
+      "reason": "把『睡』推到底：追着月月翻新的工具跑，就像害怕影子的人拼命逃，走进阴凉处，影子自己就没了。",
+      "reason_en": "Takes sleeping all the way: chasing tools that change monthly is like fleeing your own shadow, when stepping into the shade would end it."
+    },
+    {
+      "id": "taleb",
+      "reason": "用『活了多久』来分辨哪些功夫会过期。老手艺天天练，新窍门一条不背；想等可以，但要写明哪天醒。",
+      "reason_en": "Sorts skills by how long they have already survived. Drill the old crafts daily, memorise none of the new tricks, and wait if you must, but name the day you'll wake."
+    },
+    {
+      "id": "hobson",
+      "reason": "把争论拉回真正的睡眠：不睡，练过的长不成本事；没练，睡再久也没有东西可整理。",
+      "reason_en": "Brings the argument back to actual sleep: without it, practice doesn't stick; without practice, sleep has nothing to work on."
+    },
+    {
+      "id": "wolf",
+      "reason": "从阅读的脑看『等得起』：成年人歇一年只是生疏，孩子把头几年交给机器，那条回路可能从没长出来。",
+      "reason_en": "Judges who can wait by looking at the reading brain: an adult gets rusty after a year off, while a child who outsources the early years may never grow the circuit."
+    },
+    {
+      "id": "zhuxi",
+      "reason": "把『蹬』立到最硬：为学如撑上水船，急流里一篙都不能松。工具可以晚学，人的判断一天也拖不得。",
+      "reason_en": "Makes the hardest case for pedalling: learning is poling a boat upriver, and in the rapids no stroke can slacken. Tools can be learned late; judgment can't be put off a day."
+    },
+    {
+      "id": "schumpeter",
+      "reason": "和凯恩斯同一个前提，结论相反：正因为本事很快过期，才要趁新鲜用掉，没有老本的人尤其不能等。",
+      "reason_en": "Shares Keynes's premise and draws the opposite conclusion: because skills expire fast, use them while they're fresh, above all if you have no capital to fall back on."
+    },
+    {
+      "id": "marx",
+      "reason": "追问蹬出来的差价和省下来的时间记在谁的账上，并指出等得起本身就是一种财产。",
+      "reason_en": "Asks whose books the gains and the saved hours are entered in, and points out that being able to wait is itself a form of property."
+    }
+  ],
+  "summaries": [
+    {
+      "ai": "claude",
+      "engine": "Opus 5.6 · 订阅(原生)",
+      "engine_en": "Opus 5.6 · subscription (native)",
+      "summary": "连躺得最平的庄子，最后也承认庖丁那三年省不掉。这是全场最硬的共识：**拴在某一代工具上的招式可以等，长在人身上的判断和手感等不来。**分歧有三处。招式既然会过期，熊彼特说正该趁新鲜用掉，塔勒布说大多不必学，凯恩斯说不值得拿睡眠去换。谁等得起，熊彼特怕没本钱的人错过窗口，马克思说等得起本身就是财产，沃尔夫说最等不起的是孩子和新手。省下的时间去了哪里，凯恩斯要先记在自己名下，马克思说单个人记不住，得一起约定。霍布森替两边划了底线：没练，睡了也白睡；不睡，练了也白练。",
+      "summary_en": "Even Zhuangzi, who lay flattest of all, ended by admitting that Cook Ding's three years can't be skipped. That is the firmest common ground here: **tricks tied to one generation of tools can wait, while judgment and a practised hand won't arrive by waiting.** The disagreements run along three lines. If tricks expire, Schumpeter says use them while they're fresh, Taleb says most aren't worth learning, and Keynes says they aren't worth losing sleep over. On who can wait, Schumpeter fears that people without capital will miss their window, Marx says being able to wait is itself property, and Wolf says children and beginners can wait least of all. As for where the saved time goes, Keynes would enter it under your own name first, while Marx says no one can hold on to it alone and it has to be agreed together. Hobson drew the floor for both sides: without practice, sleep has nothing to keep; without sleep, practice doesn't last.",
+      "insight": "『先歇着，等机器变强』这主意比大模型老得多。1999年，亚利桑那大学几位作者写过一篇半开玩笑的论文：足够大的计算，不如先去海边玩两年，回来买台新电脑再算，进度一样。2026年12月，又有两位研究者把『大睡理论』写成了数学模型：只对某代模型有用的大活，先睡；换了模型还能用的，早点动手。他们也写明了限制：干活本身会教人，这一项够大，就不该睡。**电脑歇两年，什么也没少；人歇两年，少的是这两年里本该长成的自己。**所以动手前先分清，你要的是那个结果，还是做完它之后的你。前者可以等，后者没人能替你先做。",
+      "insight_en": "The idea of resting until the machines improve is much older than large language models. In 1999 a few authors at the University of Arizona wrote a half-joking paper showing that, for a big enough computation, you could go to the beach for two years, come back, buy a new computer and end up just as far along. In December 2026 two researchers turned the \"Big Sleep Theory\" into a mathematical model: sleep on large jobs that are only good for one generation of models, and start early on work that carries over to the next. They also spelled out a limit. Working teaches, and if it teaches enough, you shouldn't sleep at all. **A computer that rests for two years loses nothing. A person who rests for two years loses whoever they would have grown into.** So before you start, work out which one you want: the result, or the person you'll be once you've done it. The first can wait. Nobody can do the second for you in advance.",
+      "advice": "把手头的活摊开，逐件问塔勒布那句话：明天换一个更强的模型，我今天做的还剩什么？剩得下的，比如写清楚的问题、攒起来的数据、对客户的了解、亲手练出的判断，放进一天里最清醒的时段，先自己做一稿，再让AI挑毛病。剩不下又不急的，收进『以后再说』清单，**每件旁边写上重新打开的日期，到期必须重问，不许默默顺延。**剩不下却急着交的，让AI干，够用就交，不必为它钻研技巧。凡是要靠少睡才学得完的工具，一律先放着。带团队的人再加一件事：AI省出的时间有多少归员工，提前说清楚。",
+      "advice_en": "Lay out everything on your plate and ask Taleb's question of each item: if a stronger model arrives tomorrow, what's left of the work I did today? Where something is left, such as a clearly stated problem, data you've gathered, knowledge of your customers or judgment earned by hand, give it your most alert hours, do a draft yourself, and then have AI pick holes in it. Where nothing is left and there's no rush, put it on a \"later\" list, **with a date beside each item for reopening it. When the date comes, ask again; no quiet extensions.** Where nothing is left but someone is waiting, let AI do it, hand it in when it's good enough, and don't bother perfecting your technique. Any tool you could only learn by sleeping less goes on hold. If you run a team, add one more thing: say in advance how much of the time AI saves belongs to the people who saved it."
+    },
+    {
+      "ai": "gpt",
+      "engine": "openai · gpt-5.6-sol · high(真实API)",
+      "engine_en": "openai · gpt-5.6-sol · high (live API)",
+      "summary": "机器越强，越不能把判断、读写、睡眠与实际练习一并外包；追逐每个版本既学不牢，也未必拿得到收益。**工具可以快试快换，判断、读写、身体与真实经验却只能慢慢积累。** 真正的分歧不在勤奋还是懒惰，而在不确定性下怎样分配时间：新人是否应抢短暂红利，已有积累者能否等待；个人抢跑会不会变成集体加码；技术收益最终归劳动者、客户还是平台。因此答案不是统一地睡或蹬，而是把长期能力、短期试验、身体恢复和收益分配拆开决策。",
+      "insight": "还应给每项任务加一把“反馈尺”：该不该交给 AI，不只看它能否完成，也看你多久才能发现它做错了。**反馈快、错误可逆的工作适合大胆自动化；反馈慢、代价高且承担训练作用的工作，应保留亲手完成。** 排版、资料归类、初稿改写当天即可验收，适合试；职业判断、儿童写作、重大合同的坏结果可能数月后才显现，过早外包会同时丢掉能力和纠错信号。普通人最危险的不是没用上最新模型，而是在没有独立验收能力时，把“看起来完成”误作“真正做好”。",
+      "advice": "今天先做三件事。第一，今晚固定起床时间，倒推 7.5 至 9 小时上床；若已连续两周睡眠不足，先补几夜，再决定跳槽、投资或报班。第二，选一项真实工作，自己先做 20 分钟并留底稿，再让 AI 处理；记录耗时、错误及次日能否复述。**第三，每周只设一个 90 分钟的新工具试验窗，并把收益先记在自己名下。** 若没留下客户、数据、判断或可复用流程，就写明复查日后暂停；若省出两小时，至少留一小时给休息或关系。团队因此加码时，把节省工时的归属写进排期或约定。",
+      "summary_en": "As machines become more capable, it becomes more important—not less—to preserve judgment, literacy, sleep, and hands-on practice. Chasing every release rarely produces durable learning, and it does not guarantee that the economic gains will reach the person doing the chasing. **Tools can be tested, replaced, and discarded quickly; judgment, literacy, health, and real experience can only be built slowly.** The real disagreement is not between diligence and laziness. It is about allocating time under uncertainty: whether newcomers should seize a brief advantage, whether established people can afford to wait, whether individual early moves merely create a collective arms race, and whether the gains accrue to workers, customers, employers, or platforms. There is therefore no universal choice between sleeping and pedaling harder. Long-term capability, short-term experimentation, physical recovery, and the ownership of saved time should be treated as separate decisions rather than bundled into one anxious response to AI.",
+      "insight_en": "Every task needs a feedback test before it is delegated to AI. The key question is not merely whether the system can produce an answer, but how quickly and reliably you can discover that the answer is wrong. **Automate aggressively when feedback is fast and mistakes are reversible; keep doing the work yourself when feedback is delayed, errors are costly, or the task is part of your training.** Formatting, sorting information, and revising a rough draft can usually be checked the same day. Career judgment, a child’s writing development, legal commitments, and strategic decisions may not reveal their failures for months or years. Outsourcing those tasks too early can remove both the skill and the signal needed to correct mistakes. For most people, the greatest danger is not missing the newest model. It is losing the ability to distinguish work that merely looks finished from work that is genuinely sound.",
+      "advice_en": "Take three concrete steps this week. First, set tomorrow’s wake time tonight and count back 7.5 to 9 hours for sleep. If you have been chronically short on sleep, recover for several nights before making decisions about changing jobs, investing money, or buying a course. Second, choose one real task, work on it unaided for 20 minutes, save that draft, and then let AI attempt the same task. Record time saved, errors found, and what you can still explain from memory the next day. **Third, allow only one 90-minute window each week for testing a new tool, and claim the resulting benefit before filling the time with more work.** If the experiment leaves no customer relationship, useful data, better judgment, or reusable process, pause it until a written review date. If AI saves two hours, reserve at least one for rest or relationships; at work, put ownership of saved time into the schedule or agreement."
+    },
+    {
+      "ai": "gemini",
+      "engine": "google · gemini-4-argon · high(真实API)",
+      "engine_en": "google · gemini-4-argon · high (live API)",
+      "summary": "拿熬夜去换保质期仅三个月的提示词秘诀或软件证书，八位无一赞成；把读写、辨伪与记忆整理的硬功夫彻底交给机器、躺平等现成，同样全票否决。**随模型换代而作废的招式尽管放缓，长在人身上的判断力、手艺与睡眠一刻不能省。**真正的交锋在于当下怎么分工：熊彼特力劝没老本的人用新工具“快进快扔”赚短期差价，凯恩斯与庄子则警告集体抢跑只会双输，力主先把省下的时间收归生活；朱熹与沃尔夫要求新手“先自做、再问器”以防心智退化，马克思则点破结构死结——不约好工时归属，机器省下的时间只会变成明天更高的指标。",
+      "insight": "过去一小时的活，往往是两成硬判断混着八成敲字、排版等机械动作，后者恰好给大脑留了喘息缓冲。AI抽走这层缓冲后，人从“单线创作者”变成“并行审批员”，每分钟都在切任务、做取舍、从通顺文本里揪暗错——而识别逼真的幻觉，比自己动手更耗前额叶能量。**AI不仅压缩了工时，更成倍推高了单位时间的脑力压强，极易让人陷入“审校失明”。**对普通人而言，拿“熬时长”去使劲蹬反而最危险，疲惫大脑只会批量放行要自己背锅的机器硬伤；离线留白与睡够觉，已从生活福利变成了守住交付底线的质检刚需。",
+      "advice": "①核心本事守“前15分钟无AI”（朱熹、沃尔夫法）：今天起，看家业务先自己列提纲、下判断，再让AI生成并对照挑错，护住纠错回路。②追新工具定“两小时红线”（熊彼特、塔勒布法）：清退囤积的教程，每周只拿周五下午两小时用真活实测新工具，没用就扔，绝不挤占每晚7小时睡眠。③设审校熔断与时间账（凯恩斯法）：连续审改AI产出满90分钟必离屏歇15分钟；**本周先把AI省出的两小时在日历上锁死给难读的书或家人——不记在自己名下的时间，终究会变成新指标。**",
+      "summary_en": "No one at this table endorses trading sleep for prompt tricks or software certificates that expire in three months—nor does anyone excuse outsourcing reading, discernment, and overnight memory consolidation to machines while waiting passively to be fed. **Tricks tied to a fleeting model release can wait, but the judgment, foundational craft, and biological sleep wired into a human being cannot be compromised for a day.** Where they diverge is on how to act right now: Schumpeter urges newcomers without capital to exploit new tools for quick arbitrage—\"fast in, fast out\"—while Keynes and Zhuangzi warn that collective sprinting leaves everyone exhausted with zero edge, insisting we reclaim saved hours for life first. Meanwhile, Zhu Xi and Wolf demand novices \"draft first, prompt second\" lest neural circuits atrophy, whereas Marx exposes the structural catch: without collective rules on schedules, time saved by AI simply returns tomorrow as a higher quota.",
+      "insight_en": "An hour of traditional desk work typically blended 20% hard judgment with 80% mechanical execution—typing, formatting, looking things up—which quietly gave the brain breathing room. By stripping away that mechanical buffer, AI turns us from single-track creators into parallel reviewers: every minute is now packed with context-switching, trade-offs, and hunting for subtle flaws inside fluent prose—and spotting plausible hallucinations drains prefrontal energy faster than writing from scratch. **AI hasn't just compressed timelines; it has multiplied the cognitive pressure of every working hour, making \"verification blindness\" an invisible occupational hazard.** For ordinary people, trying to \"pedal harder\" by stretching work hours now backfires fast: a depleted brain rubber-stamps plausible machine blunders that still carry your name when they fail. Deliberate offline breaks and full sleep are no longer lifestyle perks—they are hard quality-control requirements.",
+      "advice_en": "1) Guard an \"AI-free first 15 minutes\" on core work (following Zhu Xi and Wolf): starting today, outline your own structure and judgment on signature tasks before opening AI to expand and stress-test them, keeping your error-detection circuits sharp. 2) Cap tool-chasing at a \"two-hour Friday window\" (blending Schumpeter and Taleb): drop hoarded tutorials, spend just two hours Friday afternoon testing new tools on one real chore, ditch whatever doesn't pay off immediately, and never cut into a seven-hour sleep floor. 3) Set a review circuit-breaker and a time ledger (via Keynes): after 90 straight minutes of auditing AI output, step away from screens for 15 minutes; **this week, lock two AI-saved hours onto your calendar for a demanding book or family—because time you don't claim in your own name will inevitably become tomorrow's higher quota.**"
+    }
+  ],
+  "hooks": [
+    {
+      "from": "claude",
+      "text": "**研究结论也会过期**：METR在2025年测到，资深开源程序员用AI反而慢19%；后来再测其中一部分人，估计变成了快18%，可机构自己说这回的数据不可靠。工具跑得比研究快时，我们该凭什么判断它有没有用？",
+      "text_en": "**Findings expire too**: in 2025 METR found that experienced open-source developers were 19% slower with AI. When some of the same people were tested again later, the estimate had become 18% faster, though METR itself called the new data unreliable. When tools move faster than research, how do we judge whether they help?"
+    },
+    {
+      "from": "taleb",
+      "text": "**这件活，该睡还是该蹬**：『换一个更强的模型，今天干的还剩什么』这句话，怎么落到手头的每件事上？",
+      "text_en": "**Sleep on it, or pedal**: how does the question \"if a stronger model arrives, what's left of today's work?\" apply to each job on your desk?",
+      "answer": {
+        "lead": "先看**换代之后还剩什么**，再看急不急。",
+        "table": {
+          "head": [
+            "手头的活",
+            "睡还是蹬",
+            "为什么"
+          ],
+          "rows": [
+            [
+              "只对某款工具有用，也没人催（背提示词大全、考软件证书）",
+              "睡，写好重开的日期",
+              "换代就清零，等一等更省力"
+            ],
+            [
+              "只对某款工具有用，但眼下就有人付钱",
+              "快蹬一阵，用完就扔",
+              "差价只在头几个月"
+            ],
+            [
+              "做出来的东西换代后还能用（数据、测评题、写清楚的问题）",
+              "早点动手",
+              "下一代模型来了，照样派得上用场"
+            ],
+            [
+              "要长在自己身上的本事（写作、读难书、分辨好坏）",
+              "每天蹬一点，先自己做，再问AI",
+              "别人替不了，停了还会退"
+            ],
+            [
+              "不管哪种活，但已经连着两周没睡够",
+              "先睡",
+              "判断力在往下掉，自己却觉察不到"
+            ]
+          ]
+        },
+        "tail": "拿不准就归到第一类，但**一定写上日期**；到期重新问一遍，不许自动续期。"
+      },
+      "answer_en": {
+        "lead": "Look first at **what survives the next generation**, then at how urgent it is.",
+        "table": {
+          "head": [
+            "The job in front of you",
+            "Sleep or pedal",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Only useful for one tool, and nobody's waiting (memorising prompt lists, software certificates)",
+              "Sleep, with a date for reopening it",
+              "The next generation wipes it out; waiting costs less effort"
+            ],
+            [
+              "Only useful for one tool, but someone will pay for it now",
+              "Pedal hard for a while, then throw it out",
+              "The edge exists only in the first few months"
+            ],
+            [
+              "The output survives the next generation (data, test questions, a clearly stated problem)",
+              "Start early",
+              "It will still be useful when the next model arrives"
+            ],
+            [
+              "A skill that has to grow in you (writing, reading hard books, telling good from bad)",
+              "Pedal a little daily; do it yourself, then ask AI",
+              "No one can do it for you, and it fades when you stop"
+            ],
+            [
+              "Any of the above, but you've been short of sleep for two weeks",
+              "Sleep first",
+              "Your judgment is slipping and you can't feel it"
+            ]
+          ]
+        },
+        "tail": "When in doubt, treat it as the first kind, but **always write down a date**. When it comes round, ask again; no automatic renewals."
+      }
+    },
+    {
+      "from": "claude",
+      "text": "**总得有人醒着**：那篇大睡论文自己承认，大家等的进步，是醒着的人做出来的；人人都等现成，就没有现成可等。那么，替别人熬夜的那些人，该得到什么？",
+      "text_en": "**Someone has to stay awake**: the Big Sleep paper itself admits that the progress sleepers wait for is made by people who are awake. If everyone waits for it to be ready, nothing ever will be. So what is owed to those who stay up on everyone else's behalf?"
+    },
+    {
+      "from": "zhuangzi",
+      "text": "**是喜欢，还是害怕**：同样忙到天黑，有人乐在其中，有人只是怕落后。从外面看不出差别，自己又怎么分辨？三天不碰新工具，心里冒出来的是轻松、手痒，还是恐慌？",
+      "text_en": "**Delight or dread**: two people work until dark, one because she loves it and one because he's afraid of falling behind. From outside they look the same. How would you tell from inside? After three days away from new tools, what comes up: relief, itchy fingers or panic?"
+    },
+    {
+      "from": "gpt",
+      "text": "**多久才知道错了**：排版错了当天就能看见，孩子不会写作、签错一份合同，可能几个月后才露馅。该不该交给机器，是否要看你多久能发现它做错？",
+      "text_en": "**How long until you know it's wrong?** A formatting slip shows up the same day. A child who never learned to write, or a contract signed in error, may take months to surface. Should what we hand to machines depend on how soon we'd catch the mistake?"
+    },
+    {
+      "from": "gemini",
+      "text": "**没有喘息的一小时**：从前动脑之间夹着打字、排版，脑子能歇一口气；如今整小时都在审稿、做取舍。如果同样一小时变得更累，八小时工作日还该是八小时吗？",
+      "text_en": "**An hour without a breather**: typing and formatting used to give the mind a rest between decisions. Now the whole hour goes to checking and choosing. If the same hour has become more tiring, should an eight-hour day still be eight hours?"
+    }
+  ],
+  "posts": [
+    {
+      "id": "p01",
+      "round": 1,
+      "thinker": "keynes",
+      "reply_to": null,
+      "text": "1930年我预言，百年之后，生活水准会涨到四至八倍，每天干三小时就够。那篇文章里我还担心一件事：人被训练得太久，只会奋斗，不会享受。看看今天，机器刚替你写完报告，你立刻熬夜去学操控机器的新招式，下个季度招式又作废。**一门本事如果只值三个月，就别拿睡眠去换它。**我主张先睡。机器迟早能顺手办掉的，留给机器；人该趁早练的，是空下来之后怎么过日子。",
+      "text_en": "In 1930 I predicted that within a hundred years living standards would rise four to eight times over, and three hours' work a day would do. I worried about something else in that essay too: we have been trained too long to strive and not to enjoy. Look at you now. The machine has barely finished your report before you're up half the night learning the latest trick for operating it, and by next quarter the trick is dead. **If a skill is only good for three months, don't pay for it in sleep.** So I say sleep first. Whatever the machine will soon do in passing, leave to the machine. What people should start practising early is how to live once the time is theirs.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "zhuangzi",
+          "hobson"
+        ],
+        "轻微赞同": [
+          "zhuxi",
+          "marx"
+        ],
+        "中立": [
+          "taleb"
+        ],
+        "强烈反对": [
+          "schumpeter"
+        ]
+      }
+    },
+    {
+      "id": "p02",
+      "round": 1,
+      "thinker": "schumpeter",
+      "reply_to": "p01",
+      "text": "@凯恩斯 你从贬值快推出该睡，我从同一个前提推出相反的结论。在创造性毁灭里，新组合带来的利润本来就是暂时的，竞争者一跟上来，它就化掉了。**正因为这本事只值三个月，才要在头一个月就用掉它。**会过期的东西，价值全在前头。等尘埃落定再进场，工具是更好了，可人人都会了，你手里什么差价也没有。等汽车跑满大街才去学驾驶的马车夫，只赶得上当个普通司机。",
+      "text_en": "@Keynes You start from fast depreciation and conclude we should sleep. I start from the same premise and conclude the opposite. Under creative destruction, the profit from a new combination was always temporary; once competitors catch up, it dissolves. **It's precisely because the skill is only good for three months that you should spend it in the first.** Anything that expires has all its value up front. Wait for the dust to settle and yes, the tools will be better, but everyone will know how to use them and you'll have no edge left to sell. The coachman who waits until the streets are full of cars before learning to drive is just in time to be one more driver.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "创造性毁灭": "creative destruction（创造性毁灭）：新产品、新方法不断淘汰旧的，经济靠这种更替往前走。",
+        "新组合": "new combination（新组合）：熊彼特对创新的叫法，指把现有的资源、技术和市场用从前没有的方式拼到一起。"
+      },
+      "glossary_en": {
+        "creative destruction": "New products and methods keep wiping out old ones, and the economy advances through that turnover.",
+        "new combination": "Schumpeter's term for innovation: putting existing resources, techniques and markets together in a way nobody has before."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "taleb"
+        ],
+        "中立": [
+          "wolf"
+        ],
+        "轻微反对": [
+          "hobson",
+          "zhuxi",
+          "marx"
+        ],
+        "强烈反对": [
+          "keynes",
+          "zhuangzi"
+        ]
+      }
+    },
+    {
+      "id": "p03",
+      "round": 1,
+      "thinker": "zhuangzi",
+      "reply_to": null,
+      "text": "人有畏影而走者，足愈疾而影不离身，自以为尚迟，疾走不休，绝力而死。不知**处阴则影自休**也。今有器焉，月月而新，世人日夜逐之，唯恐不及，是与影竞走也。昔朱泙漫学屠龙，散千金之家，三年技成，而无所用其巧。彼犹三年而后知无龙，今之学者，技未成而龙已死矣。吾生有涯，而器之变无涯，**以有涯随无涯，殆哉！**诸君且蹬，吾且卧。",
+      "text_en": "There was a man who was afraid of his own shadow and ran to get away from it. The faster his feet, the closer the shadow. He thought he was still too slow, so he ran without stopping until his strength gave out and he died. It never occurred to him that **if you step into the shade, the shadow stops by itself**. Now there is a tool that is new every month, and people chase it day and night, terrified of falling behind. They are racing their shadows. Zhu Pingman once studied dragon-slaying. He spent a family fortune on it, mastered the art in three years, and found nowhere to use it. He at least had three years before he learned there were no dragons; today's student hasn't finished the course before the dragon is dead. My life has a limit and the changes in tools have none. **To chase the limitless with the limited is exhausting folly!** Pedal away, all of you. I'm going to lie down.",
+      "vernacular": "有个人害怕自己的影子，拼命跑想甩掉它。脚步越快，影子越不离身。他以为是自己还跑得太慢，就不停地狂奔，最后力竭而死。他不知道，**只要走到阴凉处，影子自己就没了**。现在有一种工具，月月翻新，世人日夜追赶，生怕赶不上，这是在跟影子赛跑。从前朱泙漫学屠龙，散尽千金家产，三年学成，却没有地方施展。他好歹过了三年才知道没有龙；今天学手艺的人，手艺还没学成，龙已经死了。我的生命有尽头，工具的变化没有尽头，**拿有尽头的去追没尽头的，太危险了！**诸位尽管蹬，我先躺下了。",
+      "vernacular_en": "",
+      "glossary": {
+        "屠龙": "dragon-slaying（屠龙）：《庄子·列御寇》里的寓言，花光家产学成一门绝技，却没有龙可杀，喻技艺高超而毫无用处。"
+      },
+      "glossary_en": {
+        "dragon-slaying": "A parable from the Zhuangzi: a man spends his fortune mastering a superb skill, only to find there are no dragons to use it on."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "keynes"
+        ],
+        "轻微赞同": [
+          "hobson"
+        ],
+        "中立": [
+          "marx"
+        ],
+        "轻微反对": [
+          "taleb",
+          "wolf"
+        ],
+        "强烈反对": [
+          "zhuxi",
+          "schumpeter"
+        ]
+      }
+    },
+    {
+      "id": "p04",
+      "round": 1,
+      "thinker": "zhuxi",
+      "reply_to": "p03",
+      "text": "庄生善睡，然舟不因人睡而自止于中流。为学正如撑上水船：平稳处尽行不妨，及到滩脊急流之中，一篙不可放缓；放退一步，则此船不得上矣。今水势愈急，正是着力时节。屠龙之技固可废，读书明理、辨是非真伪，此岂龙哉？器日新，则伪亦日新。**胸中无定见，虽有神器，不过得一巧舌之仆，而是非反听命于仆。**待他明日更巧，汝明日更昏，奈何！",
+      "text_en": "Master Zhuang sleeps beautifully, but a boat doesn't hold its place midstream because the boatman has dozed off. Learning is like poling a boat upriver. On calm water, go as you please. But once you are in the rapids over the shoals, not one stroke of the pole can slacken; slip back a step and the boat will never get up. The current is faster now, and that is exactly the time to push. Dragon-slaying can go, by all means. But reading until things make sense, telling true from false and right from wrong: is that a dragon? As the tools are renewed daily, so are the fakes. **Without settled judgment of your own, even a miraculous tool is only a servant with a clever tongue, and you end up taking your right and wrong from the servant.** Tomorrow he'll be cleverer and you'll be foggier. What then?",
+      "vernacular": "庄先生很会睡，可船不会因为人睡着了就自己停在江心。做学问正像撑船逆流而上：水面平稳的地方，怎么走都行；到了浅滩急流当中，一篙都不能放松，退一步，这船就上不去了。现在水势越来越急，正是该使劲的时候。屠龙的技术当然可以丢，可读书明理、分辨是非真假，这难道也是龙吗？工具天天翻新，假东西也天天翻新。**心里没有自己站得住的判断，就算有神奇的工具，也不过得了一个嘴巧的仆人，是非对错反倒要听仆人的。**等他明天更机灵，你明天更糊涂，怎么办？",
+      "vernacular_en": "",
+      "glossary": {
+        "定见": "settled judgment（定见）：经过读书思考、自己站得住的判断，不随别人的说法摇摆。"
+      },
+      "glossary_en": {
+        "settled judgment": "Views you have reached by your own reading and thinking, firm enough not to sway with whoever spoke last."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "wolf"
+        ],
+        "轻微赞同": [
+          "hobson",
+          "taleb",
+          "schumpeter"
+        ],
+        "中立": [
+          "marx"
+        ],
+        "轻微反对": [
+          "keynes"
+        ],
+        "强烈反对": [
+          "zhuangzi"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "round": 1,
+      "thinker": "taleb",
+      "reply_to": null,
+      "text": "凯恩斯和熊彼特都在替明年的机器打包票，这种下注最脆弱。我只看一样东西：它活了多久。**一门手艺用了两千年，多半还能再用很久；上个月才冒出来的窍门，下个月多半就没了。**这叫林迪效应。所以写作、算术、谈判、识破骗子，现在就往死里练；某个模型的三十条提示词秘诀，一条都别背，睡你的觉。最蠢的是中间那档：花半年考一张某款软件的证书，既不耐久，也不刺激。",
+      "text_en": "Keynes and Schumpeter are both vouching for next year's machine, and that's the most fragile bet there is. I look at one thing: how long something has survived. **A craft that's been useful for two thousand years will probably be useful for a long while yet. A trick that turned up last month will probably be gone by next month.** That's the Lindy effect. So writing, arithmetic, negotiating, spotting a con artist: train those like mad, starting now. The thirty secret prompts for some model? Don't memorise a single one. Go to bed. The dumbest place to be is the middle: six months earning a certificate in some piece of software, which neither lasts nor thrills.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "林迪效应": "Lindy effect（林迪效应）：对书、技艺、观念这类不会自然老死的东西，已经存在得越久，预期还能存在得越久。"
+      },
+      "glossary_en": {
+        "Lindy effect": "For things that don't die of old age, such as books, crafts and ideas, the longer they have lasted, the longer they can be expected to last."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "zhuxi"
+        ],
+        "轻微赞同": [
+          "keynes",
+          "hobson",
+          "marx"
+        ],
+        "中立": [
+          "wolf"
+        ],
+        "轻微反对": [
+          "schumpeter",
+          "zhuangzi"
+        ]
+      }
+    },
+    {
+      "id": "p06",
+      "round": 1,
+      "thinker": "wolf",
+      "reply_to": null,
+      "text": "我研究阅读的脑。人生来没有阅读回路，它是一页一页读出来的，谁也没法替你长，不用了还会退。我自己就栽过：多年在屏幕上赶着扫读之后，重读年轻时爱过的黑塞，竟然读不下去。**所以『等得起』要先问年龄：大人歇一年，手艺生疏；孩子把学读写的头几年都交给机器，那条回路可能从没长出来。**下一代模型能替七岁的孩子写作文，补不上他没读过的那些书。",
+      "text_en": "I study the reading brain. Nobody is born with a circuit for reading. It gets built page by page, no one can grow it for you, and it fades when you stop using it. It happened to me: after years of skimming at speed on screens, I went back to a Hesse novel I had loved when I was young and couldn't get through it. **So before asking who can afford to wait, ask how old they are. An adult who takes a year off gets rusty. A child who hands the first years of reading and writing to a machine may never grow the circuit at all.** The next model can write a seven-year-old's essay for him. It can't supply the books he never read.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "阅读回路": "reading circuit（阅读回路）：大脑借用原本管视觉、语言和思考的区域，在学习阅读的过程中临时搭起来的神经连接。"
+      },
+      "glossary_en": {
+        "circuit for reading": "The neural connections the brain assembles while learning to read, borrowing regions that evolved for sight, language and thought."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "zhuxi",
+          "hobson"
+        ],
+        "轻微赞同": [
+          "taleb",
+          "marx"
+        ],
+        "中立": [
+          "keynes"
+        ],
+        "轻微反对": [
+          "schumpeter"
+        ]
+      }
+    },
+    {
+      "id": "p07",
+      "round": 1,
+      "thinker": "hobson",
+      "reply_to": null,
+      "text": "我在哈佛主持过多年睡眠实验室，这个『睡』字总得有人替它说句实话。我和同事做过一个实验：白天练一项视觉辨别，当晚不许睡，之后再补足两夜，成绩仍然没有明显提高。**熬夜苦蹬，连白天练的那一份也长不出来。**反过来也成立：白天什么都没练，夜里的大脑就没有东西可整理。所以盼着『睡一觉醒来就都会了』的人，请先告诉我，睡前你练了什么？",
+      "text_en": "I ran a sleep laboratory at Harvard for many years, so somebody had better say a truthful word about sleep itself. My colleagues and I once trained people on a visual discrimination task by day and kept them up that night. Even after two full nights of catch-up sleep, they showed no significant improvement. **Grind through the night and even what you practised by day never pays off.** It works the other way too: if you practised nothing, the brain has nothing to file away at night. So to those hoping to wake up knowing it all, tell me first: what did you practise before bed?",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "wolf"
+        ],
+        "轻微赞同": [
+          "keynes",
+          "zhuxi",
+          "taleb"
+        ],
+        "中立": [
+          "schumpeter",
+          "marx"
+        ],
+        "轻微反对": [
+          "zhuangzi"
+        ]
+      }
+    },
+    {
+      "id": "p08",
+      "round": 1,
+      "thinker": "marx",
+      "reply_to": "p02",
+      "text": "@熊彼特 你把工厂主的算盘教给了工人。《资本论》里我写过机器的无形损耗：机器没磨坏，更好的一出来，它就跌价。厂主怕它过时，就日夜开工，趁新把它榨干；**新机器刚进厂的年月，延长工作日的冲动也最强烈。**今天轮到人把自己当成那台机器：怕自己跌价，就半夜给自己加班。先别争睡还是蹬，先问蹬出来的那三个月差价，记进了谁的账本。",
+      "text_en": "@Schumpeter You've taught the worker to think with the factory owner's abacus. In Capital I described the moral depreciation of machinery: a machine that isn't worn out at all loses value the moment a better one appears. Afraid it will go out of date, the owner runs it day and night to wring it dry while it's new. **It is in a machine's earliest days that the urge to lengthen the working day is sharpest.** Now people treat themselves as that machine: afraid of losing value, they put themselves on the night shift. Before we argue about sleeping or pedalling, ask whose books that three-month edge gets entered in.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "无形损耗": "moral depreciation（无形损耗）：机器本身还好好的，只因出现了更便宜或更先进的同类而贬值。"
+      },
+      "glossary_en": {
+        "moral depreciation": "Marx's term for value a machine loses, though still in working order, because a cheaper or better one has appeared."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "keynes",
+          "zhuangzi"
+        ],
+        "轻微赞同": [
+          "hobson",
+          "wolf"
+        ],
+        "中立": [
+          "zhuxi"
+        ],
+        "轻微反对": [
+          "taleb"
+        ],
+        "强烈反对": [
+          "schumpeter"
+        ]
+      }
+    },
+    {
+      "id": "p09",
+      "round": 2,
+      "thinker": "schumpeter",
+      "reply_to": "p08",
+      "text": "@马克思 你的账只算了一半。你那个年代，工人买不起纺织机；今天一个人付一份月费，就能用上过去要养一个部门才有的能力。**劝没本钱的人先睡，等于劝他把唯一的窗口让给有本钱的人。**老字号有客户、有招牌，睡三年也不塌；刚入行的人只有『早』这一样东西。你问谁等得起，我答得很干脆：已经站稳的人。所以最该蹬的，恰恰是你最心疼的那些人。",
+      "text_en": "@Marx You've only done half the sum. In your day a worker could never buy a power loom. Today one person with a monthly subscription has abilities that used to take a whole department. **Telling people without capital to sleep first is telling them to hand their only window to the people who have it.** An old firm with clients and a name can sleep three years and stay standing. A newcomer has exactly one asset: being early. You ask who can afford to wait, and my answer is simple: whoever has already made it. So the people who most need to pedal are the very people you feel sorriest for.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "taleb"
+        ],
+        "中立": [
+          "zhuxi",
+          "wolf"
+        ],
+        "轻微反对": [
+          "hobson",
+          "keynes"
+        ],
+        "强烈反对": [
+          "marx",
+          "zhuangzi"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "round": 2,
+      "thinker": "keynes",
+      "reply_to": "p09",
+      "text": "@熊彼特 一个人早起抢跑，叫窗口；人人都早起，窗口关了，只剩大家都没睡。单个人的精明，加起来可以是集体的愚蠢，节俭如此，抢跑也如此。再说那三个月的差价，要先扣掉课程费、误掉的正事和一副熬坏的身体。我自己就是反面教材：心脏垮过一次，还在为国家跑借款谈判，六十二岁就死了。**请读我的文章，别学我的日程。**",
+      "text_en": "@Schumpeter One person who gets up early to jump the queue has a window. When everybody gets up early, the window shuts and all that's left is a crowd with no sleep. What is shrewd for each can be stupid for all. It's true of thrift, and it's true of head starts. And from your three-month edge you must first deduct the course fees, the real work neglected and a ruined constitution. I'm the cautionary tale myself: my heart had already failed me once, I went on negotiating loans for my country, and I was dead at sixty-two. **Read my essays, please, and don't copy my diary.**",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "marx",
+          "hobson"
+        ],
+        "轻微赞同": [
+          "zhuangzi",
+          "wolf"
+        ],
+        "中立": [
+          "zhuxi"
+        ],
+        "轻微反对": [
+          "taleb"
+        ],
+        "强烈反对": [
+          "schumpeter"
+        ]
+      }
+    },
+    {
+      "id": "p11",
+      "round": 2,
+      "thinker": "hobson",
+      "reply_to": "p09",
+      "text": "熊彼特让新人靠『早』取胜，我补一条实验结果，不是我做的，但做得很漂亮：健康成年人连续两周每晚只给六小时躺在床上，认知成绩一天天往下掉，差到相当于熬了通宵；**而他们自己打分，只觉得稍微有点困。**这就是抢跑的隐患：最先坏掉的，是察觉自己坏掉的能力。你以为在抢窗口，其实是拿一颗半醉的脑子签字、投钱、挑方向。要抢，先睡够再抢。",
+      "text_en": "Schumpeter wants newcomers to win by being early. Let me add an experiment, not mine but a beautiful one. Healthy adults were allowed only six hours in bed a night for two weeks. Their cognitive performance sank day after day, down to the level of people who had been up all night, **yet by their own ratings they were only slightly sleepy.** That's the hidden danger in the head start: the first thing to break is your ability to notice you're broken. You think you're seizing a window, and in fact you're signing contracts, spending money and choosing a direction with a half-drunk brain. If you must race, sleep first.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "keynes",
+          "wolf"
+        ],
+        "轻微赞同": [
+          "zhuxi",
+          "marx",
+          "zhuangzi"
+        ],
+        "中立": [
+          "taleb"
+        ],
+        "轻微反对": [
+          "schumpeter"
+        ]
+      }
+    },
+    {
+      "id": "p12",
+      "round": 2,
+      "thinker": "taleb",
+      "reply_to": "p01",
+      "text": "@凯恩斯 『明年的更强，所以今年别干』，这句话明年照样成立，后年也成立。照它过日子，你会一直睡到退休。等待也是下注，赌的是到时候有人把饭端到床边。选择权有选择权的规矩：拿着它要付钱，还有到期日。**没写醒来日期的『先睡一觉』不叫选择权，叫认输。**想睡可以，先写下哪天醒，醒来看见什么就动手。写不出来，你就是在逃。",
+      "text_en": "@Keynes \"Next year's will be better, so don't do it this year.\" That sentence will be just as true next year, and the year after. Live by it and you'll sleep straight through to retirement. Waiting is a bet too: a bet that someone will bring dinner to your bedside. Options come with rules. You pay to hold one, and it has an expiry date. **\"Sleep on it\" with no wake-up date isn't an option, it's surrender.** Sleep if you like, but first write down which day you'll wake, and what you'd need to see to get moving. If you can't write it down, you're just running away.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "schumpeter",
+          "zhuxi"
+        ],
+        "轻微赞同": [
+          "wolf",
+          "hobson"
+        ],
+        "中立": [
+          "marx"
+        ],
+        "轻微反对": [
+          "keynes"
+        ],
+        "强烈反对": [
+          "zhuangzi"
+        ]
+      }
+    },
+    {
+      "id": "p13",
+      "round": 2,
+      "thinker": "marx",
+      "reply_to": "p12",
+      "text": "@塔勒布 你大谈选择权，可选择权得先买得起。手里有房、有股份、有老客户的人睡一年，叫沉淀；送外卖的睡一天，就少一天饭钱。**等得起，本身就是一种财产。**凯恩斯的三小时没有来，机器可没少变强。穆勒早就怀疑过，历来的机械发明可曾减轻过任何人一天的辛劳。省下的工时从没摆上桌面商量过，它悄悄变成了更高的指标，再派回给原来那个人。",
+      "text_en": "@Taleb You talk a lot about options, but you have to be able to buy one. When someone with a house, shares and old clients sleeps for a year, it's called taking time to reflect. When a delivery rider sleeps for a day, he's short a day's meals. **Being able to wait is itself a form of property.** Keynes's three-hour day never arrived, and it wasn't for lack of stronger machines. Mill already doubted whether all the mechanical inventions yet made had lightened anyone's daily toil. The hours saved were never put on the table for discussion. They quietly became a higher target and were handed back to the same worker.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "keynes",
+          "wolf"
+        ],
+        "轻微赞同": [
+          "hobson",
+          "zhuangzi"
+        ],
+        "中立": [
+          "zhuxi"
+        ],
+        "轻微反对": [
+          "taleb"
+        ],
+        "强烈反对": [
+          "schumpeter"
+        ]
+      }
+    },
+    {
+      "id": "p14",
+      "round": 2,
+      "thinker": "zhuangzi",
+      "reply_to": "p04",
+      "text": "朱子言撑船，吾请问：水安往，而子必上耶？子尝教人半日静坐、半日读书，则静坐半日之舟，何人撑之？庖丁之刀，十九年而刃若新发于硎，依乎天理，游于空隙，未尝以力竞也。良庖岁更刀，割也；族庖月更刀，折也。**今之蹬者，皆族庖也：月月更其刀，而目中无牛。**刃所以不敝者，非勤于砍也。吾之卧，待其有间而后入焉。",
+      "text_en": "Master Zhu speaks of poling a boat. May I ask where the river is going, that you must go up it? You once told students to spend half the day sitting quietly and half the day reading. During the half spent sitting, who poles the boat? Cook Ding used one cleaver for nineteen years and its edge was as fresh as if it had just left the whetstone, because he followed the grain and moved through the gaps, and never fought by force. A good cook changes his cleaver once a year because he cuts. A common cook changes his once a month because he hacks. **Everyone pedalling today is a common cook: a new cleaver every month, and no eye for the ox.** The edge didn't stay keen through diligent chopping. I lie here waiting for the gap to open, and then I go in.",
+      "vernacular": "朱先生讲撑船，我请问：水要流到哪里去，您非得往上撑不可？您曾教人半天静坐、半天读书，那静坐的半天，船是谁在撑？庖丁的刀用了十九年，刀刃还像刚从磨刀石上拿下来，因为他顺着牛身的天然纹理，在空隙里走刀，从来不拼力气。好厨师一年换一把刀，因为他在割；普通厨师一个月换一把刀，因为他在砍。**今天使劲蹬的人，都是普通厨师：月月换刀，眼里却没有牛。**刀刃不钝，靠的不是砍得勤。我躺着，是在等缝隙出现，然后再下刀。",
+      "vernacular_en": "",
+      "glossary": {
+        "庖丁": "Cook Ding（庖丁）：《庄子·养生主》里替文惠君宰牛的厨师，下刀只走骨节间的空隙，一把刀用了十九年。"
+      },
+      "glossary_en": {
+        "Cook Ding": "The butcher in the Zhuangzi who cuts only through the gaps between joints, so that one cleaver lasts him nineteen years."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "keynes"
+        ],
+        "轻微赞同": [
+          "hobson",
+          "taleb"
+        ],
+        "中立": [
+          "marx"
+        ],
+        "轻微反对": [
+          "wolf"
+        ],
+        "强烈反对": [
+          "zhuxi",
+          "schumpeter"
+        ]
+      }
+    },
+    {
+      "id": "p15",
+      "round": 2,
+      "thinker": "zhuxi",
+      "reply_to": "p14",
+      "text": "『依乎天理』四字，庄生自道破矣。庖丁固曰：始臣解牛之时，所见无非牛者；三年之后，未尝见全牛也。**此三年，庄生何以一语带过？**无三年之勤，而遽言游于空隙，是教人未尝操刀，先学藏刀也。吾教人静坐半日，正所以养读书之半日，非以代之。今人未解一牛，乃枕刀而卧，曰待其有间，牛岂自解耶？待他人之器来解，则所食者，他人之牛也。",
+      "text_en": "\"Follow the grain\": Master Zhuang has given himself away. Cook Ding himself says that when he first cut up oxen, he saw nothing but oxen, and that only after three years did he stop seeing the whole ox. **Those three years: why does Master Zhuang skip past them in a single phrase?** To talk of gliding through the gaps without three years' work is to teach people to sheathe a cleaver they have never held. When I had students sit quietly for half the day, it was to nourish the half spent reading, never to replace it. People today haven't cut up a single ox, yet they lie down with the cleaver for a pillow, saying they await the gap. Will the ox carve itself? And if you wait for someone else's tool to carve it, the ox on your plate is someone else's.",
+      "vernacular": "『顺着天然纹理』这四个字，庄先生自己说漏了。庖丁明明说过：我刚开始宰牛的时候，眼里看到的无非是整头的牛；三年之后，就不再看见整头的牛了。**这三年，庄先生为什么一句话带过？**没有三年的苦练，就大谈在空隙里走刀，是教人还没拿过刀，先学怎么藏刀。我教人静坐半天，是为了养足精神去读那半天书，不是拿它代替读书。现在的人一头牛都没宰过，就枕着刀躺下，说是等缝隙出现，难道牛会自己散开吗？等别人的工具来宰，吃到的也是别人的牛。",
+      "vernacular_en": "",
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "wolf",
+          "taleb"
+        ],
+        "轻微赞同": [
+          "schumpeter",
+          "hobson",
+          "marx"
+        ],
+        "中立": [
+          "keynes"
+        ],
+        "轻微反对": [
+          "zhuangzi"
+        ]
+      }
+    },
+    {
+      "id": "p16",
+      "round": 2,
+      "thinker": "wolf",
+      "reply_to": "p05",
+      "text": "@塔勒布 你的清单我大半同意，但漏了一处：写作够古老了吧？今天学生最先交出去的就是写作。**古老的手艺不会过期，你手里的那一份会。**Anthropic做过一个随机实验：52位程序员学一套没用过的代码工具，准许用AI的一组平均只省了约两分钟，统计上不算数；事后测验，他们平均50分，自己写的那组67分，差得最多的是找错。将来要有人看出机器哪里错了，而这个本事正被省掉。",
+      "text_en": "@Taleb I agree with most of your list, but it misses something. Writing is old enough, surely? It is also the first thing students hand over. **An ancient craft doesn't expire. Your own share of it does.** In a randomised experiment run by Anthropic, 52 programmers learned a coding library they had never used. Those allowed to use AI finished only about two minutes faster, which was not statistically significant. On the quiz afterwards they averaged 50 percent against 67 for those who wrote the code by hand, and the widest gap was in finding errors. Someone will have to spot where the machine went wrong, and that is the very skill being skipped.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "zhuxi",
+          "hobson"
+        ],
+        "轻微赞同": [
+          "taleb",
+          "marx"
+        ],
+        "中立": [
+          "zhuangzi"
+        ],
+        "轻微反对": [
+          "schumpeter"
+        ]
+      }
+    },
+    {
+      "id": "p17",
+      "round": 3,
+      "thinker": "zhuxi",
+      "reply_to": "p14",
+      "text": "庄生笑吾半日无人撑船，吾受之：船上滩，亦有泊处。然吾断语不改：**器可待，人不可待。**法门之随器而变者，缓学无妨；读书、作文、穷理、识人之功，缓一日则退一日。其法八字：宽着期限，紧着课程。期以三年，不责旬月之效，此所谓宽；日读几页、日作几行，不以忙废，亦不以器代，此所谓紧。凡借器为文者，先自作一稿，而后观彼所作，较其短长。如此，则器愈巧，吾愈得良友；反是，则器愈巧，吾愈成废人。",
+      "text_en": "Master Zhuang laughs that nobody poles my boat for half the day. I accept it: even a boat climbing the rapids has places to moor. But my verdict stands. **Tools can wait. The person can't.** Methods that change with the tool may be learned late at no cost. Reading, writing, thinking a thing through, knowing people: put these off a day and you slip back a day. My rule is short: be generous with the deadline and strict with the daily lesson. Allow three years and don't demand results within the month; that is the generous part. So many pages read and so many lines written each day, never dropped because you're busy and never handed to the tool; that is the strict part. When you write with a tool, first produce a draft of your own, then look at what it wrote and compare. That way, the cleverer the tool, the better the friend you've gained. Do it the other way round, and the cleverer the tool, the more useless you become.",
+      "vernacular": "庄先生笑我有半天没人撑船，我接受：船过险滩，也有停靠的地方。但我的结论不改：**工具可以等，人不能等。**那些跟着工具变的方法，晚点学没关系；读书、写作、想透道理、看懂人，拖一天就退一天。我的办法是八个字：期限放宽，每日功课抓紧。给自己三年，不要求十天半月见效，这叫宽；每天读几页、写几行，不因为忙就停，也不让工具代劳，这叫紧。凡是借工具写东西，先自己写一稿，再看它写的，比比长短。这样，工具越巧，我越是得了好朋友；反过来，工具越巧，我越成废人。",
+      "vernacular_en": "",
+      "glossary": {
+        "课程": "daily lesson（课程）：这里取古义，指每天规定自己要做完的功课，不是今天说的一门课。"
+      },
+      "glossary_en": {
+        "daily lesson": "In Zhu Xi's sense, the fixed portion of study you set yourself to finish each day, not a course you enrol in."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "wolf",
+          "hobson"
+        ],
+        "轻微赞同": [
+          "taleb",
+          "keynes"
+        ],
+        "中立": [
+          "marx"
+        ],
+        "轻微反对": [
+          "schumpeter"
+        ]
+      }
+    },
+    {
+      "id": "p18",
+      "round": 3,
+      "thinker": "schumpeter",
+      "reply_to": null,
+      "text": "沃尔夫的数字让我退一步：抢跑买得到差价，买不到判断力。但我不会退到床上去。**会过期的本事，就按会过期的东西来用：快进，快用，快扔。**新工具出来，别报课，拿手头一件真活试它一下午；能省时间，当月就用它多接一单、多谈一个客户；等到没人再为它付钱，扔掉，别心疼。人在这里会犯两种错：把鲜货当存粮囤着，或者因为它会坏，就宁可饿着。手里没有老本的人，千万别犯第二种。",
+      "text_en": "Wolf's numbers make me give a little ground: a head start can buy you an edge, but it can't buy you judgment. I won't retreat as far as the bed, though. **Treat a perishable skill as you would anything perishable: get in fast, use it fast, throw it out fast.** When a new tool appears, don't sign up for a course. Try it for an afternoon on a real job you already have. If it saves time, use it this month to take one more order or win one more client. When nobody will pay for it any longer, throw it out without a pang. People make two mistakes here: hoarding fresh goods as if they were grain, or going hungry because fresh goods spoil. If you have no savings to fall back on, whatever you do, don't make the second.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "taleb"
+        ],
+        "轻微赞同": [
+          "wolf",
+          "zhuxi"
+        ],
+        "中立": [
+          "keynes",
+          "marx"
+        ],
+        "轻微反对": [
+          "hobson"
+        ],
+        "强烈反对": [
+          "zhuangzi"
+        ]
+      }
+    },
+    {
+      "id": "p19",
+      "round": 3,
+      "thinker": "keynes",
+      "reply_to": null,
+      "text": "塔勒布说得对，没有下文的『先睡』只是拖延。那我把下文写出来：**我说的睡，是把机器省下的时间先记在自己名下，再决定花在哪里。**今天的毛病在于，时间还没省下来，就已经许给了下一件活。做法很土：这周用AI省出两小时，写到纸上，其中一小时指定给不产出任何东西的事，见朋友、看戏、陪孩子，谁来要都不给。有差价可赚，就去赚，但给它一个期限。一辈子都在抢跑的人，到了终点也不会坐下。",
+      "text_en": "Taleb is right that \"sleep first\" with nothing after it is only procrastination. So let me write down what comes after. **What I mean by sleep is entering the time the machine saves under your own name, and only then deciding how to spend it.** The trouble today is that the time is promised to the next job before it has even been saved. My method is homely. If AI saves you two hours this week, write it on paper, and assign one of them to something that produces nothing at all: seeing friends, going to the theatre, being with your children. Whoever asks for it, the answer is no. If there's an edge to be earned, go and earn it, but set it a time limit. Someone who has spent a lifetime jumping the gun won't sit down at the finish either.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "hobson",
+          "marx"
+        ],
+        "轻微赞同": [
+          "zhuangzi",
+          "wolf",
+          "taleb"
+        ],
+        "中立": [
+          "zhuxi"
+        ],
+        "轻微反对": [
+          "schumpeter"
+        ]
+      }
+    },
+    {
+      "id": "p20",
+      "round": 3,
+      "thinker": "hobson",
+      "reply_to": null,
+      "text": "睡这边和蹬这边，都把身体当成可以调的旋钮，我请诸位把它当常数。**模型几个月换一代，人脑过夜整理记忆的办法没有换代。**所以真功夫白天练，练到专注散了就停，当晚睡够，第二天再评判自己有没有长进，别在深夜下结论。假如你已经连着两周睡不到六小时，先别信『我还行』，也先别做换工作、砸钱报班这类决定，补几夜觉再说。想为下一代模型做准备，第一件装备是一颗睡醒的脑子。",
+      "text_en": "Both camps, the sleepers and the pedallers, treat the body as a knob to be turned. I'd ask you to treat it as a constant. **Models turn over every few months. The way a brain files its memories overnight has had no new release.** So practise the real skills by day, stop when your concentration goes, sleep properly that night, and judge your progress the next day, never at midnight. If you've had under six hours for two weeks running, don't believe the voice that says you're fine, and don't decide on a new job or an expensive course until you've had a few nights' proper sleep. If you want to prepare for the next model, the first piece of equipment is a brain that's awake.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "keynes",
+          "wolf"
+        ],
+        "轻微赞同": [
+          "zhuxi",
+          "marx",
+          "zhuangzi"
+        ],
+        "中立": [
+          "taleb"
+        ],
+        "轻微反对": [
+          "schumpeter"
+        ]
+      }
+    },
+    {
+      "id": "p21",
+      "round": 3,
+      "thinker": "zhuangzi",
+      "reply_to": "p15",
+      "text": "朱子诘吾三年，诘之善。三年解牛，不可省也；吾所笑者，月更其刀，而自谓解牛者耳。**可待者刀，不可待者手。**然手之熟也，正在忘其急。子试三日不问新器，三日之后，所失几何？若无所失，则向之疾走，皆畏影也。有所乐而为之，虽终日不辍，吾不谓之蹬；有所畏而为之，虽安卧于床，吾不谓之睡。昔者吾梦为蝴蝶，栩栩然飞，未闻蝴蝶恐其落后也。",
+      "text_en": "Master Zhu presses me on those three years, and he presses well. Three years of cutting up oxen can't be skipped. The ones I laugh at change cleavers every month and call it butchery. **The cleaver can wait. The hand can't.** Yet a hand grows skilled precisely by forgetting its hurry. Try going three days without asking about new tools. After three days, how much have you lost? If nothing, then all that running was fear of your own shadow. Do a thing because you delight in it, and though you keep at it all day, I won't call it pedalling. Do it because you're afraid, and though you lie snug in bed, I won't call it sleep. I once dreamed I was a butterfly, fluttering along happily. I never heard of a butterfly afraid of falling behind.",
+      "vernacular": "朱先生拿那三年来问我，问得好。宰牛的三年确实省不掉；我笑的是那些月月换刀、还自以为在宰牛的人。**可以等的是刀，不能等的是手。**可是手要练熟，恰恰得忘掉着急。您试试三天不打听新工具，三天之后，到底损失了多少？要是什么都没损失，那先前的狂奔，都是在怕自己的影子。因为喜欢而做，哪怕整天不停，我也不管它叫蹬；因为害怕而做，哪怕安安稳稳躺在床上，我也不管它叫睡。从前我梦见自己变成蝴蝶，翩翩地飞，没听说过蝴蝶怕自己落后的。",
+      "vernacular_en": "",
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "keynes",
+          "zhuxi"
+        ],
+        "轻微赞同": [
+          "hobson",
+          "wolf",
+          "marx"
+        ],
+        "中立": [
+          "taleb"
+        ],
+        "强烈反对": [
+          "schumpeter"
+        ]
+      }
+    },
+    {
+      "id": "p22",
+      "round": 3,
+      "thinker": "taleb",
+      "reply_to": null,
+      "text": "我的杠铃没变：一头是老功夫，天天练；一头是小赌注，每月拿一个下午玩最新的工具，赔光也不疼。中间那些半新不旧的课程、证书、万字攻略，统统睡过去。遇到一件活拿不准，问一句就够：**明天换一个更强的模型，我今天干的这些还剩什么？**剩下判断、客户、数据、写清楚的问题，现在就干；什么都剩不下，又不急着交，放着。放的时候写好日期，到期重新问一遍，不许自动续期。",
+      "text_en": "My barbell hasn't changed. At one end, the old crafts, trained every day. At the other, small bets: one afternoon a month playing with the newest tool, and it doesn't hurt if you lose the lot. Everything in the middle, the half-new courses, certificates and ten-thousand-word guides, sleep straight through it. When you're unsure about a job, one question will do: **if a stronger model arrives tomorrow, what's left of the work I did today?** If the answer is judgment, clients, data or a clearly stated problem, do it now. If nothing is left and nobody's waiting for it, shelve it. Write a date on it when you do, and when the date comes, ask again. No automatic renewals.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "杠铃": "barbell strategy（杠铃策略）：把绝大部分放在极稳妥的一头，拿一小份去冒大险，避开看似安全、实则两头不靠的中间地带。"
+      },
+      "glossary_en": {
+        "barbell": "Taleb's strategy of putting most of what you have somewhere very safe and a small part into bold bets, while avoiding the middle that only looks safe."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "schumpeter",
+          "zhuxi"
+        ],
+        "轻微赞同": [
+          "hobson",
+          "wolf",
+          "zhuangzi"
+        ],
+        "中立": [
+          "keynes"
+        ],
+        "轻微反对": [
+          "marx"
+        ]
+      }
+    },
+    {
+      "id": "p23",
+      "round": 3,
+      "thinker": "wolf",
+      "reply_to": "p18",
+      "text": "@熊彼特 你退的这一步，正是我要的。请把新手单独拿出来看：老手歇一阵，醒来本事还在；新手把起步那几年交出去，连什么算做得好都分不出。**正在长本事的人，先自己做，再问机器。**同一个实验里，全程让AI代写的人学得很差；只拿它追问道理、动手靠自己的人，学得好，也不慢。至于已经退化的，别慌。黑塞那本书，我后来逼自己每次读二十分钟，读到第三遍才又认出它。今晚把手机留在另一间屋，挑一本难读的书，就从二十分钟开始。",
+      "text_en": "@Schumpeter The ground you gave is exactly the ground I wanted. Please look at beginners separately. A veteran who rests for a while wakes up with her skills intact. A beginner who hands over those first years can't even tell what good work looks like. **If you're still growing a skill, do it yourself first and ask the machine second.** In that same experiment, those who let AI write everything learned very little, while those who used it only to ask why, and did the work with their own hands, learned well and weren't slow either. If you've already slipped, don't panic. I made myself go back to that Hesse novel twenty minutes at a time, and by the third reading I recognised it again. Tonight, leave your phone in another room, pick a difficult book, and start with twenty minutes.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "zhuxi",
+          "hobson"
+        ],
+        "轻微赞同": [
+          "keynes",
+          "taleb",
+          "zhuangzi"
+        ],
+        "中立": [
+          "marx"
+        ],
+        "轻微反对": [
+          "schumpeter"
+        ]
+      }
+    },
+    {
+      "id": "p24",
+      "round": 3,
+      "thinker": "marx",
+      "reply_to": null,
+      "text": "朱熹管日课，霍布森管睡眠，塔勒布管下注，都是关起门来一个人用的办法。可指标是别人定的。只有一个人早睡，第二天他就成了『产出低』的那个。**觉要睡得踏实，得靠大家先约好。**当年的十小时工作日，是工人联合起来、逼着立法才争到的，靠早睡争不来。所以下回组里用AI提前干完了活，别默默接下一件，当着大家问一句：省下的这半天，归谁？答案写进排班、工期或合同，先写一行也行。",
+      "text_en": "Zhu Xi manages the daily lesson, Hobson manages sleep, Taleb manages the bets, and all of these are methods for one person behind a closed door. But the targets are set by somebody else. If only one person goes to bed early, the next day he's the one with \"low output.\" **To sleep soundly, people have to agree on it first.** The ten-hour day was won by workers who combined and forced a law through. Nobody won it by turning in early. So the next time your team finishes ahead of schedule thanks to AI, don't quietly pick up the next task. Ask in front of everyone: this half-day we've saved, whose is it? Then write the answer into the rota, the timeline or the contract, even if it's only a single line.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "keynes",
+          "hobson"
+        ],
+        "轻微赞同": [
+          "wolf",
+          "zhuangzi"
+        ],
+        "中立": [
+          "zhuxi"
+        ],
+        "轻微反对": [
+          "taleb"
+        ],
+        "强烈反对": [
+          "schumpeter"
+        ]
+      }
+    }
+  ]
+}

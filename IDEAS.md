@@ -260,6 +260,7 @@
 - [ ] 遇到不公的法律，该遵守还是违抗？  <!--obey-or-defy-unjust-law-->
 - [ ] 超级巨头该拆分，还是规模在造福普通人？  <!--break-up-monopolies-->
 - [ ] 没有宗教的社会，还需要神圣感吗？  <!--sacred-without-religion-->
+- [ ] AI 一直在变强，该先睡一觉，还是现在就使劲蹬？  <!--sleep-or-pedal-->
 
 ---
 

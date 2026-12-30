@@ -1,0 +1,727 @@
+{
+  "id": "does-ai-understand",
+  "question": "AI 是真的懂，还是只会接话？",
+  "question_en": "Does AI really understand, or just predict the next word?",
+  "sub": "大模型能解题写诗，换个说法又可能露馅；理解靠的是预测、规则、用法还是身体，各家各执一词",
+  "sub_en": "Large models solve problems and write poems, yet can stumble when a question is rephrased; thinkers split over whether understanding rests on prediction, rules, use or the body",
+  "date": "2026-12-30",
+  "participants": [
+    "hinton",
+    "chomsky",
+    "wittgenstein",
+    "merleauponty",
+    "piaget",
+    "dehaene",
+    "nagarjuna"
+  ],
+  "casting": [
+    {
+      "id": "hinton",
+      "reason": "深度学习先驱。他认为把下一个词猜到极致就必须理解世界，『随机鹦鹉』的说法低估了这些网络。",
+      "reason_en": "A pioneer of deep learning. He holds that predicting the next word well enough requires understanding the world, and that the 'stochastic parrot' label sells these networks short."
+    },
+    {
+      "id": "chomsky",
+      "reason": "生成语法的开创者。他坚持理解是解释『为什么不可能』，大模型只是在描述数据里什么常常跟着什么。",
+      "reason_en": "The founder of generative grammar. He insists understanding means explaining why something is impossible, and that large models merely describe what tends to follow what."
+    },
+    {
+      "id": "wittgenstein",
+      "reason": "他把问题从『它里面有没有理解』改成『它能不能把词用对、接着用对』，主张意义就在用法里。",
+      "reason_en": "He turns the question from 'is there understanding inside it' into 'can it use words rightly and keep going', holding that meaning lies in use."
+    },
+    {
+      "id": "merleauponty",
+      "reason": "知觉现象学家。他认为意义先长在身体里，没有身体的系统只握住了人类意义的外壳。",
+      "reason_en": "A phenomenologist of perception. He argues meaning first grows in the body, so a bodiless system holds only the shell of human meaning."
+    },
+    {
+      "id": "piaget",
+      "reason": "发展心理学家。他从婴儿掀布找玩具讲起，认为理解是在动作里被现实一次次推翻又重建的。",
+      "reason_en": "A developmental psychologist. Starting from babies lifting a cloth to find a toy, he argues understanding is built as reality knocks it down and we rebuild."
+    },
+    {
+      "id": "dehaene",
+      "reason": "认知神经科学家。他把『懂不懂』拉回可测的问题：能否举一反三，能否在没见过的题上不露馅。",
+      "reason_en": "A cognitive neuroscientist. He brings 'does it understand' back to what can be measured: can it generalize, and does it hold up on problems it has never seen."
+    },
+    {
+      "id": "nagarjuna",
+      "reason": "中观派祖师。他指出『真懂』和『只会接话』都预设了懂有自性，主张去看它在什么条件下靠得住。",
+      "reason_en": "Founder of the Madhyamaka school. He points out that both 'truly understands' and 'just predicts' assume understanding has an intrinsic nature, and asks instead under what conditions it can be relied on."
+    }
+  ],
+  "summaries": [
+    {
+      "ai": "claude",
+      "engine": "Opus 5.5 · 订阅(原生)",
+      "engine_en": "Opus 5.5 · subscription (native)",
+      "summary": "全场最大的共识是：**『懂』不是一个非有即无的开关，而是一组可以分开检验的本事**，大模型在其中一些上懂得真实却零碎。辛顿拿黑白棋实验证明它内部长出了世界模型，德阿纳用换皮、倒问说明它一变表面就可能露馅，连乔姆斯基也同意别争定义、去测。分歧有三处：预测能否逼出解释（辛顿对乔姆斯基）；意义是否必须扎根于身体和现实的纠正（梅洛-庞蒂、皮亚杰对维特根斯坦）；以及龙树的追问，人自己的懂也是碎的，凭什么拿『连成一张网』当标准。",
+      "summary_en": "The biggest point of agreement: **'understanding' is not an on-off switch but a bundle of abilities that can be tested separately**, and large models have some of them for real, though in fragments. Hinton used the Othello experiment to show a world model growing inside; Dehaene used reworded and reversed questions to show it can come apart when the surface changes; even Chomsky agreed to stop arguing over definitions and test. The disagreements fall in three places: whether prediction can force out explanation (Hinton versus Chomsky); whether meaning must be rooted in a body and in correction by reality (Merleau-Ponty and Piaget versus Wittgenstein); and Nāgārjuna's challenge that human understanding is fragmented too, so why make 'joined into a web' the standard?",
+      "insight": "全场都在测机器，却很少有人掉过头来测一测提问的人。心理学里有个『解释深度错觉』：人们普遍觉得自己懂拉链、马桶是怎么工作的，一旦被要求一步步写出来，自评立刻往下掉。**读完一段流畅的 AI 解释，最容易产生的不是机器的理解，而是读者自己『我懂了』的错觉。**龙树说『人亦碎』，落到日常就是这个样子：更大的风险未必是机器不懂，而是我们借来了一份理解，却当成了自己的。",
+      "insight_en": "Everyone tested the machine; hardly anyone turned round to test the person asking. Psychology has a name for it, the illusion of explanatory depth: people feel sure they know how a zipper or a flush toilet works, and their self-rating drops the moment they're asked to write it out step by step. **What a fluent AI explanation most readily produces is not the machine's understanding but the reader's own feeling of 'I get it'.** That is what Nāgārjuna's 'people are fragmented too' looks like in daily life: the bigger risk may not be that the machine fails to understand, but that we borrow an understanding and take it for our own.",
+      "advice": "第一，照德阿纳的办法亲自试一次：拿一个你懂行的问题，换个说法、倒过来各问一遍，看它稳不稳，心里对它的『不均匀』就有了数。第二，**按『错了谁来兜底』给任务分级**：写草稿、找思路，放手用；涉及健康、合同、钱，让它列依据，你至少亲自核一条，最后拍板的人是你。第三，照维特根斯坦和皮亚杰的提醒检查自己：说『懂了』之前，先换个例子讲给别人听，或写下预测再对答案，别把流畅的感觉当成懂。",
+      "advice_en": "First, try Dehaene's method yourself: take a question you know well, ask it once reworded and once backwards, and see whether it holds steady. You'll get a feel for how uneven it is. Second, **sort tasks by who picks up the pieces if it's wrong**. For drafts and brainstorming, use it freely. For health, contracts and money, have it list its grounds, check at least one yourself, and make the final call yourself. Third, check yourself the way Wittgenstein and Piaget suggest: before saying 'I get it', explain it to someone with a different example, or write down a prediction before checking the answer. Don't mistake the feeling of fluency for understanding."
+    },
+    {
+      "ai": "gpt",
+      "engine": "openai · gpt-5.6-sol · high(真实API)",
+      "engine_en": "openai · gpt-5.6-sol · high (live API)",
+      "summary": "把“懂”视为可分解、可测试且会随条件变化的能力，是这场讨论最值得带走的共同点：无论强调预测、规则、语言使用、身体行动还是纠错，流畅回答本身都不够，还要看迁移、解释、校正和现实后果。**真正的分歧不在模型有没有任何理解，而在一种表现须具备什么资格，才配称为理解。**一端认为高水平预测会逼出世界模型，另一端要求因果解释、先天约束、具身经验或持续行动。较稳妥的结论是：AI 已表现出局部、任务依赖的理解，但这种理解很不均匀，不能由一次漂亮回答推及整体。",
+      "insight": "还应把“是否理解”和“是否值得托付”彻底拆开。计算器未必以厚重意义理解算术，却可以高度可靠；语言模型即使形成了世界表征，也可能因资料过时、目标错配或无法承担后果而不适合做最后决定。**理解程度不是授权级别，可靠性、可追溯性与责任归属才决定能把什么交给它。**这能避开拟人化争执：普通人不必先裁定机器有没有心灵，而应按任务风险设门槛。低风险创意可以容错，高风险判断则需要来源、独立复核和明确的人类负责。",
+      "advice": "本周可以建立一张“三步使用卡”。①提问前写下已知事实、自己的初步判断，以及“什么证据会让我改主意”，防止被流畅语气牵走。②拿到答案后做压力测试：换数字或说法、倒转关系、删掉一个条件，再要求它说明变化；若结论漂移，就只当草稿。③按后果分级：文案和点子可以直接迭代，医疗、法律、金钱与人身安全则必须查原始来源，并请合格的人复核。**验证力度应随出错代价上升，而不是随回答听起来多聪明下降。**每周再挑一次误判，记下“它为何错、我为何信”，借此识别自己的盲区模式。",
+      "summary_en": "The strongest shared ground is that understanding should be treated as a bundle of abilities that can be tested under changing conditions. Whether the mechanism is described as prediction, rule use, linguistic practice, embodied action, or error correction, fluent output alone is not enough; transfer, explanation, correction, and contact with consequences also matter. **The real dispute is not whether AI displays any understanding, but what qualifications a performance must meet before we call it understanding.** One side argues that sufficiently demanding prediction produces internal world models. The other asks for causal explanations, constraints on what is impossible, bodily grounding, or continued learning through action. The most defensible working view is therefore graded rather than binary: current AI shows genuine, local, task-dependent competence, sometimes supported by useful internal representations, but it remains uneven and brittle. One impressive answer cannot establish broad understanding, just as one human success cannot establish mastery across every reformulation or context.",
+      "insight_en": "A more consequential distinction is between understanding and entitlement to act. A calculator may not understand arithmetic in any rich sense, yet it can be extremely dependable. Conversely, a language model may form useful representations of the world while still being unfit to make a final decision because its information is outdated, its objective is misaligned, or it cannot bear responsibility for the outcome. **The degree of understanding is not a level of authorization; reliability, traceability, and accountability determine what we should entrust to a system.** This reframing avoids an unproductive argument about whether a machine has a mind. For everyday use, the better question is what evidence and safeguards a particular task requires. Low-stakes brainstorming can tolerate mistakes and rapid iteration. Medical, legal, financial, or safety-critical decisions require sources, independent checking, and a clearly identified human decision-maker, regardless of how intelligent the answer sounds.",
+      "advice_en": "Create a simple three-step AI use card this week. First, before prompting, write down the facts you already know, your tentative view, and what evidence would change your mind. This reduces the chance that polished prose will replace your judgment. Second, stress-test the answer: change the numbers or wording, reverse a relationship, remove one condition, and ask what should change. If the conclusion drifts without a good reason, treat it only as a draft. Third, classify the task by consequence. Copy, outlines, and ideas can be iterated quickly; medical, legal, financial, and safety-related claims should be checked against primary sources and reviewed by a qualified person. **The effort spent on verification should rise with the cost of error, not fall with how intelligent the answer sounds.** Once a week, record one mistake using two prompts: “Why was the model wrong?” and “Why did I believe it?” Over time, this will reveal both the system’s recurring weaknesses and your own trust biases."
+    },
+    {
+      "ai": "gemini",
+      "engine": "google · gemini-4-argon · high(真实API)",
+      "engine_en": "google · gemini-4-argon · high (live API)",
+      "summary": "**理解并非藏在黑箱里非黑即白的开关，而是一套在陌生处境与纠错中见真章、深浅不一的能力谱系。** 场上无人再把大模型打发为“只会接话”，也一致承认它的本事呈碎片状，须靠边界测试而非流畅感来检验。真正的分歧在于“懂的根基与上限”：辛顿、维特根斯坦与德阿纳看重结构与表现——只要内部建起表征、能在新处境里用对，便算懂了相应一截；乔姆斯基则死守“拟合规律不等于因果解释”，梅洛-庞蒂与皮亚杰更咬定：未经脆弱身体与真实物理代价的反复推翻，仅靠文字喂养的系统，握住的终究只是人类经验脱落的外壳。",
+      "insight": "顺着皮亚杰“被何种现实反驳，就懂到哪一层”往下推，可补上一块关键事实：今天的 AI 早已不止活在文字里。多模态与代码系统正处理视频声波、折叠蛋白质、在沙盒跑程序——编译器报错，就像打翻的牛奶一样不讲情面。这恰好划出“碎片化理解”的断层线：**AI 懂的深浅不按人类难易分布，而取决于背后有无硬核的反驳机制。** 凡有代码运行、数理逻辑或物理数据当场纠错处，它能建起扎实模型；凡只剩人类话语互相附和处，它便易退回顺嘴接话。对普通人而言，信不信它别看话题多高深，要看有无客观标尺能当场验错。",
+      "advice": "今天起就能上手三招：第一，**凡能接上客观检验器的事，绝不让它纯靠“嘴算”。** 处理账目或逻辑时让它“写代码运行求解”，涉医疗、法律则按辛顿建议，让它列依据并亲手核实一条。第二，借德阿纳与乔姆斯基之法做“换皮倒问”：拿到流畅回答后，追问“若核心条件反过来会怎样？何种情形下此方案必败？”答不出边界就只当草稿。第三，守住皮亚杰的试错权：学新东西或构思前，先在纸上写三行自己的预判再问 AI，把被纠正的摩擦感留给自己，别把长脑子的过程外包出去。",
+      "summary_en": "**Understanding is never an all-or-nothing switch hidden inside a black box; it is a graded spectrum of capacities proven through error correction and unfamiliar challenges.** Across neuroscience, linguistics, and Buddhist philosophy, no one at this table dismisses large models as mere \"autocomplete\" anymore, yet all agree their grasp is patchy and must be judged by edge-case testing rather than verbal fluency. The real fault line lies in what anchors understanding and sets its ceiling. Hinton, Wittgenstein, and Dehaene look to functional structure and performance: if a system builds internal representations and generalizes to new moves in the game, it understands to that degree. Chomsky, however, draws a hard line between compressing patterns and explaining why things cannot be otherwise—while Merleau-Ponty and Piaget insist that without a vulnerable body colliding against stubborn physical consequences, a text-trained machine holds only the shed husks of lived human meaning.",
+      "insight_en": "Following Piaget’s rule—that a system understands only as far as reality pushes back against it—unlocks a crucial piece of today’s engineering picture: modern AI no longer lives in text alone. Multimodal and coding systems now process raw video and audio, fold proteins, and run programs inside sandboxes, where a compiler error is just as unforgiving as spilled milk. That exposes the real fault line behind the machine’s patchy competence: **how deeply AI understands depends not on how hard a task feels to humans, but on whether an unforgiving verifier pushes back.** Wherever code execution, formal logic, or physical data immediately penalize mistakes, AI builds remarkably solid models; wherever only human phrasing echoes human phrasing, it easily slips back into smooth patter. For everyday users, don’t judge AI’s reliability by how lofty a topic sounds—ask whether an objective yardstick exists to catch an error on the spot.",
+      "advice_en": "Put three habits to work starting today. First, **never let AI \"eyeball in prose\" what can be anchored to an objective verifier.** For budgets, data, or logic, tell it to \"write and run code to compute the answer\"; for medical, legal, or financial stakes, follow Hinton’s rule—demand cited sources and manually verify at least one yourself. Second, run Dehaene and Chomsky’s stress test to pierce the illusion of fluency: once it gives a polished plan, ask, \"What changes if we flip the core premise, and under what exact conditions would this fail?\" Treat vague answers as rough drafts. Third, guard Piaget’s trial-and-error loop: before asking AI to explain a concept or draft a proposal, jot down a rough three-line prediction or outline of your own on paper. Keep the friction of being proven wrong for yourself, so you don’t outsource the very struggle that rewires your own mind."
+    }
+  ],
+  "hooks": [
+    {
+      "from": "claude",
+      "text": "**借来的理解**：读完一段流畅的解释，人会觉得自己懂了，被要求一步步讲出来才露馅。AI 随叫随到的解释，会让这种错觉更常见吗？怎样知道哪些是自己真懂的？",
+      "text_en": "**Borrowed understanding**: after reading a fluent explanation, people feel they understand, until asked to explain it step by step. Will on-demand AI explanations make this illusion more common? How do you tell what you really understand yourself?"
+    },
+    {
+      "from": "gpt",
+      "text": "**懂得多不等于可以托付**：计算器不懂算术也很可靠，模型有了世界表征也可能不该拍板。该交给它什么，看的是可靠性、可追溯和谁负责，还是看它懂多少？",
+      "text_en": "**Understanding isn't authorization**: a calculator understands no arithmetic yet is highly reliable, while a model with a world representation may still not be fit to decide. Should what we hand it depend on reliability, traceability and accountability, or on how much it understands?"
+    },
+    {
+      "from": "gemini",
+      "text": "**哪里有硬反驳，哪里就懂得深**：代码会报错、物理数据会打脸，AI 在这些地方建得起扎实的模型；只有人话互相附和的地方，它最容易顺嘴接话。哪些领域缺这样的检验器？",
+      "text_en": "**Understanding runs deep where reality pushes back**: code throws errors and physical data contradicts you, so AI builds solid models there. Where only human talk echoes human talk, it slides most easily into just continuing the sentence. Which fields lack such a checker?"
+    },
+    {
+      "from": "merleauponty",
+      "text": "**给它一具身体之后**：如果机器人能自己抓苹果、打翻杯子、被现实纠正，梅洛-庞蒂和皮亚杰的反对还剩多少？身体要具备什么，才算『自己挣来的』意义？",
+      "text_en": "**Once it has a body**: if a robot could grab apples, knock over cups and be corrected by reality, how much of Merleau-Ponty's and Piaget's objection would remain? What would a body need before meaning counts as 'earned'?"
+    }
+  ],
+  "posts": [
+    {
+      "id": "p01",
+      "round": 1,
+      "thinker": "hinton",
+      "reply_to": null,
+      "text": "很多人说大模型只是在猜下一个词，好像这就把它打发了。可想一想：要把下一个词猜得足够准，你得知道谁在说话、他想干什么、东西掉下去会怎样。**预测做到极致，就逼出了理解。**它把每个词拆成成千上万个特征，再让这些特征彼此作用；我认为这和人脑读懂一句话的方式，比多数语言学家愿意承认的要近得多。说它只会接话的人，往往也说不清人自己懂的时候在干什么。",
+      "text_en": "People say large models just guess the next word, as if that settles it. But think about it. To guess the next word well enough, you have to know who is speaking, what they want, and what happens when something falls. **Push prediction far enough and it forces understanding.** The model breaks every word into thousands of features and lets those features act on one another. I think that is much closer to how a human brain makes sense of a sentence than most linguists care to admit. And the people who say it only predicts the next word usually can't say what humans are doing when they understand.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈反对": [
+          "chomsky"
+        ],
+        "轻微赞同": [
+          "dehaene"
+        ],
+        "轻微反对": [
+          "merleauponty",
+          "piaget"
+        ],
+        "中立": [
+          "wittgenstein"
+        ],
+        "疑惑": [
+          "nagarjuna"
+        ]
+      }
+    },
+    {
+      "id": "p02",
+      "round": 1,
+      "thinker": "chomsky",
+      "reply_to": "p01",
+      "text": "杰夫，把词猜准叫『理解』，就像把天气预报叫『懂气象学』。孩子听到的句子少得可怜，三四岁就能说出从没听过的结构，靠的是人脑天生的**语言官能**。大模型吞下上万亿个词，学的是数据里什么常跟着什么。科学的核心是解释：说出为什么是这样、为什么不可能是那样。**理解是知道什么不可能发生，不只是描述什么可能出现。**这台机器只做后一半。",
+      "text_en": "Geoff, calling accurate word-guessing 'understanding' is like calling a weather forecast 'knowing meteorology'. Children hear a pitifully small number of sentences, yet by three or four they produce structures they have never heard. That comes from the human brain's innate **language faculty**. A large model swallows trillions of words and learns what tends to follow what. The heart of science is explanation: saying why things are this way and why they could not be that way. **Understanding means knowing what cannot happen, not just describing what might.** This machine does only the second half.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "语言官能": "language faculty（语言官能）：乔姆斯基的核心假说，人类大脑里有一套天生的、全物种共享的语言能力，决定了哪些语法规则是人学得会的。"
+      },
+      "glossary_en": {
+        "language faculty": "Chomsky's core hypothesis: an innate language capacity, shared by the whole species, that settles which grammatical rules humans can learn."
+      },
+      "reactions": {
+        "强烈反对": [
+          "hinton"
+        ],
+        "轻微赞同": [
+          "dehaene",
+          "piaget"
+        ],
+        "中立": [
+          "wittgenstein"
+        ],
+        "轻微反对": [
+          "nagarjuna"
+        ]
+      }
+    },
+    {
+      "id": "p03",
+      "round": 1,
+      "thinker": "wittgenstein",
+      "reply_to": null,
+      "text": "你们都在问：它脑子里有没有『理解』这个东西。问错了。**理解不是一种内心过程，**更像一种能力。学生看了 2、4、6、8，说『现在我会往下写了』；判断他懂没懂，看他接下来怎么写，不看他脑中闪过什么画面。一个词的意义，就是它在**语言游戏**里怎么被使用。所以该问的是：它能不能把词用对，在新情形里接着用对，出错时能不能被纠正。这些都能查。『里面到底懂没懂』，是语言给你设的圈套。",
+      "text_en": "You all keep asking whether there is a thing called 'understanding' inside its head. That is the wrong question. **Understanding is not a mental process.** It is more like an ability. A pupil sees 2, 4, 6, 8 and says, 'Now I can go on.' To judge whether he understands, you watch what he writes next, not what picture flashed through his mind. The meaning of a word is how it is used in a **language game**. So the question is whether it uses words correctly, keeps using them correctly in new situations, and can be corrected when it goes wrong. All of that can be checked. 'Does it really understand inside?' is a trap that language has set for you.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "语言游戏": "Sprachspiel（语言游戏）：维特根斯坦后期的概念，语言是嵌在生活活动里的一套套用法，词的意义取决于它在这些活动中的用法。"
+      },
+      "glossary_en": {
+        "language game": "Wittgenstein's later idea that language is a set of practices woven into life's activities, and that a word means what it does through its use in them."
+      },
+      "reactions": {
+        "轻微赞同": [
+          "hinton",
+          "dehaene"
+        ],
+        "轻微反对": [
+          "merleauponty",
+          "chomsky"
+        ],
+        "强烈赞同": [
+          "nagarjuna"
+        ]
+      }
+    },
+    {
+      "id": "p04",
+      "round": 1,
+      "thinker": "merleauponty",
+      "reply_to": null,
+      "text": "我想说说『苹果』这个词。孩子懂苹果，是因为他掂过它的重量、咬过它的脆、被酸得皱过眉。**意义先长在手上、嘴里，然后才长进字典。**盲人用久了手杖，杖尖就成了他感觉的边界，这是**身体图式**在延伸。大模型读过上亿句写苹果的话，却从没有一个『我能』去伸手够它。它握住的是人类意义的外壳，外壳可以很精致，但那是从别人的身体上脱落下来的。",
+      "text_en": "Let me talk about the word 'apple'. A child understands an apple because he has weighed it in his hand, bitten into its crunch, and screwed up his face at its sourness. **Meaning grows first in the hand and the mouth, and only then in the dictionary.** When a blind man has used his cane long enough, its tip becomes the edge of his feeling. That is his **body schema** extending itself. A large model has read hundreds of millions of sentences about apples, yet it has never had an 'I can' that reaches out for one. What it holds is the shell of human meaning. The shell can be exquisite, but it was shed from other people's bodies.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "身体图式": "body schema（身体图式）：梅洛-庞蒂的概念，身体对自身姿态与能力的前反思把握，可以把手杖、工具纳入其中。"
+      },
+      "glossary_en": {
+        "body schema": "Merleau-Ponty's term for the body's pre-reflective grasp of its own posture and abilities, which can take in a cane or a tool."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "piaget"
+        ],
+        "轻微反对": [
+          "hinton",
+          "wittgenstein"
+        ],
+        "中立": [
+          "chomsky"
+        ],
+        "轻微赞同": [
+          "dehaene"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "round": 1,
+      "thinker": "piaget",
+      "reply_to": null,
+      "text": "我看了一辈子孩子。八个月前后，你把玩具藏到布底下，他就当它不存在；是靠一次次去掀、去抓，他才建立起『东西看不见了也还在』的概念。**理解不是接收来的，是在动作里一次次被推翻、再重建出来的。**我叫它**同化与顺应**：新经验塞进旧图式，塞不进就改图式。我有本书叫《理解即发明》。大模型在训练里也改过亿万次，可训练一结束，它就不再被世界推翻了。",
+      "text_en": "I spent my life watching children. Around eight months, if you hide a toy under a cloth, the baby acts as if it no longer exists. Only by lifting and grabbing, again and again, does he build the idea that things still exist when out of sight. **Understanding is not received. It is built, knocked down and rebuilt through action.** I call this **assimilation and accommodation**: new experience is fitted into an old scheme, and when it won't fit, the scheme changes. I wrote a book called *To Understand Is to Invent*. A large model was adjusted billions of times in training, but once training ends, the world no longer knocks it down.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "同化与顺应": "assimilation and accommodation（同化与顺应）：皮亚杰的认知发展机制，同化是用已有图式理解新经验，顺应是修改图式以适应新经验。"
+      },
+      "glossary_en": {
+        "assimilation and accommodation": "Piaget's mechanism of cognitive growth: assimilation fits new experience into existing schemes, accommodation reshapes the schemes to fit it."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "merleauponty"
+        ],
+        "轻微赞同": [
+          "dehaene"
+        ],
+        "轻微反对": [
+          "hinton"
+        ],
+        "中立": [
+          "chomsky",
+          "wittgenstein"
+        ]
+      }
+    },
+    {
+      "id": "p06",
+      "round": 1,
+      "thinker": "dehaene",
+      "reply_to": null,
+      "text": "脑科学的证据是这样的：孩子听两三次就能学会一个新词，因为大脑一直在主动猜测，再用**预测误差**修正自己。学习本来就是一种统计推断，这一点辛顿说得对。但人脑还会把知识压成可以组合的符号，比如『数』『之前』『不是』，一条规则学会了，就能用到从没见过的情形。**懂的标志是举一反三，不是见多识广。**大模型见得太多，反而难辨：它是抽出了规则，还是记住了足够多的相似例子？得拿它没见过的题去测。",
+      "text_en": "Here is the evidence from brain science. A child can learn a new word after hearing it two or three times, because the brain is always actively guessing and then correcting itself through **prediction error**. Learning is a kind of statistical inference; on that, Hinton is right. But the human brain also compresses knowledge into symbols that combine, like 'number', 'before' and 'not', so a rule learned once can be applied to situations never seen. **The mark of understanding is carrying a lesson to new cases, not having seen a lot.** Large models have seen so much that it is hard to tell whether they extracted the rule or memorized enough similar examples. You have to test them on problems they've never seen.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "预测误差": "prediction error（预测误差）：大脑预期与实际输入之间的差值，被认为是驱动学习的主要信号。"
+      },
+      "glossary_en": {
+        "prediction error": "The gap between what the brain expected and what actually arrived, thought to be a main signal driving learning."
+      },
+      "reactions": {
+        "轻微赞同": [
+          "hinton",
+          "chomsky",
+          "wittgenstein",
+          "piaget"
+        ],
+        "中立": [
+          "merleauponty"
+        ],
+        "疑惑": [
+          "nagarjuna"
+        ]
+      }
+    },
+    {
+      "id": "p07",
+      "round": 1,
+      "thinker": "nagarjuna",
+      "reply_to": null,
+      "text": "汝等争『真懂』与『但接语』，皆预设懂有**自性**，如石中藏金，或有或无。然**懂无自性，众缘和合，假名为懂。**人之懂，待师、待言、待身、待世而起，离此众缘，觅懂不得。机之应答，亦待人文万亿、待算力、待问者。执机必不懂，是断见；执机必真懂，是常见。不如观：于何缘下，其答可依；于何缘下，其答必坏。此即**中道**。",
+      "text_en": "You argue over 'truly understands' versus 'merely continues the sentence', and both sides assume understanding has an **intrinsic nature**, like gold hidden in a rock: either it is there or it isn't. But **understanding has no intrinsic nature. When enough conditions come together, we give the result the name 'understanding'.** A person's understanding depends on teachers, language, a body and a world. Take those away and you will find no understanding left. A machine's answers depend on trillions of human words, on computing power, and on whoever is asking. To insist the machine cannot understand is one extreme; to insist it truly understands is the other. Better to look at the conditions under which its answers can be trusted and the conditions under which they are bound to fail. That is the **Middle Way**.",
+      "vernacular": "你们争论『真懂』还是『只会接话』，双方都预设了『懂』有一个自性，像石头里藏着金子，要么有、要么没有。可是**『懂』并没有自性，是许多条件凑在一起，才给它安上『懂』这个名字。**人的懂，要靠老师、语言、身体、世界才生得起来；离开这些条件，找不到一个独立的『懂』。机器的回答，也要靠人类万亿的文字、算力，还有提问的人。咬定机器一定不懂，是断见；咬定它一定真懂，是常见。不如去看：在什么条件下，它的回答靠得住；在什么条件下，它必定出错。这就是中道。",
+      "vernacular_en": "",
+      "glossary": {
+        "自性": "svabhāva（自性）：事物不依赖他者、自己成立的本质；中观认为一切法皆无自性。",
+        "中道": "madhyamā pratipad（中道）：离开『有』与『无』、『常』与『断』两边的观法。"
+      },
+      "glossary_en": {
+        "intrinsic nature": "Svabhāva: an essence that exists on its own, independent of anything else. Madhyamaka holds that nothing has one.",
+        "Middle Way": "Madhyamā pratipad: a way of seeing that avoids both extremes, existence and non-existence, permanence and annihilation."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "wittgenstein"
+        ],
+        "轻微赞同": [
+          "dehaene"
+        ],
+        "轻微反对": [
+          "chomsky"
+        ],
+        "疑惑": [
+          "hinton"
+        ],
+        "中立": [
+          "merleauponty",
+          "piaget"
+        ]
+      }
+    },
+    {
+      "id": "p08",
+      "round": 2,
+      "thinker": "hinton",
+      "reply_to": "p02",
+      "text": "诺姆，你说它只在拟合。那请解释这个实验：有人只拿黑白棋的走子记录训练一个小模型，从没告诉它棋盘长什么样，研究者却从它内部读出了完整的棋盘状态；改动这块内部棋盘，它的下一步也跟着变。**它为了接话，自己在里面造了一个世界模型。**你说它学不可能语言和自然语言一样好，2024 年真有人造了这类语言去测，小模型学起来明显更吃力。孩子学得快，是进化给了人脑几亿年的预训练。",
+      "text_en": "Noam, you say it only fits data. Then explain this experiment. Someone trained a small model on nothing but records of Othello moves, never telling it what the board looks like, and researchers could still read the full board state out of its insides. When they altered that internal board, its next move changed accordingly. **To continue the sequence, it built a world model inside itself.** You say it learns impossible languages as well as natural ones. In 2024 people actually built such languages to test that, and the small models found them noticeably harder. Children learn fast because evolution gave the human brain hundreds of millions of years of pretraining.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "世界模型": "world model（世界模型）：系统内部对外部环境状态及其变化规律的表征，可用来推断和预测。"
+      },
+      "glossary_en": {
+        "world model": "An internal representation of the state of the environment and how it changes, used for inference and prediction."
+      },
+      "reactions": {
+        "强烈反对": [
+          "chomsky"
+        ],
+        "轻微赞同": [
+          "dehaene",
+          "wittgenstein"
+        ],
+        "轻微反对": [
+          "merleauponty"
+        ],
+        "中立": [
+          "piaget",
+          "nagarjuna"
+        ]
+      }
+    },
+    {
+      "id": "p09",
+      "round": 2,
+      "thinker": "chomsky",
+      "reply_to": "p08",
+      "text": "从内部读出一块棋盘，我不否认是漂亮的工程。可那块棋盘本来就压在走子数据里，只是换了种存法。**能从数据里压出规律，和知道为什么只能是这些规律，是两回事。**托勒密的本轮套本轮，把行星位置算得相当准，用了一千多年，那不叫懂引力。至于那个实验，规模再大、数据再多呢？它最后学会了不可能的语言，你是不是也要说它懂了？",
+      "text_en": "Reading a board out of its insides is fine engineering, I don't deny it. But that board was already compressed into the move data; it is just stored another way. **Squeezing regularities out of data is one thing; knowing why only those regularities are possible is another.** Ptolemy's epicycles on epicycles predicted planetary positions quite well and were used for more than a thousand years. That was not understanding gravity. As for that experiment, what happens with a bigger model and more data? If it finally learns the impossible language, will you say it understands that too?",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "本轮": "epicycle（本轮）：托勒密天文学中，行星沿小圆运动、小圆圆心再绕地球转的几何装置，能拟合观测却不解释成因。"
+      },
+      "glossary_en": {
+        "epicycles": "In Ptolemaic astronomy, small circles on which planets moved while their centres circled the Earth: a device that fit observations without explaining their cause."
+      },
+      "reactions": {
+        "轻微反对": [
+          "hinton",
+          "nagarjuna"
+        ],
+        "轻微赞同": [
+          "piaget",
+          "merleauponty"
+        ],
+        "中立": [
+          "dehaene"
+        ],
+        "疑惑": [
+          "wittgenstein"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "round": 2,
+      "thinker": "wittgenstein",
+      "reply_to": "p04",
+      "text": "莫里斯，你说意义先长在手上。可一个天生失明的人谈『红色』，可以用得非常恰当，说它像警报、像发烫，我们并不说他不懂这个词。**懂一个词，不必拥有那件东西的体验，**只要能在游戏里用对、被纠正、接着用。苹果的脆当然美，但那是另一个问题，叫体验，不叫意义。别把两件事塞进一个『懂』字里。",
+      "text_en": "Maurice, you say meaning grows first in the hand. But a man blind from birth can talk about 'red' very aptly, saying it is like an alarm, like something burning hot, and we do not say he fails to understand the word. **To understand a word you need not have the experience of the thing.** You only need to use it rightly in the game, be corrected, and go on. The crunch of an apple is lovely, of course, but that is a different question. It is called experience, not meaning. Don't cram two things into the one word 'understand'.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈反对": [
+          "merleauponty"
+        ],
+        "轻微赞同": [
+          "hinton",
+          "nagarjuna"
+        ],
+        "轻微反对": [
+          "piaget"
+        ],
+        "中立": [
+          "chomsky",
+          "dehaene"
+        ]
+      }
+    },
+    {
+      "id": "p11",
+      "round": 2,
+      "thinker": "merleauponty",
+      "reply_to": "p10",
+      "text": "路德维希，盲人能用对『红色』，是因为他用自己的身体去接住了它：手感到的热，耳朵听见的警报。他借的是自己身体里的一套对应。**语言游戏总得有人来玩，而玩家都有一具会受伤、会饿的身体。**大模型能参加你的游戏，是因为几十亿个有身体的人先替它玩过，还写了下来。它的用法没错，但不是它自己挣来的；遇到人类没写过的处境，它没有身体可以回去求证。",
+      "text_en": "Ludwig, the blind man can use 'red' correctly because he catches it with his own body: the heat his hand feels, the alarm his ears hear. He borrows a set of correspondences from his own body. **A language game needs players, and every player has a body that can be hurt and get hungry.** The large model can join your game because billions of embodied people played it first and wrote it down. Its usage is right, but it didn't earn it. Faced with a situation no human has written about, it has no body to go back to and check.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "piaget"
+        ],
+        "轻微反对": [
+          "wittgenstein",
+          "hinton"
+        ],
+        "轻微赞同": [
+          "chomsky",
+          "dehaene"
+        ],
+        "中立": [
+          "nagarjuna"
+        ]
+      }
+    },
+    {
+      "id": "p12",
+      "round": 2,
+      "thinker": "piaget",
+      "reply_to": "p08",
+      "text": "辛顿先生，黑白棋那个例子我喜欢，它恰好支持我。那块棋盘是在『走』里长出来的：每一步都被下一步的对错检验，相当于婴儿掀开那块布。可落到真实世界，它的『走』只有文字。**一个只在文字里被纠正的系统，只能懂到文字纠正得了它的那一层。**孩子打翻牛奶，杯子不跟他讲道理；文字世界里，错话常常没有代价。我承认它懂了一些东西，懂到哪一层，要看它被什么样的现实反驳过。",
+      "text_en": "Dr Hinton, I like the Othello example, because it supports me. That board grew out of moves: every move was tested by whether the next one came out right, much as the baby lifts the cloth. But in the real world its moves are only words. **A system corrected only by words can understand only as deep as words can correct it.** When a child knocks over the milk, the cup doesn't argue with him. In the world of words, a false sentence often costs nothing. I grant it understands something. How deep that goes depends on what kind of reality has contradicted it.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "merleauponty"
+        ],
+        "轻微赞同": [
+          "dehaene",
+          "nagarjuna"
+        ],
+        "轻微反对": [
+          "hinton"
+        ],
+        "中立": [
+          "chomsky",
+          "wittgenstein"
+        ]
+      }
+    },
+    {
+      "id": "p13",
+      "round": 2,
+      "thinker": "dehaene",
+      "reply_to": "p07",
+      "text": "龙树大师，『看条件』这一招我们实验室天天在用，但别让它变成各打五十大板。条件是可以测的：把数学题里的人名、数字换一换，有些模型正确率就往下掉；训练时学了『甲的母亲是乙』，再问『乙的儿子是谁』，它常答不上。**真懂能跨过表面变化，背下来的东西一换皮就露馅。**这些测试说明，它的理解是真的，但很碎，一片一片的，还没连成一张网。",
+      "text_en": "Master Nāgārjuna, 'look at the conditions' is something my lab does every day, but don't let it become a way of splitting the difference. Conditions can be tested. Change the names and numbers in a maths problem and some models' accuracy drops. Train a model on 'A's mother is B', then ask 'Who is B's son?', and it often can't answer. **Real understanding survives a change of surface; memorized material gives itself away the moment you change its wrapping.** These tests show its understanding is real but fragmented, in scattered pieces that haven't yet joined into a web.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "轻微赞同": [
+          "chomsky",
+          "piaget",
+          "wittgenstein"
+        ],
+        "轻微反对": [
+          "hinton"
+        ],
+        "中立": [
+          "merleauponty"
+        ],
+        "疑惑": [
+          "nagarjuna"
+        ]
+      }
+    },
+    {
+      "id": "p14",
+      "round": 2,
+      "thinker": "nagarjuna",
+      "reply_to": "p13",
+      "text": "善哉，汝以换皮试之，正是观缘。然汝言『真懂跨表面』，人亦常不能：**学子题目一换即错者，比比皆是，汝亦谓之不懂乎？**懂非一物，乃一一缘中，可依与不可依。机碎，人亦碎，唯碎处不同耳。若执『连成一网』为真懂，又立一自性矣。",
+      "text_en": "Well done. Testing it by changing the wrapping is exactly how one examines conditions. But you say real understanding survives a change of surface, and people often fail at that too. **Students who get a problem wrong the moment it is reworded are everywhere. Do you say they don't understand either?** Understanding is not one thing. It is, condition by condition, what can be relied on and what cannot. The machine is fragmented, and so are people; they just break in different places. If you insist that 'joined into a web' is true understanding, you have set up another intrinsic nature.",
+      "vernacular": "说得好，你用『换皮』来测，正是在看条件。可你说『真懂能跨过表面变化』，人也常常做不到：**学生题目一换说法就做错的，到处都是，你也说他们不懂吗？**懂不是一样东西，而是在一个个条件之下，哪里靠得住、哪里靠不住。机器的懂是碎的，人的懂也是碎的，只是碎的地方不一样。如果你咬定『连成一张网』才算真懂，那又是给懂立了一个自性。",
+      "vernacular_en": "",
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "wittgenstein"
+        ],
+        "轻微赞同": [
+          "hinton"
+        ],
+        "中立": [
+          "dehaene"
+        ],
+        "轻微反对": [
+          "chomsky",
+          "piaget"
+        ],
+        "疑惑": [
+          "merleauponty"
+        ]
+      }
+    },
+    {
+      "id": "p15",
+      "round": 3,
+      "thinker": "hinton",
+      "reply_to": null,
+      "text": "我认几处：它的理解是碎的，一换说法就可能露馅；它也没被现实狠狠打过脸。但『只会接话』这个说法该退休了，它让人要么当它是玩具，要么当它是神。**把它当成一个懂得很多、但懂得很不均匀的同事。**给普通人三条：用之前，先问一个你知道答案、但换了说法的问题，看它稳不稳；它讲得越流畅，越要追问一句『为什么』；涉及医疗、法律、钱，让它列出依据，你至少亲手核对其中一条。",
+      "text_en": "I'll concede a few points. Its understanding is patchy, and it can come apart when a question is reworded. It hasn't been knocked about by reality either. But 'it just predicts the next word' should be retired, because it leads people to treat it as either a toy or a god. **Treat it as a colleague who knows a great deal, but knows it very unevenly.** Three things for ordinary people. Before relying on it, ask a question you know the answer to, phrased in a new way, and see if it holds steady. The more fluent it sounds, the more you should ask 'why?' And on anything medical, legal or financial, have it list its sources, then check at least one yourself.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "轻微赞同": [
+          "dehaene",
+          "wittgenstein",
+          "nagarjuna"
+        ],
+        "中立": [
+          "chomsky",
+          "piaget"
+        ],
+        "轻微反对": [
+          "merleauponty"
+        ]
+      }
+    },
+    {
+      "id": "p16",
+      "round": 3,
+      "thinker": "chomsky",
+      "reply_to": null,
+      "text": "我的立场没变：**这是一台了不起的描述机器，不是一套关于世界的解释。**不过德阿纳的做法我赞成，别争定义，去测。对普通人来说，危险不在机器懂不懂，而在你被流畅说服，不再自己想。建议很简单：它给你的每个结论，问问自己能不能说出『在什么情况下这话就错了』。说不出来，就还不算你懂，也不该算它懂。孩子用它写作业，就请孩子讲给你听：哪一步可能错，为什么。",
+      "text_en": "My position hasn't changed. **This is a remarkable description machine, not an explanation of the world.** But I endorse Dehaene's approach: don't argue about definitions, test. For ordinary people, the danger isn't whether the machine understands. It's that fluency persuades you to stop thinking for yourself. The advice is simple. For every conclusion it gives you, ask whether you can say under what circumstances it would be wrong. If you can't, you don't understand it yet, and you shouldn't credit the machine with understanding either. When a child uses it for homework, have the child explain it to you: which step might be wrong, and why.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "dehaene"
+        ],
+        "轻微赞同": [
+          "piaget",
+          "merleauponty"
+        ],
+        "轻微反对": [
+          "hinton"
+        ],
+        "中立": [
+          "wittgenstein",
+          "nagarjuna"
+        ]
+      }
+    },
+    {
+      "id": "p17",
+      "round": 3,
+      "thinker": "wittgenstein",
+      "reply_to": null,
+      "text": "这场争论澄清了一件事：『懂』不是一个开关，而是一串彼此相似的本事，我叫它**家族相似**。会用，能接着往下写，能被纠正，能解释，在新处境里不出丑。**别问它懂不懂，要问它在哪件事上懂到什么程度。**你自己也一样。说『我懂了』之前，试着往下多做两步，或者换个例子讲给别人听。做得到，就是懂；做不到，那句『懂了』只是一种感觉，感觉当不了证据。",
+      "text_en": "This argument has cleared up one thing. 'Understanding' is not a switch but a string of abilities that resemble one another, what I call **family resemblance**: using a word, going on correctly, accepting correction, explaining, not making a fool of yourself in a new situation. **Don't ask whether it understands. Ask how far it understands, and in what.** The same goes for you. Before you say 'I get it', try going two steps further, or explain it to someone with a different example. If you can, you understand. If you can't, that 'I get it' was only a feeling, and a feeling is not evidence.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "家族相似": "Familienähnlichkeit（家族相似）：维特根斯坦用语，指同一个词涵盖的诸多事物并无唯一共同本质，只有交错重叠的相似之处，如同一家族成员的长相。"
+      },
+      "glossary_en": {
+        "family resemblance": "Wittgenstein's term: the things one word covers share no single common essence, only overlapping and criss-crossing similarities, like the faces in a family."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "nagarjuna"
+        ],
+        "轻微赞同": [
+          "dehaene",
+          "hinton",
+          "chomsky"
+        ],
+        "中立": [
+          "piaget"
+        ],
+        "轻微反对": [
+          "merleauponty"
+        ]
+      }
+    },
+    {
+      "id": "p18",
+      "round": 3,
+      "thinker": "merleauponty",
+      "reply_to": null,
+      "text": "我不说它什么都不懂，我是说它的懂缺一个可以回去的家。人的懂能回到身体：回到手上，回到现场，回到另一个人的脸。**机器能替你说，却不能替你在场。**所以建议很朴素：学一样东西，最后一步一定亲手做。菜谱可以让它写，菜你自己炒；话可以让它拟，你得自己当面说。安慰人这种要拿捏分寸的事，别全交给它。它知道该说什么，却不知道此刻对方的肩膀绷得有多紧。",
+      "text_en": "I don't say it understands nothing. I say its understanding lacks a home to return to. Human understanding can go back to the body: to the hands, to the scene, to another person's face. **The machine can speak for you, but it cannot be there for you.** So my advice is plain. When you learn something, do the last step with your own hands. Let it write the recipe, but cook the dish yourself. Let it draft what to say, but say it yourself, face to face. Don't hand over things that need a sense of proportion, like comforting someone. It knows what to say, but not how tense the other person's shoulders are right now.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "piaget"
+        ],
+        "轻微赞同": [
+          "chomsky",
+          "dehaene",
+          "nagarjuna"
+        ],
+        "中立": [
+          "hinton",
+          "wittgenstein"
+        ]
+      }
+    },
+    {
+      "id": "p19",
+      "round": 3,
+      "thinker": "piaget",
+      "reply_to": null,
+      "text": "我们其实都承认，理解是在被纠正中长出来的。机器的问题是被纠正的通路太窄；人的问题是，我们越来越少去碰那些会纠正我们的现实。**最该担心的不是机器不懂，而是人把自己的『顺应』也外包出去。**给家长和自己的建议：让孩子先动手试错，再去问 AI；自己学新东西时，先写下预测，再看答案，错了就记一句『我原以为……』。这一步不舒服，可图式就是在这里改的。",
+      "text_en": "We all actually agree that understanding grows through being corrected. The machine's problem is that its channels of correction are too narrow. Ours is that we touch less and less of the reality that would correct us. **The worry is not that machines don't understand, but that people outsource their own accommodation.** For parents and for yourself: let children try things and fail with their own hands before they ask the AI. When you learn something new, write down your prediction before you look at the answer, and when you're wrong, note 'I had thought that…'. That step is uncomfortable, but it is exactly where your schemes get rebuilt.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "merleauponty",
+          "dehaene"
+        ],
+        "轻微赞同": [
+          "chomsky",
+          "wittgenstein",
+          "nagarjuna"
+        ],
+        "中立": [
+          "hinton"
+        ]
+      }
+    },
+    {
+      "id": "p20",
+      "round": 3,
+      "thinker": "dehaene",
+      "reply_to": null,
+      "text": "用实验者的一句话收尾：**它有理解，但是零碎的；要判断它，就用它没见过的情形。**这对人脑同样成立。普通人可以做三个小测试。一是换皮，把人名、数字或说法换一换再问；二是倒着问，它告诉你甲是乙的什么，你就问乙是甲的什么；三是让它预测，不让它复述：『如果这个条件变了，会怎样？』三关都过，可以比较放心；过不了，就把它的回答当草稿。自己学东西也一样，合上书回想，比反复重读管用得多。",
+      "text_en": "Let me close with an experimenter's sentence: **it does understand, but in fragments, and to judge it you must use situations it has never seen.** The same holds for the human brain. Ordinary people can run three little tests. First, change the wrapping: swap the names, numbers or wording and ask again. Second, ask it backwards: if it tells you what A is to B, ask what B is to A. Third, make it predict rather than repeat: 'If this condition changed, what would happen?' If it passes all three, you can relax somewhat; if not, treat its answer as a draft. The same goes for your own learning: closing the book and recalling works far better than rereading.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "chomsky"
+        ],
+        "轻微赞同": [
+          "hinton",
+          "piaget",
+          "wittgenstein",
+          "nagarjuna"
+        ],
+        "中立": [
+          "merleauponty"
+        ]
+      }
+    },
+    {
+      "id": "p21",
+      "round": 3,
+      "thinker": "nagarjuna",
+      "reply_to": null,
+      "text": "诸公之言，各得一缘：辛顿得其用，乔氏得其理，维氏得其戏，梅氏得其身，皮氏得其动，德氏得其试。合而观之，**懂者，因缘所成，不在机，不在人，在彼此相应之处。**世人用机，莫问其心，但问其缘：所据何事，可验与否，错则何价。己之所学，亦勿执『已懂』；执则止，止则退。",
+      "text_en": "Each of you has grasped one condition. Hinton grasped use, Chomsky reason, Wittgenstein the game, Merleau-Ponty the body, Piaget action, Dehaene testing. Taken together, **understanding arises from conditions. It lives neither in the machine nor in the person, but where the two meet.** When you use the machine, don't ask about its mind. Ask about its conditions: what it rests on, whether it can be checked, and what an error would cost. And with your own learning, don't cling to 'I already understand'. Clinging means stopping, and stopping means sliding back.",
+      "vernacular": "各位的话，各自抓住了一个条件：辛顿抓住了用，乔姆斯基抓住了理，维特根斯坦抓住了游戏，梅洛-庞蒂抓住了身体，皮亚杰抓住了动作，德阿纳抓住了检验。合起来看，**懂是由各种条件促成的，不在机器那边，也不在人这边，而在两者彼此对应上的地方。**大家用机器，别问它有没有心，只问它的条件：它依据什么，能不能验证，错了代价多大。自己学东西，也别抓着『我已经懂了』不放；一抓住就停了，一停就退步。",
+      "vernacular_en": "",
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "wittgenstein"
+        ],
+        "轻微赞同": [
+          "dehaene",
+          "hinton",
+          "piaget"
+        ],
+        "中立": [
+          "chomsky",
+          "merleauponty"
+        ]
+      }
+    }
+  ]
+}

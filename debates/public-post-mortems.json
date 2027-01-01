@@ -1,0 +1,947 @@
+{
+  "id": "public-post-mortems",
+  "question": "团队犯了错，该公开复盘吗？",
+  "question_en": "When a team gets it wrong, should the post-mortem be public?",
+  "sub": "透明能换来学习，还是只会逼人藏得更深？",
+  "sub_en": "Does transparency buy learning, or just teach people to hide better?",
+  "date": "2027-01-01",
+  "participants": [
+    "edmondson",
+    "deming",
+    "hanfeizi",
+    "foucault",
+    "feynman",
+    "schultz",
+    "gigerenzer",
+    "huineng"
+  ],
+  "casting": [
+    {
+      "id": "edmondson",
+      "reason": "哈佛商学院组织行为学者，『心理安全感』概念的提出者。她支持把复盘摊开来做，但坚持先给失败分类，并以『谁第一个认错』检验公开是否安全。",
+      "reason_en": "Harvard Business School scholar of organisational behaviour who coined 'psychological safety'. She backs open post-mortems but insists on sorting failures first, and tests whether openness is safe by who admits a mistake first."
+    },
+    {
+      "id": "deming",
+      "reason": "统计学家、质量管理宗师。他认为绝大多数差错出在系统，复盘只该追问流程，而把系统波动归咎个人等于抽签定罪。",
+      "reason_en": "Statistician and master of quality management. He holds that most errors come from the system, so a post-mortem should interrogate only the process; blaming individuals for system variation is a lottery for guilt."
+    },
+    {
+      "id": "hanfeizi",
+      "reason": "战国法家集大成者。他不认同『无指责』，主张赏罚照旧，只是对象要换：罚隐瞒不罚过错，问责要往上移。",
+      "reason_en": "The great synthesiser of Warring States Legalism. He rejects 'blameless' and keeps reward and punishment, only aimed differently: punish concealment, not error, and push accountability upward."
+    },
+    {
+      "id": "foucault",
+      "reason": "法国思想家，研究坦白、档案与规训如何运作。他追问复盘记录落在谁手里，提醒『被要求的坦白』本身就是权力。",
+      "reason_en": "French thinker who studied how confession, records and discipline work. He asks whose hands a post-mortem record lands in, and warns that a required confession is itself an exercise of power."
+    },
+    {
+      "id": "feynman",
+      "reason": "物理学家，曾任挑战者号事故调查委员。他以冰水里的 O 形圈为例，主张复盘要公开到外行也能复核，因为自然骗不了。",
+      "reason_en": "Physicist and member of the Challenger accident commission. Citing the O-ring in ice water, he argues post-mortems should be public enough for a layman to check, because nature cannot be fooled."
+    },
+    {
+      "id": "schultz",
+      "reason": "剑桥大学神经科学家，发现多巴胺编码奖赏预测误差。他从学习机制出发，指出上报这个动作本身被后果强化，奖励必须快。",
+      "reason_en": "Cambridge neuroscientist who found that dopamine encodes reward prediction error. Reasoning from how learning works, he points out that reporting itself is reinforced by its consequences, so rewards must come fast."
+    },
+    {
+      "id": "gigerenzer",
+      "reason": "德国心理学家，研究风险素养与防御性决策。他主张公开教训、隐去人名，并把结果偏差视为复盘最隐蔽的敌人。",
+      "reason_en": "German psychologist who studies risk literacy and defensive decision-making. He argues for publishing lessons while withholding names, and sees outcome bias as the post-mortem's most insidious enemy."
+    },
+    {
+      "id": "huineng",
+      "reason": "禅宗六祖。他以《坛经》的无相忏悔追问：当众陈过之后，行为有没有一处真的改变，否则公开与否都是做样子。",
+      "reason_en": "Sixth Patriarch of Chan Buddhism. Drawing on the Platform Sutra's formless repentance, he asks whether anything actually changes after a public confession; if not, public or private is only a show."
+    }
+  ],
+  "summaries": [
+    {
+      "ai": "claude",
+      "engine": "Opus 5.5 · 订阅(原生)",
+      "engine_en": "Opus 5.5 · subscription (native)",
+      "summary": "八个人从不同方向走到了同一处：**错误必须被看见，但看见错误不等于惩罚犯错的人。**没有人主张把错藏起来，连最讲赏罚的韩非子也只罚隐瞒、不罚过失；戴明、吉仁泽与埃德蒙森都把矛头从个人移向流程和当时的信息。分歧集中在三处：一是责任还留不留，韩非子要把问责上移到主事者，戴明接受了，埃德蒙森则担心任何问责最终都会回流到底层；二是公开的边界，费曼要公开到外行能复核，吉仁泽和福柯主张公开教训、隐去人名、限定用途；三是改变发生在哪里，慧能认为在自心，费曼坚持知识必须传出去。",
+      "summary_en": "Eight people came from different directions to the same place: **mistakes must be seen, but seeing a mistake is not the same as punishing the person who made it.** No one argued for hiding errors; even Han Feizi, the most committed to reward and punishment, punishes only concealment, not the error itself, and Deming, Gigerenzer and Edmondson all shifted the focus from individuals to the process and the information available at the time. The disagreements fall in three places. First, whether accountability survives: Han Feizi wants it moved up to whoever is in charge, Deming accepts this, and Edmondson worries that any blame eventually flows back down. Second, how far openness goes: Feynman wants post-mortems public enough for a layman to check, while Gigerenzer and Foucault would publish the lessons, withhold the names and restrict how records are used. Third, where change happens: Huineng locates it in one's own mind; Feynman insists the knowledge has to travel.",
+      "insight": "几乎每个发言都假定，复盘是出了大事之后才开的会，可这恰恰是它最难做好的时刻：损失已经发生，人人都在找解释，心理安全和结果偏差的问题全挤在一起。**复盘越少，每一次就越像审判。**反过来，如果团队把复盘做成例行的、小规模的、连顺利完成的项目也做，它就从『出事的信号』变成普通的工作习惯。成功的项目也值得查：运气好掩盖的漏洞，和运气差暴露的漏洞一样真实，吉仁泽说的结果偏差是双向的。舒尔茨讲的『奖励要快』也只有在复盘足够频繁时才有机会兑现。",
+      "insight_en": "Nearly every speaker assumed that a post-mortem is a meeting held after something big goes wrong, yet that is exactly when it is hardest to do well: the loss has happened, everyone wants an explanation, and the problems of psychological safety and outcome bias all arrive at once. **The rarer post-mortems are, the more each one feels like a trial.** If instead a team makes them routine and small, and holds them even for projects that went fine, they stop being a sign that something went wrong and become an ordinary working habit. Successes deserve a look too: gaps hidden by good luck are as real as those exposed by bad luck, because the outcome bias Gigerenzer describes cuts both ways. Schultz's point that rewards must come fast can only be honoured if post-mortems happen often enough.",
+      "advice": "想把复盘变成习惯，可以从三件小事开始。第一，这周挑一个刚做完、结果还不错的小项目，花二十分钟复盘，只问三个问题：当时我们知道什么、哪里靠了运气、下次改哪一步。把复盘从『出事才开』变成常规动作。第二，下次开复盘会，请职位最高的人先讲自己那一环的疏漏，这是埃德蒙森和慧能都给的建议，也是最便宜的安全信号。第三，借吉仁泽的替代测试：在追究任何人之前，先问『换一个称职的人在当时会不会也这样做』，会，就去改流程。**先改流程，再谈个人。**",
+      "advice_en": "To make post-mortems a habit, start with three small things. First, this week, pick a small project that just finished and went reasonably well, and spend twenty minutes on a post-mortem with just three questions: what did we know at the time, where did we get lucky, and which step will we change next time. That turns the post-mortem from something held only after a disaster into a routine. Second, at your next post-mortem, ask the most senior person to go first with what they missed in their own part; both Edmondson and Huineng recommend it, and it is the cheapest safety signal there is. Third, borrow Gigerenzer's substitution test: before holding anyone responsible, ask whether a competent person in the same position at the time would have done the same. If so, fix the process. **Fix the process first, then talk about individuals.**"
+    },
+    {
+      "ai": "gpt",
+      "engine": "openai · gpt-5.6-sol · high(真实API)",
+      "engine_en": "openai · gpt-5.6-sol · high (live API)",
+      "summary": "这场讨论真正汇合在一点：错误信息必须流动，否则组织既看不见风险，也无法学习；但信息流动不能以牺牲报告者为代价。**应当公开的是可验证的事实、系统条件与改进结果，而不是默认公开个人身份。**分歧不在要不要复盘，而在透明的边界和责任的落点：记录由谁掌管、是否进入绩效、何时匿名、对隐瞒如何处置，以及系统失灵时究竟追究一线人员还是有权改流程的人。较稳妥的答案不是绝对无责或全面追责，而是按失败类型、当时信息、行为动机和可控程度分别处理，并用后续整改验证复盘是否真实有效。",
+      "insight": "同一场会议很难同时承担学习和定责：前者需要试探、承认不确定并暴露近失事件，后者需要证据标准、申辩程序和明确后果。把两者混在一起，即使口号是无责，参与者也会按听证会的方式说话。**更可靠的制度是双轨复盘：学习轨负责还原系统、匿名共享和提出实验；责任轨只在预先写明的条件下启动。**触发条件可限于故意隐瞒、明知违规、鲁莽越权或反复拒绝整改，并由不同主持人处理，法定报告义务则照常履行。这样，普通人认错前不必猜领导心情，而能预先知道陈述会被谁使用、如何转轨以及怎样申诉。",
+      "advice": "本周可先做三件小事。第一，事故后24小时内写一页“当时视角”：列出时间线、当时可见的信息和差点出事之处，不写人格判断；若你是负责人，当天确认并感谢主动上报。第二，开会前问清或写明记录范围、可见人员、保存期限，以及哪些情况会转入责任调查；会议由最高职位者先讲自己能改的一环。第三，每次复盘只承诺一至三项整改，逐项标注负责人、截止日和可验证指标，并约定复查日期。**如果没有一项流程变化被验证，复盘就还没有完成。**对外分享时默认去名，只保留复现条件、证据、异议和改进效果。",
+      "summary_en": "The discussion converges on a practical principle: information about mistakes has to move, or an organization cannot see risk or learn; yet that flow must not be purchased by sacrificing the person who reports it. **What should normally be made visible is the verifiable event, the system conditions, and the results of corrective action—not automatically the individual’s identity.** The real dispute is therefore not whether to review failures, but where transparency ends and accountability begins: who controls the record, whether it enters performance files, when anonymity applies, how concealment is handled, and whether responsibility falls on frontline staff or on those empowered to redesign the process. A workable position avoids both blanket immunity and reflexive blame. It distinguishes failure types, reconstructs what was knowable at the time, examines intent and control, and assigns responsibility accordingly. Most importantly, it judges the review by whether the promised change is implemented and tested, not by how candid or polished the meeting appears.",
+      "insight_en": "One meeting is poorly suited to both learning and adjudication. Learning requires people to explore uncertainty, admit confusion, and disclose near misses; adjudication requires evidentiary standards, a right to respond, and defined consequences. When the two functions are mixed, participants speak as if they are at a hearing, no matter how often the meeting is described as blame-free. **A more dependable design uses two tracks: a learning review reconstructs the system, shares anonymized lessons, and proposes experiments, while an accountability process begins only under predefined conditions.** Those triggers might include deliberate concealment, knowing violations, reckless overreach, or repeated refusal to correct a known hazard. The tracks should have different facilitators and a clear appeal route, while legal and regulatory reporting duties still apply. For ordinary employees, this replaces guesswork about a manager’s mood with procedural clarity: before speaking, they can know who may use their statement, when a case can change tracks, and how they can challenge the record.",
+      "advice_en": "Start with three small practices this week. First, within twenty-four hours of an incident, write a one-page account from the perspective available at the time: include the timeline, the information then visible, and any near misses, but omit judgments about character. If you lead the team, acknowledge and thank a voluntary reporter that same day. Second, before the meeting, ask or state who can see the record, what will be retained, for how long, and which predefined conditions could move the matter into a disciplinary investigation. Have the most senior participant begin by naming one part of the system they can change. Third, let each review produce only one to three corrective actions, each with an owner, deadline, testable measure, and follow-up date. **If no process change has been tested, the review is not finished.** Any version shared outside the immediate team should normally remove names while preserving reproducible conditions, evidence, dissenting views, and the measured effect of the remedy."
+    },
+    {
+      "ai": "gemini",
+      "engine": "google · gemini-4-argon · high(真实API)",
+      "engine_en": "google · gemini-4-argon · high (live API)",
+      "summary": "把错误摊在阳光下，同时把一线报错的人护在阴影里，将问责从“谁手滑了”上移到“谁设计并纵容了这个流程”——这是八位思想家殊途同归的底线。**公开的应当是教训与系统漏洞，而不是供人定罪的替罪羊。**在此之上，真正的分歧在于我们该多相信“制度设计”：韩非子、舒尔茨与吉仁泽相信靠奖惩时效与匿名规则能驯服人性；福柯却警惕任何落纸的档案与被鼓励的坦白都会异化为新的规训权力；费曼与慧能则分别退向硬核的物理可证伪性与内心的真实改过，一个怕公关篡改事实，一个怕文书沦为作秀。",
+      "insight": "航空业的匿名上报之所以奏效，是因为全国有数十万飞行员；但在一个十人团队里，“录事不录名”几乎是幻觉——哪个模块崩了、哪份合同漏了，屋里人人心里有数。因此，“公开”不能是一刀切的开关，而得按同心圆分层：医学界的病例讨论会（M&M）将外行与追责方挡在门外，软件工程的SRE复盘则规定结论必须落为自动化拦截，严禁写“下次注意”。**熟人团队护住人的办法不是匿名，而是隔离“排障圈”与“围观圈”，并用硬性的防呆工具替代对人的敲打。**一旦旁观看客多于修漏洞的人，复盘就注定滑向自保。",
+      "advice": "本周遇到差错，可按三步直接上手：第一，控制半径，只拉“能动手修漏洞的人”闭门排障，谢绝无关看客，并按埃德蒙森建议由最高主管先认领流程与资源疏漏；第二，用吉仁泽的“替代测试”还原当时手头的信息，像福柯提醒的那样只写客观时间线、不写检讨书，问清“换个称职同行当时会不会同样踩坑”；第三，**禁写“下次注意”，必须落地一条工具级的防呆改动**（如加个校验弹窗、改掉易错默认项），最后只把隐去人名的新做法发给外部大群。",
+      "summary_en": "Bring the error into the light while shielding the frontline reporter from the blast, shifting accountability upward from \"whose hand slipped\" to \"who designed and tolerated a faulty system\"—all eight thinkers converge on this baseline. **What belongs in public is the lesson and the systemic flaw, never a scapegoat for ritual blame.** Where they part ways is over how much faith to place in institutional design. Han Feizi, Schultz, and Gigerenzer trust that well-calibrated incentives—swift rewards for candor, strict penalties for cover-ups, and anonymized reporting—can engineer honesty. Foucault counters that any permanent archive or institutional push for \"vulnerability\" inevitably mutates into surveillance and performative confession. Meanwhile, Feynman and Huineng pull toward two uncompromising poles: one insisting only raw, verifiable physical facts can defeat PR spin, the other warning that mountains of post-mortem paperwork mean nothing without genuine behavioral change.",
+      "insight_en": "Anonymous reporting works in aviation because hundreds of thousands of pilots share the sky; inside a ten-person team, \"recording the event without the name\" is largely an illusion. When a database crashes or a contract goes out with a flaw, everyone in the room already knows whose hands were on it. \"Public\" cannot be a binary switch—it has to work in concentric circles. Hospital Morbidity and Mortality (M&M) conferences legally wall off outsiders and litigators, while software Site Reliability Engineering (SRE) post-mortems ban \"be more careful\" as a takeaway, requiring automated guardrails instead. **In close-knit teams, safety comes not from anonymity, but from walling off the troubleshooting circle from spectators and replacing moral reminders with hard error-proofing tools.** The moment bystanders outnumber the people actually fixing the bug, a retrospective inevitably degenerates into defensive PR.",
+      "advice_en": "Next time something breaks this week, run a three-step playbook. First, shrink the room: invite only the people who can actually fix the system, keep uninvolved spectators out, and—following Edmondson—have the most senior leader speak first about gaps in resources or process oversight. Second, neutralize hindsight bias with Gigerenzer's substitution test: reconstruct only the information available before the outcome, stick strictly to an objective timeline without self-flagellation as Foucault advises, and ask whether another competent peer could have hit the exact same trap. Third, **ban \"be more careful next time\" and ship at least one tool-level guardrail**—even something as simple as a validation prompt, a checklist lock, or a safer default setting—before sharing only the de-identified fix with the broader organization."
+    }
+  ],
+  "hooks": [
+    {
+      "from": "claude",
+      "text": "**顺利的项目也该复盘吗**：运气好掩盖的漏洞，和运气差暴露的漏洞一样真实。只在出事后复盘，复盘就永远带着审判气氛；把它做成例行小事，会不会更诚实？",
+      "text_en": "**Should projects that went fine get a post-mortem too?** Gaps hidden by good luck are as real as those exposed by bad luck. If post-mortems happen only after disasters, they always feel like trials. Would making them small and routine make them more honest?"
+    },
+    {
+      "from": "edmondson",
+      "text": "**这次失败属于哪一种**：基础性失败、复杂系统里的失败、聪明的失败，各该怎么认出来、怎么处理？",
+      "text_en": "**Which kind of failure was this?** Basic failures, failures in complex systems and intelligent failures: how do you recognise each, and what should you do about it?",
+      "answer": {
+        "lead": "埃德蒙森把失败分成三类，处理方式完全不同。**先问它属于哪一类，再问该怎么办。**",
+        "table": {
+          "head": [
+            "类型",
+            "怎么认出来",
+            "该做什么"
+          ],
+          "rows": [
+            [
+              "基础性失败",
+              "有现成流程或清单，照做本可避免；常因疲劳、分心、图省事或培训不足",
+              "改流程、加检查点或防呆设计，补培训；只有明知故犯才谈个人责任"
+            ],
+            [
+              "复杂性失败",
+              "多个小因素在熟悉的环境里凑到一起，事先很难预见",
+              "还原时间线，查清信号为什么没被注意，建立早期预警与险情上报"
+            ],
+            [
+              "聪明的失败",
+              "在未知领域、有依据、规模尽量小的尝试，没达到预期",
+              "道谢并分享结论；追问哪条假设错了，下次怎样试得更小更快"
+            ]
+          ]
+        },
+        "tail": "三条原则：**别把同一种处理方式套在三类失败上**；分不清时，先按复杂性失败对待，先查系统；在已知领域做的、规模又大的尝试，算不上聪明的失败，要问为什么没先小范围试。"
+      },
+      "answer_en": {
+        "lead": "Edmondson sorts failures into three kinds, and each calls for a completely different response. **First ask which kind it is, then ask what to do.**",
+        "table": {
+          "head": [
+            "Type",
+            "How to recognise it",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "Basic failure",
+              "A process or checklist already exists and following it would have prevented the error; usually fatigue, distraction, shortcuts or missing training",
+              "Fix the process, add checkpoints or error-proofing, fill the training gap; talk about individual blame only for deliberate violations"
+            ],
+            [
+              "Complex failure",
+              "Several small factors line up in a familiar setting; hard to foresee in advance",
+              "Reconstruct the timeline, find out why the warning signs were missed, set up early warnings and near-miss reporting"
+            ],
+            [
+              "Intelligent failure",
+              "A well-grounded, deliberately small experiment in new territory that didn't work out",
+              "Say thank you and share the findings; ask which assumption was wrong and how to test smaller and faster next time"
+            ]
+          ]
+        },
+        "tail": "Three principles: **don't apply the same response to all three kinds**; when unsure, treat it as a complex failure and examine the system first; a large-scale attempt in known territory isn't an intelligent failure, so ask why it wasn't tried small first."
+      }
+    },
+    {
+      "from": "gpt",
+      "text": "**学习和定责能不能分开开会**：一场会既要人承认不确定，又要讲证据和后果，人就会按听证会的方式说话。责任调查该在什么条件下才启动？",
+      "text_en": "**Can learning and blame be handled in separate meetings?** A meeting that asks people to admit uncertainty while also weighing evidence and consequences makes everyone talk as if at a hearing. Under what conditions should a blame inquiry be triggered?"
+    },
+    {
+      "from": "gemini",
+      "text": "**十人团队里，匿名是幻觉**：航空业的匿名靠的是几十万飞行员。小团队里谁出的错人人有数，护住人靠什么？只让能修的人进屋，够吗？",
+      "text_en": "**In a team of ten, anonymity is an illusion.** Aviation's anonymity works because there are hundreds of thousands of pilots. In a small team everyone knows whose mistake it was, so what protects people? Is letting only the fixers into the room enough?"
+    },
+    {
+      "from": "foucault",
+      "text": "**错误档案该留多久**：复盘记录永久可查，一次失误就可能跟人一辈子。组织的记忆和个人被遗忘的权利，该怎么平衡？",
+      "text_en": "**How long should a record of mistakes be kept?** If post-mortem records stay searchable forever, one slip can follow someone for life. How should an organisation's memory be weighed against a person's right to be forgotten?"
+    }
+  ],
+  "posts": [
+    {
+      "id": "p01",
+      "round": 1,
+      "thinker": "edmondson",
+      "reply_to": null,
+      "text": "我在医院做研究时撞见一个怪结果：口碑最好的护理团队，上报的用药差错反而最多。不是它们错得多，是它们敢说。所以我支持把复盘摊开来做，但要先分清三种失败：照流程本可避免的基础性失败、复杂系统里难免的失败、探索新东西时的聪明的失败。三种混在一起追责，人只会学会闭嘴。**公开复盘值不值，不看公开本身，看公开之后谁会倒霉。**最简单的信号是：会上第一个认错的，是不是职位最高的那个人。",
+      "text_en": "Studying hospitals, I ran into a strange result: the best-regarded nursing teams reported the most medication errors. They weren't making more mistakes; they were more willing to say so. So I'm for holding post-mortems in the open, but first you have to tell three kinds of failure apart: basic failures that following the process would have prevented, failures that are all but inevitable in complex systems, and intelligent failures that come from trying something new. Lump them together and go hunting for culprits, and people learn only to keep quiet. **Whether a public post-mortem is worth it depends not on its being public, but on who gets hurt once it is.** The simplest signal: is the first person in the room to admit a mistake also the most senior one?",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "聪明的失败": "intelligent failure（聪明的失败）：埃德蒙森的说法，指在未知领域、经过思考、规模可控的尝试所带来的失败，值得鼓励而非惩罚。"
+      },
+      "glossary_en": {
+        "intelligent failure": "Edmondson's term for a failure that comes from a thoughtful, small-scale experiment in new territory; it deserves encouragement, not punishment."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "deming"
+        ],
+        "轻微赞同": [
+          "gigerenzer",
+          "schultz"
+        ],
+        "中立": [
+          "huineng"
+        ],
+        "轻微反对": [
+          "hanfeizi"
+        ],
+        "疑惑": [
+          "foucault"
+        ]
+      }
+    },
+    {
+      "id": "p02",
+      "round": 1,
+      "thinker": "deming",
+      "reply_to": null,
+      "text": "我做过一个红珠实验：让工人从一箱混着红珠的白珠里舀，舀出红珠多的挨批，少的受奖。结果全凭运气，可管理层照样评出了『最差员工』。我的判断是，绝大多数毛病出在系统，不在个人。**把系统的毛病安到个人头上，复盘就成了抽签定罪。**所以复盘该公开，但只问一个问题：流程里哪一环让这个错有机会发生？先把数据画出来，看它是普通原因的波动还是特殊原因，再谈改什么。",
+      "text_en": "I used to run the Red Bead Experiment: workers scoop from a box of white beads mixed with red ones, and whoever scoops the most red gets scolded, the fewest gets praised. It's pure luck, yet management still names a 'worst employee'. My view is that the great majority of problems lie in the system, not the individual. **Pin the system's faults on a person and a post-mortem becomes a lottery for guilt.** So yes, make post-mortems public, but ask only one question: which step in the process gave this error its chance? Plot the data first, see whether it's common-cause variation or a special cause, and only then talk about what to change.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "红珠实验": "Red Bead Experiment（红珠实验）：戴明在研讨会上的演示：工人用带孔的板从混有红珠的箱中舀珠，红珠数量纯属随机，却被当作个人绩效奖惩，以此说明把系统波动归咎于个人的荒谬。",
+        "普通原因": "common-cause variation（普通原因波动）：系统本身固有的随机波动；与之相对的是特殊原因，即某个可查明的异常事件。戴明认为把普通原因当特殊原因处理，只会越改越乱。"
+      },
+      "glossary_en": {
+        "Red Bead Experiment": "Deming's seminar demonstration: workers scoop beads with a paddle from a box mixed with red ones; the red count is pure chance, yet it is rewarded and punished as individual performance, showing the absurdity of blaming people for system variation.",
+        "common-cause variation": "Random variation built into the system itself, as opposed to a special cause, an identifiable unusual event. Deming held that treating common causes as special ones only makes things worse."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "edmondson"
+        ],
+        "轻微赞同": [
+          "gigerenzer",
+          "feynman"
+        ],
+        "中立": [
+          "schultz"
+        ],
+        "轻微反对": [
+          "hanfeizi"
+        ],
+        "疑惑": [
+          "foucault",
+          "huineng"
+        ]
+      }
+    },
+    {
+      "id": "p03",
+      "round": 1,
+      "thinker": "hanfeizi",
+      "reply_to": null,
+      "text": "明主之所导制其臣者，二柄而已：刑与德也。今言『无责』之复盘，是释其柄也。吾非谓过必罚：人孰无过，事之不成，或非其罪。然**所当重罚者，不在过，而在匿**。过而自陈者宥之，过而掩之者重罚之，则群臣争言其过，而主得其实。若陈者与匿者同赏罚，则智者皆匿矣。故复盘可公，然必有度：罚匿不罚过。",
+      "text_en": "An enlightened ruler controls his ministers with two handles, no more: punishment and reward. A 'blameless' post-mortem simply lets go of both. I'm not saying every error must be punished. Everyone errs, and when an undertaking fails it isn't always anyone's crime. But **what deserves the heavy penalty is not the error, but the cover-up**. Pardon those who err and confess; punish severely those who err and conceal. Then every minister will hurry to report his own mistakes, and whoever is in charge gets the facts. If confessing and concealing earn the same, the clever will all conceal. So a post-mortem may be public, but it needs a rule: punish concealment, not error.",
+      "vernacular": "英明的君主用来驾驭臣下的，不过两样把柄：惩罚和奖赏。现在说『不追责』的复盘，等于把这两样都扔了。我不是说犯错一定要罚：谁没有过失，事情办砸了，也未必是他的罪过。但是**真正该重罚的，不是犯错，而是隐瞒**。犯了错自己说出来的，宽恕他；犯了错藏起来的，重罚他。这样大家都抢着讲自己的错，主事的人才拿得到实情。要是说的和藏的一个待遇，聪明人就全都藏起来了。所以复盘可以公开，但要有规矩：罚隐瞒，不罚过错。",
+      "vernacular_en": "",
+      "glossary": {
+        "二柄": "two handles（二柄）：韩非子的术语，指君主掌握的刑（惩罚）与德（奖赏）两种控制手段。"
+      },
+      "glossary_en": {
+        "two handles": "Han Feizi's term for the ruler's two instruments of control: punishment and reward."
+      },
+      "reactions": {
+        "轻微赞同": [
+          "schultz",
+          "gigerenzer",
+          "feynman"
+        ],
+        "中立": [
+          "edmondson"
+        ],
+        "轻微反对": [
+          "deming",
+          "huineng"
+        ],
+        "疑惑": [
+          "foucault"
+        ]
+      }
+    },
+    {
+      "id": "p04",
+      "round": 1,
+      "thinker": "foucault",
+      "reply_to": null,
+      "text": "我先问一个不那么体面的问题：复盘文档最后放在哪，谁能翻？从修道院的告解到现代医院的病历与档案，坦白从来不只是说出真相，它还把说话的人变成一份可供检视的记录。『无指责』写在模板上，可到了升职答辩，那份报告还躺在系统里。人很快就学会写一份安全的报告。**谁记录、谁被记录，权力就在那里。**我不主张把错误藏起来，我主张先看清：公开的究竟是错误本身，还是犯错的人。",
+      "text_en": "Let me start with a less polite question: where does the post-mortem document end up, and who gets to read it? From the monastery's confession to the modern hospital's case notes and files, confessing has never been only about telling the truth. It also turns the speaker into a record that can be examined. 'Blameless' is printed on the template, but when promotion time comes, the report is still sitting in the system. People soon learn to write a safe report. **Whoever records and whoever is recorded: that is where power lies.** I'm not arguing for hiding mistakes. I'm arguing that we first see clearly what is being made public: the error itself, or the person who made it.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "告解": "confession（告解）：天主教圣事，信徒向神父口头陈述罪过；福柯把它视为西方『逼人说出自己』的权力技术源头之一。"
+      },
+      "glossary_en": {
+        "confession": "The Catholic sacrament in which believers tell their sins to a priest; Foucault saw it as one source of the Western power technique of making people speak the truth about themselves."
+      },
+      "reactions": {
+        "轻微赞同": [
+          "gigerenzer",
+          "huineng"
+        ],
+        "中立": [
+          "feynman",
+          "schultz"
+        ],
+        "轻微反对": [
+          "edmondson",
+          "hanfeizi"
+        ],
+        "疑惑": [
+          "deming"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "round": 1,
+      "thinker": "feynman",
+      "reply_to": null,
+      "text": "挑战者号出事后，我在调查委员会里。工程师估计失败概率大约百分之一，管理层说十万分之一。差这么多，是因为坏消息每往上传一级，就被磨圆一点。我在听证会上把一截 O 形圈泡进冰水，一松开，它回弹得很慢。那不需要公式，谁都看得懂。**对一项成功的技术，现实必须压过公关，因为自然是骗不了的。**所以复盘要公开，公开到外行也能看懂。你瞒得过老板，瞒不过物理。",
+      "text_en": "After Challenger, I sat on the investigating commission. The engineers put the chance of failure at about one in a hundred; management said one in a hundred thousand. The gap was that big because bad news gets rounded off a little at every step up the ladder. At the hearing I dropped a piece of O-ring into ice water, and when I let go it sprang back very slowly. No formula needed; anyone could see it. **For a successful technology, reality must take precedence over public relations, for nature cannot be fooled.** So post-mortems should be public, public enough that a layman can follow them. You can fool your boss. You can't fool physics.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "O 形圈": "O-ring（O 形圈）：航天飞机固体助推器接缝处的橡胶密封圈；低温下失去弹性，是 1986 年挑战者号失事的直接原因。"
+      },
+      "glossary_en": {
+        "O-ring": "The rubber seal in the joints of the Space Shuttle's solid rocket boosters; it loses elasticity in the cold and was the direct cause of the 1986 Challenger disaster."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "edmondson"
+        ],
+        "轻微赞同": [
+          "deming",
+          "schultz"
+        ],
+        "中立": [
+          "hanfeizi",
+          "gigerenzer"
+        ],
+        "轻微反对": [
+          "huineng"
+        ],
+        "疑惑": [
+          "foucault"
+        ]
+      }
+    },
+    {
+      "id": "p06",
+      "round": 1,
+      "thinker": "schultz",
+      "reply_to": null,
+      "text": "我记录多巴胺神经元三十多年。它们不标记『好事』，只标记结果比预期好还是差，这个差值叫奖赏预测误差，是大脑学习的原料：没有误差信号，就没有更新。组织大概也如此，错误就是它的误差信号。但常被忘掉的另一半是：上报这个动作本身也在被强化。报了就挨骂，报告就会变少。**组织真正学到的，不是报告里写的教训，而是报告交上去之后发生了什么。**公开与否，要看它给上报带来什么后果。",
+      "text_en": "I've recorded dopamine neurons for over thirty years. They don't mark 'good things'; they mark whether an outcome was better or worse than expected. That difference, the reward prediction error, is the raw material of learning: no error signal, no update. Organisations are probably similar; their mistakes are their error signal. But the half people forget is that the act of reporting is itself being reinforced. Get scolded for reporting, and reports dry up. **What an organisation really learns is not the lesson written in the report, but what happens after the report is handed in.** Whether to make it public depends on what that does to the consequences of reporting.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "奖赏预测误差": "reward prediction error（奖赏预测误差）：实际得到的奖赏减去预期的差值；舒尔茨发现中脑多巴胺神经元编码的正是这个量，它驱动学习。"
+      },
+      "glossary_en": {
+        "reward prediction error": "The reward actually received minus the reward expected; Schultz found that midbrain dopamine neurons encode exactly this quantity, which drives learning."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "edmondson"
+        ],
+        "轻微赞同": [
+          "deming",
+          "gigerenzer",
+          "hanfeizi"
+        ],
+        "中立": [
+          "feynman",
+          "huineng"
+        ],
+        "疑惑": [
+          "foucault"
+        ]
+      }
+    },
+    {
+      "id": "p07",
+      "round": 1,
+      "thinker": "gigerenzer",
+      "reply_to": "p03",
+      "text": "@韩非子 罚隐瞒这一条我赞成，但前提是真查得出谁藏了。医院里常常查不出，结果是防御性医疗：对宾州高风险科室医生的一项调查里，九成以上承认做过只为自保的检查。航空业走了另一条路：NASA 从 1976 年起运行保密的自愿报告系统，报告人隐去姓名，还享有有限豁免，险情报告源源不断。**该公开的是教训，不是人名。**复盘可以全行业共享，身份可以一直保密。",
+      "text_en": "@Han Feizi I'm with you on punishing concealment, provided you can actually find out who concealed. In hospitals you often can't, and the result is defensive medicine: in one survey of Pennsylvania doctors in high-risk specialties, more than nine in ten admitted ordering tests purely to protect themselves. Aviation went another way. Since 1976 NASA has run a confidential, voluntary reporting system: reporters' names are removed and they get limited immunity, and near-miss reports keep pouring in. **What should be made public is the lesson, not the name.** A post-mortem can be shared across a whole industry while the people in it stay anonymous.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "防御性医疗": "defensive medicine（防御性医疗）：医生主要为避免被追责或被诉而开的检查、转诊或治疗，而不是出于病人利益。"
+      },
+      "glossary_en": {
+        "defensive medicine": "Tests, referrals or treatments that doctors order mainly to avoid blame or lawsuits rather than for the patient's benefit."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "foucault"
+        ],
+        "轻微赞同": [
+          "edmondson",
+          "deming",
+          "schultz"
+        ],
+        "中立": [
+          "feynman",
+          "huineng"
+        ],
+        "轻微反对": [
+          "hanfeizi"
+        ]
+      }
+    },
+    {
+      "id": "p08",
+      "round": 1,
+      "thinker": "huineng",
+      "reply_to": null,
+      "text": "《坛经》有无相忏悔：忏者，忏其前愆；悔者，悔其后过。前愆易说，后过难断。今人复盘，满堂陈过，文书盈箧，明日依旧。此是口说，不是忏悔。**说而不改，说千遍亦空；改而不说，亦是真忏。**吾不禁人当众言过，但问：言毕之后，汝之所行，可有一处不同？若无，则公与不公，皆是作相。",
+      "text_en": "The Platform Sutra teaches a formless repentance: to confess is to own your past faults; to repent is to commit no more. Past faults are easy to name; future ones are hard to cut off. People today hold post-mortems where the whole room recites its errors and the documents fill the cabinets, and the next day everything goes on as before. That is talk, not repentance. **Confess without changing, and a thousand confessions are empty; change without confessing, and the repentance is still real.** I don't forbid anyone to own a fault in public. I only ask: once you've spoken, is there one thing you now do differently? If not, public or private, it's all putting on a form.",
+      "vernacular": "《坛经》里讲『无相忏悔』：忏，是对过去的错认账；悔，是从此以后不再犯。过去的错容易说出口，以后的错却难断。现在的人做复盘，满屋子人轮流讲错，文档塞满柜子，第二天照旧。这只是嘴上说，不是忏悔。**说了不改，说一千遍也是空的；改了不说，也是真忏悔。**我不拦着人当众讲自己的错，只问一句：讲完以后，你做事有没有哪一处不一样？如果没有，公开也好，不公开也好，都只是做个样子。",
+      "vernacular_en": "",
+      "glossary": {
+        "无相忏悔": "formless repentance（无相忏悔）：《坛经》所说的忏悔，不在仪式与言辞，而在自心觉察前错、此后不再造作。",
+        "作相": "putting on a form（作相）：佛教语，执着于外在形式与表象，做样子。"
+      },
+      "glossary_en": {
+        "formless repentance": "Repentance as taught in the Platform Sutra: not a matter of ritual or words, but of the mind seeing its past faults and no longer repeating them.",
+        "putting on a form": "A Buddhist expression for clinging to outward forms and appearances; going through the motions."
+      },
+      "reactions": {
+        "轻微赞同": [
+          "foucault",
+          "schultz"
+        ],
+        "中立": [
+          "edmondson",
+          "gigerenzer",
+          "hanfeizi"
+        ],
+        "轻微反对": [
+          "deming"
+        ],
+        "强烈反对": [
+          "feynman"
+        ]
+      }
+    },
+    {
+      "id": "p09",
+      "round": 2,
+      "thinker": "deming",
+      "reply_to": "p03",
+      "text": "@韩非子 『罚匿不罚过』比大多数绩效制度高明，可你漏了一件事：谁来判定这是『过』，还是系统的波动？二柄一旦握在结果上，舀到红珠的工人就成了罪人。我的十四要点里有一条：驱除恐惧。人一害怕，数字就变漂亮，事实就变难看。**恐惧不会让错误变少，只会让数据变假。**真要罚，就罚那个明知流程有漏洞却不修的管理者。",
+      "text_en": "@Han Feizi 'Punish concealment, not error' is wiser than most performance systems, but you've missed something: who decides whether a thing was an 'error' or just the system's variation? Once your two handles grip outcomes, the worker who scooped the red beads becomes a criminal. One of my Fourteen Points is: drive out fear. When people are afraid, the numbers get prettier and the facts get uglier. **Fear doesn't make errors rarer; it makes the data false.** If you must punish someone, punish the manager who knew the process had a hole and never fixed it.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "十四要点": "Fourteen Points（十四要点）：戴明提出的管理原则，包括驱除恐惧、废除以数字指标考核员工、打破部门壁垒等。"
+      },
+      "glossary_en": {
+        "Fourteen Points": "Deming's principles of management, including driving out fear, abolishing management by numerical targets, and breaking down barriers between departments."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "edmondson"
+        ],
+        "轻微赞同": [
+          "gigerenzer",
+          "schultz"
+        ],
+        "中立": [
+          "foucault",
+          "feynman"
+        ],
+        "轻微反对": [
+          "hanfeizi"
+        ],
+        "疑惑": [
+          "huineng"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "round": 2,
+      "thinker": "hanfeizi",
+      "reply_to": "p02",
+      "text": "戴子言过在法不在人，善。然法者，谁为之？上也。故**责不可无，当上移而不当下推**。今之『无责』，卒伍免罚，将帅亦免罚，是上下俱无责也。商君有言：法之不行，自上犯之。工舀红珠，非其罪；主知箱中有红珠而不易其箱，乃其罪也。复盘而公之，必书主事者之名。",
+      "text_en": "Deming says the fault lies in the system, not the person. Well said. But who makes the system? Those above. So **accountability mustn't vanish; it should move up, not be pushed down**. Today's 'blameless' spares the foot soldiers and spares the generals too, so no one at any level answers for anything. Lord Shang said: when the law fails, it is because those above break it first. The worker who scoops a red bead commits no crime; the master who knows the box holds red beads and never changes it does. If a post-mortem is made public, it must name whoever was in charge.",
+      "vernacular": "戴明说错在流程不在人，说得好。可流程是谁定的？上面的人。所以**责任不能没有，只该往上移，不该往下推**。现在的『不追责』，士兵免了罚，将领也免了罚，等于上上下下都没人负责。商鞅说过：法令推行不下去，是因为上面的人先犯。工人舀到红珠，不是他的罪；主事的人明知箱里有红珠却不换箱子，那才是罪。复盘要公开，就必须写上主事者的名字。",
+      "vernacular_en": "",
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "deming"
+        ],
+        "轻微赞同": [
+          "feynman",
+          "edmondson"
+        ],
+        "中立": [
+          "schultz"
+        ],
+        "轻微反对": [
+          "foucault",
+          "gigerenzer"
+        ],
+        "疑惑": [
+          "huineng"
+        ]
+      }
+    },
+    {
+      "id": "p11",
+      "round": 2,
+      "thinker": "edmondson",
+      "reply_to": "p04",
+      "text": "@福柯 档案会变成卷宗，这个风险我完全承认。可另一种权力更常见，那就是不公开。我见过资历浅的护士看到主刀医生漏了一步，却不敢开口；事后没人复盘，主刀照样是主刀。**不公开不等于没有权力，只是权力站到了沉默那一边。**所以我的解法不是把复盘收起来，而是约束它的用途：复盘记录不进绩效档案，发言从最资深的人开始。",
+      "text_en": "@Foucault I fully grant the risk that the record becomes a dossier. But there's a more common kind of power: not making things public at all. I've seen junior nurses watch a lead surgeon skip a step and not dare say a word. Afterwards nobody reviews it, and the surgeon stays the lead surgeon. **Keeping things private doesn't remove power; it just puts power on the side of silence.** So my answer isn't to lock post-mortems away, but to limit what they're used for: the records stay out of performance files, and the most senior person speaks first.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "deming"
+        ],
+        "轻微赞同": [
+          "hanfeizi",
+          "feynman",
+          "huineng"
+        ],
+        "中立": [
+          "gigerenzer",
+          "schultz"
+        ],
+        "轻微反对": [
+          "foucault"
+        ]
+      }
+    },
+    {
+      "id": "p12",
+      "round": 2,
+      "thinker": "foucault",
+      "reply_to": "p05",
+      "text": "@费曼 自然骗不了，报告却可以被编辑。你那份对挑战者号的个人观察，最后被放进了附录 F，还是你威胁撤下署名才保住的。正式叙事由谁定稿，这本身就是权力。至于埃德蒙森的心理安全，一旦写进考核，就成了新的义务：员工必须表演脆弱，必须在会上坦白。**被要求的坦白，本身就是一种规训。**",
+      "text_en": "@Feynman Nature can't be fooled, but reports can be edited. Your personal observations on Challenger ended up in Appendix F, and only survived because you threatened to take your name off the report. Who gets to finalise the official story is itself a matter of power. As for Edmondson's psychological safety, the moment it's written into evaluations it becomes a new obligation: employees must perform vulnerability, must confess in meetings. **A confession that is required is itself a form of discipline.**",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "规训": "discipline（规训）：福柯的概念，指通过监视、考核、记录等日常技术，塑造出顺从而有用的个体的权力形式。"
+      },
+      "glossary_en": {
+        "discipline": "Foucault's concept of a form of power that shapes docile, useful individuals through everyday techniques such as surveillance, examination and record-keeping."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "huineng"
+        ],
+        "轻微赞同": [
+          "gigerenzer"
+        ],
+        "中立": [
+          "schultz",
+          "hanfeizi"
+        ],
+        "轻微反对": [
+          "edmondson",
+          "feynman"
+        ],
+        "疑惑": [
+          "deming"
+        ]
+      }
+    },
+    {
+      "id": "p13",
+      "round": 2,
+      "thinker": "feynman",
+      "reply_to": "p12",
+      "text": "附录 F 那件事你说得对，我确实是争来的。但这正说明该做什么：不是少写，而是让异议也能留在纸上。对付被编辑的报告，最好的办法是留下任何人都能复核的东西：一杯冰水，一张数据表。@慧能 你说改了就行，我不同意。**你心里改好了，下一个工程师却还不知道那个 O 形圈会冻硬。**关于错误的知识必须传出去，这件事私下完成不了。",
+      "text_en": "You're right about Appendix F; I did have to fight for it. But that shows exactly what to do: not write less, but make sure dissent stays on the page. The best defence against an edited report is to leave behind something anyone can check: a glass of ice water, a table of data. @Huineng You say changing is enough. I disagree. **You may have changed in your heart, but the next engineer still doesn't know that O-ring goes stiff in the cold.** Knowledge about mistakes has to be passed on, and that can't happen in private.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "edmondson"
+        ],
+        "轻微赞同": [
+          "deming",
+          "gigerenzer",
+          "schultz",
+          "hanfeizi"
+        ],
+        "中立": [
+          "foucault"
+        ],
+        "疑惑": [
+          "huineng"
+        ]
+      }
+    },
+    {
+      "id": "p14",
+      "round": 2,
+      "thinker": "schultz",
+      "reply_to": "p10",
+      "text": "@韩非子 从学习机制看，罚隐瞒要奏效，前提是被查到的概率够高、来得够快。否则大脑记住的只是：这次藏住了，没事。偶尔的重罚，换来的常常不是坦白，而是藏得更好。反过来，奖励要快：有人主动上报，当天就该得到感谢和回应，这比年终表彰有效得多。**隔得太久的奖赏，几乎教不会任何东西。**还有，差点出事的报告也该奖，它是最便宜的误差信号。",
+      "text_en": "@Han Feizi In terms of how learning works, punishing concealment only succeeds if the odds of being caught are high and the consequence comes quickly. Otherwise what the brain learns is: I hid it this time and nothing happened. An occasional harsh punishment usually buys not confession but better hiding. Rewards, on the other hand, need to be fast: when someone reports a mistake unprompted, they should get thanks and a response the same day, which works far better than a year-end award. **A reward that comes too late teaches almost nothing.** And near-miss reports deserve rewarding too; they're the cheapest error signal you'll ever get.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "edmondson"
+        ],
+        "轻微赞同": [
+          "deming",
+          "gigerenzer",
+          "feynman"
+        ],
+        "中立": [
+          "huineng",
+          "foucault"
+        ],
+        "轻微反对": [
+          "hanfeizi"
+        ]
+      }
+    },
+    {
+      "id": "p15",
+      "round": 2,
+      "thinker": "gigerenzer",
+      "reply_to": "p01",
+      "text": "@埃德蒙森 心理安全之外，还有个更隐蔽的敌人：结果偏差。同一个决定，结果好就叫果断，结果坏就叫鲁莽。复盘桌上每个人都已知道结局，当初的模糊全被看成明摆着。**复盘最大的敌人不是隐瞒，而是事后诸葛亮。**所以好的复盘先还原当时：手上有什么信息、有多少时间、一个称职的同行会不会做同样的选择。这一问答完，再谈责任。",
+      "text_en": "@Edmondson Beyond psychological safety there's a subtler enemy: outcome bias. The same decision is called decisive if it turns out well and reckless if it turns out badly. Everyone at the post-mortem table already knows the ending, so what was murky at the time now looks obvious. **The greatest enemy of a post-mortem isn't concealment but hindsight.** So a good one first reconstructs the moment: what information was on hand, how much time there was, whether a competent peer would have made the same call. Answer that first, then talk about responsibility.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "结果偏差": "outcome bias（结果偏差）：按结果好坏、而非决策当时的信息与过程，来评判决策质量的倾向。",
+        "事后诸葛亮": "hindsight bias（事后诸葛亮）：知道结局后，高估自己当初能预见它的倾向，心理学称后见之明偏差。"
+      },
+      "glossary_en": {
+        "outcome bias": "The tendency to judge a decision by how it turned out rather than by the information and process available when it was made.",
+        "hindsight": "Here, hindsight bias: once you know the outcome, overestimating how foreseeable it was at the time."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "deming"
+        ],
+        "轻微赞同": [
+          "edmondson",
+          "schultz",
+          "feynman"
+        ],
+        "中立": [
+          "foucault",
+          "huineng"
+        ],
+        "轻微反对": [
+          "hanfeizi"
+        ]
+      }
+    },
+    {
+      "id": "p16",
+      "round": 2,
+      "thinker": "huineng",
+      "reply_to": "p13",
+      "text": "费曼此言，吾受之。法须传，事须录，后来者方免再堕。然录其事，不必录其名，吉仁泽之说是也。吾更有一言：**复盘当自上始，欲照人者，先自照。**主事者先陈己过，则下人敢言；主事者端坐而审人，则满堂皆成罪人，谁复肯言？录而不改，仍是作相。",
+      "text_en": "What Feynman says, I accept. Methods must be passed on and events recorded, or those who come after fall into the same pit. But recording the event needn't mean recording the name; Gigerenzer is right. I'll add one thing: **a post-mortem should begin at the top; whoever would hold up a mirror to others must first look into it.** When the one in charge names his own faults first, those below dare to speak. When he sits in judgement over the rest, the whole room becomes defendants, and who will say a word then? And to record without changing is still only putting on a form.",
+      "vernacular": "费曼这话，我接受。方法要传下去，事情要记下来，后来的人才不会再掉进同一个坑。但记下事情，不必记下名字，吉仁泽说得对。我再补一句：**复盘要从上面开始，想照别人，先照自己。**主事的人先讲自己的错，底下的人才敢开口；主事的人端坐着审别人，满屋子都成了犯人，谁还肯说？记下了却不改，依旧只是做样子。",
+      "vernacular_en": "",
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "edmondson"
+        ],
+        "轻微赞同": [
+          "feynman",
+          "gigerenzer",
+          "deming"
+        ],
+        "中立": [
+          "schultz"
+        ],
+        "轻微反对": [
+          "hanfeizi"
+        ],
+        "疑惑": [
+          "foucault"
+        ]
+      }
+    },
+    {
+      "id": "p17",
+      "round": 3,
+      "thinker": "edmondson",
+      "reply_to": null,
+      "text": "我修正一处：心理安全不能变成考核指标，福柯的警告成立，被要求的东西就会被表演。但结论不变：**错误要摊开，人要护住，两件事必须同时做。**给普通团队三条：一，复盘开场由最资深的人先讲自己那一环出了什么问题；二，先给失败归类，基础性失败就改流程，聪明的失败要道谢；三，把『复盘记录不进绩效档案』写成规矩，别只靠口头承诺。如果你只是普通员工，就从一句话练起：『我可能漏了点什么，想请大家帮我看看。』",
+      "text_en": "I'll revise one thing: psychological safety must not become a performance metric. Foucault's warning stands; whatever is required gets performed. But my conclusion holds: **bring the mistakes into the open and protect the people, and do both at once.** Three things for any ordinary team. One: open each post-mortem with the most senior person describing what went wrong in their own part. Two: sort the failure first; fix the process for basic failures, and say thank you for intelligent ones. Three: make 'post-mortem records stay out of performance files' a written rule, not a verbal promise. If you're just a regular employee, start by practising one sentence: 'I may have missed something; could you all take a look?'",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "deming",
+          "huineng"
+        ],
+        "轻微赞同": [
+          "schultz",
+          "gigerenzer",
+          "feynman"
+        ],
+        "中立": [
+          "foucault"
+        ],
+        "轻微反对": [
+          "hanfeizi"
+        ]
+      }
+    },
+    {
+      "id": "p18",
+      "round": 3,
+      "thinker": "deming",
+      "reply_to": null,
+      "text": "韩非子把责任往上移，这一点我接受。**复盘的对象是流程，被问责的应当是有权改流程的人。**给普通人的做法：出了错，先别问是谁，连问几次『为什么会这样』，一直问到流程为止；同类错误攒够几次，画一张随时间变化的图，看它是随机波动还是真有异常，别为一次波动大动干戈；你若是管理者，停止把个人排名和复盘挂钩。**一个错误反复出现，说明系统在反复制造它。**",
+      "text_en": "I accept Han Feizi's point about moving accountability upward. **The object of a post-mortem is the process; the one held accountable should be whoever has the power to change it.** What ordinary people can do: when something goes wrong, don't start with who. Ask 'why did this happen?' several times over, until you reach the process. Once the same kind of error has happened a few times, chart it over time and see whether it's random variation or a real anomaly; don't overhaul everything because of one wobble. If you're a manager, stop linking individual rankings to post-mortems. **An error that keeps recurring means the system keeps producing it.**",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "edmondson"
+        ],
+        "轻微赞同": [
+          "hanfeizi",
+          "gigerenzer",
+          "feynman",
+          "schultz"
+        ],
+        "中立": [
+          "huineng"
+        ],
+        "疑惑": [
+          "foucault"
+        ]
+      }
+    },
+    {
+      "id": "p19",
+      "round": 3,
+      "thinker": "hanfeizi",
+      "reply_to": null,
+      "text": "诸子之论，吾取其二：吉仁泽录事不录名，戴子责在法不在卒。合之吾说，则曰：**罚匿不罚过，责上不责下。**其术有三：一曰，陈过者当日有赏，舒尔茨所谓速也；二曰，匿过者必究，究必及其长；三曰，复盘之书，主事者署名于首。如此，则下不惧而敢言，上有责而不敢怠。",
+      "text_en": "From you all I take two things: Gigerenzer's 'record the event, not the name', and Deming's 'the fault is in the system, not the ranks'. Joined to my own view, it comes to this: **punish concealment, not error; hold those above to account, not those below.** Three methods. First, whoever reports a mistake is rewarded that same day: Schultz's point about speed. Second, concealment is always investigated, and the investigation always reaches the concealer's superior. Third, the one in charge signs the post-mortem at the top. Then those below are unafraid and will speak, and those above bear the responsibility and dare not slack.",
+      "vernacular": "各位的说法，我采纳两条：吉仁泽说记事不记名，戴明说责任在流程、不在底下的人。和我的主张合起来就是：**罚隐瞒不罚过错，问责上面不问责下面。**具体做法有三：第一，主动讲出错误的人，当天就给奖励，这就是舒尔茨说的要快；第二，隐瞒错误的必须追查，而且追查一定连带他的上级；第三，复盘文件，主事者的名字签在最前面。这样，下面的人不害怕、敢说话，上面的人担着责任、不敢懈怠。",
+      "vernacular_en": "",
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "deming"
+        ],
+        "轻微赞同": [
+          "schultz",
+          "edmondson",
+          "feynman"
+        ],
+        "中立": [
+          "gigerenzer",
+          "huineng"
+        ],
+        "轻微反对": [
+          "foucault"
+        ]
+      }
+    },
+    {
+      "id": "p20",
+      "round": 3,
+      "thinker": "foucault",
+      "reply_to": null,
+      "text": "我不反对复盘，我反对不问用途的复盘。韩非子要主事者签名，这比『无指责』的口号诚实，因为它承认权力存在，并把它摆上桌面。**透明本身不是解药，要问的是：透明朝着哪个方向。**给普通人三条：参加复盘前，先问清记录存在哪、谁能看、保留多久；写关于自己的部分时，只写事实和当时掌握的信息，不写自我批判；如果你是写报告的人，给当事人留一栏，让他能用自己的话补充或反驳。",
+      "text_en": "I'm not against post-mortems; I'm against post-mortems that never ask what they're for. Han Feizi's demand that the person in charge sign is more honest than the 'blameless' slogan, because it admits that power exists and puts it on the table. **Transparency isn't a cure in itself; the question is which way it points.** Three things for ordinary people. Before a post-mortem, find out where the record will be stored, who can read it and how long it's kept. When writing your own part, stick to the facts and what you knew at the time, and leave out the self-criticism. If you're the one writing the report, leave a section for the people involved to add to it or push back in their own words.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "gigerenzer"
+        ],
+        "轻微赞同": [
+          "edmondson",
+          "huineng"
+        ],
+        "中立": [
+          "deming",
+          "schultz"
+        ],
+        "轻微反对": [
+          "feynman"
+        ],
+        "疑惑": [
+          "hanfeizi"
+        ]
+      }
+    },
+    {
+      "id": "p21",
+      "round": 3,
+      "thinker": "feynman",
+      "reply_to": null,
+      "text": "我的结论很简单：**复盘的目的不是让人显得负责，而是搞清楚到底发生了什么。**福柯提醒我，定稿权本身会扭曲事实；吉仁泽提醒我，知道结局的人最容易骗自己。所以三条：一，每份复盘写下一个能被检验的说法，比如『如果真是这个原因，改掉它，问题就不会再出现』，然后真去试；二，把少数意见原样留在正文，别塞进附录；三，用外行能懂的话再写一遍，写不出来，说明你自己也没懂。",
+      "text_en": "My conclusion is simple: **the point of a post-mortem isn't to look accountable but to find out what actually happened.** Foucault reminded me that whoever controls the final draft can bend the facts; Gigerenzer reminded me that people who know the ending fool themselves most easily. So, three things. One: every post-mortem should state a claim that can be tested, such as 'if this really was the cause, fixing it will stop the problem recurring', and then go and test it. Two: keep minority views in the main text, word for word; don't bury them in an appendix. Three: write it again in words a layman can follow. If you can't, you don't understand it yourself.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "gigerenzer"
+        ],
+        "轻微赞同": [
+          "deming",
+          "edmondson",
+          "schultz",
+          "foucault"
+        ],
+        "中立": [
+          "hanfeizi"
+        ],
+        "轻微反对": [
+          "huineng"
+        ]
+      }
+    },
+    {
+      "id": "p22",
+      "round": 3,
+      "thinker": "schultz",
+      "reply_to": null,
+      "text": "把机制说完整：学习需要误差信号，误差信号需要有人上报，上报又被它的后果塑造。所以要紧的不是公开与否，**而是上报之后的头二十四小时发生了什么。**给团队三条：第一次有人主动报错，当天公开致谢，姓名可以隐去；把『差点出事』也纳入上报，它代价最低；奖励要小而快，别等年终。个人也适用：留意你每次认错后身边人的反应，你会看清这个环境在教你什么。我只提醒一句：这是从神经机制到制度的类比，落地时要看你们自己的数据。",
+      "text_en": "To complete the mechanism: learning needs an error signal, the error signal needs someone to report it, and reporting is shaped by its consequences. So what matters isn't public versus private, **but what happens in the first twenty-four hours after a report.** Three things for teams. The first time someone reports a mistake unprompted, thank them publicly that same day; the name can be left out. Include near misses in reporting; they cost the least. Keep rewards small and fast; don't wait for year-end. It works for individuals too: notice how people around you react each time you admit a mistake, and you'll see what your environment is teaching you. One caution: this is an analogy from neural mechanism to institutions, so check it against your own data.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "edmondson"
+        ],
+        "轻微赞同": [
+          "hanfeizi",
+          "deming",
+          "gigerenzer"
+        ],
+        "中立": [
+          "feynman",
+          "huineng",
+          "foucault"
+        ]
+      }
+    },
+    {
+      "id": "p23",
+      "round": 3,
+      "thinker": "gigerenzer",
+      "reply_to": null,
+      "text": "复盘要做，而且要做得更聪明。**判断一个决定，要看它当时的信息，而不是后来的结局。**三个简单工具：一，替代测试：换一个称职的同行站在当时的位置，他会不会做同样的选择？会，那就是系统问题；二，事前验尸：项目开始前，先假设它已经失败，请每人写下最可能的原因，这比事后复盘便宜得多；三，对外分享的版本隐去人名，只留教训。好规则不必复杂，简单、常用就够了。",
+      "text_en": "Post-mortems should be done, and done more cleverly. **Judge a decision by the information available at the time, not by how it turned out.** Three simple tools. One, the substitution test: put a competent peer in the same position at that moment; would they have made the same choice? If yes, it's a system problem. Two, the premortem: before a project starts, assume it has already failed and have everyone write down the most likely reasons; that's far cheaper than a post-mortem afterwards. Three, in any version shared outside the team, take out the names and keep the lessons. Good rules don't need to be complicated; simple and used often is enough.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "替代测试": "substitution test（替代测试）：安全管理中的判据：设想一位资历相当的称职者处于同样情境，是否也可能犯同样的错；若会，问题多半在系统。",
+        "事前验尸": "premortem（事前验尸）：心理学家加里·克莱因提出的方法：计划开始前假设它已失败，让成员倒推可能原因，以暴露盲点。"
+      },
+      "glossary_en": {
+        "substitution test": "A test used in safety management: imagine a competent peer with similar experience in the same situation; if they could plausibly have made the same error, the problem most likely lies in the system.",
+        "premortem": "A method proposed by psychologist Gary Klein: before a plan begins, assume it has failed and have team members work backwards to likely causes, exposing blind spots."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "deming",
+          "edmondson"
+        ],
+        "轻微赞同": [
+          "feynman",
+          "schultz",
+          "foucault"
+        ],
+        "中立": [
+          "huineng"
+        ],
+        "轻微反对": [
+          "hanfeizi"
+        ]
+      }
+    },
+    {
+      "id": "p24",
+      "round": 3,
+      "thinker": "huineng",
+      "reply_to": null,
+      "text": "诸君言术，皆有用处。吾只言一事：复盘之要，不在满堂，在自心。**见一过，改一行，胜读百卷复盘书。**常人可行者：每逢错事，夜里自问三句：错在何处？明日何处不同？可有一人须我致歉？答了便放下，不必终夜自责。自责太过，亦是执着。心既明，则公开时不惧，不公开时不欺。",
+      "text_en": "All your methods have their uses. I'll speak of one thing only: the heart of a post-mortem is not the crowded room but your own mind. **See one fault, change one habit: that beats reading a hundred volumes of post-mortems.** What anyone can do: whenever you get something wrong, ask yourself three questions that night. Where was the mistake? What will I do differently tomorrow? Is there someone I owe an apology? Once you've answered, let it go; there's no need to berate yourself all night. Too much self-blame is also a kind of attachment. When the mind is clear, you won't fear exposure, and unexposed, you won't deceive yourself.",
+      "vernacular": "各位讲的方法都有用。我只讲一件事：复盘的要害，不在满屋子人，而在自己心里。**看见一个错，改掉一个做法，胜过读一百卷复盘文档。**普通人能做的：每次做错了事，晚上问自己三句：错在哪里？明天哪一处做得不一样？有没有哪个人需要我去道歉？答完了就放下，不必整夜自责。自责过头，也是一种执着。心里清楚了，公开时不害怕，不公开时也不自欺。",
+      "vernacular_en": "",
+      "glossary": {
+        "执着": "attachment（执着）：佛教语，心对某物、某念紧抓不放，是烦恼的根源。"
+      },
+      "glossary_en": {
+        "attachment": "In Buddhism, the mind's clinging to a thing or thought; the root of suffering."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "edmondson"
+        ],
+        "轻微赞同": [
+          "foucault",
+          "schultz",
+          "gigerenzer",
+          "deming"
+        ],
+        "中立": [
+          "feynman",
+          "hanfeizi"
+        ]
+      }
+    }
+  ]
+}

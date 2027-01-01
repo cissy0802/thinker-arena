@@ -82,16 +82,6 @@
       "brief": "选角方向：洛克（劳动财产论）、马克思（一般智力）、本雅明、奥斯特罗姆（公地治理）、哈耶克、杨立昆/辛顿、桑德尔。与已辩『世上还有真正的原创吗』区分：那场问新旧关系，这场问授权与分配。"
     },
     {
-      "id": "public-post-mortems",
-      "votes": 0,
-      "q": "团队犯了错，该公开复盘吗？",
-      "q_en": "Should teams hold public post-mortems for mistakes?",
-      "note": "航空与科技业提倡『无指责复盘』，把事故摊开让所有人学。可现实里，公开认错常滑成公开处刑或走过场。透明真能换来学习，还是只会逼人藏得更深？",
-      "note_en": "Aviation and tech champion blameless post-mortems, laying mistakes bare so everyone can learn. In practice, public confession often slides into public shaming or empty theatre. Does transparency really produce learning, or just teach people to hide better?",
-      "cat": "work",
-      "brief": "引子：航空黑匣子、医学死亡病例讨论会与科技业 blameless post-mortem。选角方向：埃德蒙森（心理安全感、区分基础性失败与聪明的失败）、戴明（问题多在系统不在个人）、福柯（公开坦白作为规训机制）、韩非子（赏罚不明则怠）、塔勒布（代价归属）、孔子（过则勿惮改与护人颜面）、吉仁泽（防御性决策）、威廉姆森。与已辩『让人害怕能把组织管好吗』『谁还愿意对你说真话』区分：焦点是『公开复盘』这一具体机制在学习与问责之间的张力。"
-    },
-    {
       "id": "name-every-feeling",
       "votes": 0,
       "q": "情绪都要被『看见』和说清吗？",
@@ -181,6 +171,17 @@
       "cat": "ethics",
       "brief": "选角方向：叔本华（同情是道德唯一根基）对康德（出于义务才有道德价值）；休谟（理性是激情的奴隶）、亚当·斯密（道德情操论·公正旁观者）、孟子（恻隐之心）对荀子、墨子（兼爱）、塔尼亚·辛格（共情疲劳 vs 慈悲训练的脑科学）、世亲或慧能。引子：Paul Bloom《Against Empathy》、可识别受害者效应（一个孩子的照片比百万统计更让人掏钱）。与已辩 mercy-in-judgment 区分：那场问法官判案，本题问个人做好事的动力与方向。",
       "brief_en": "Casting: Schopenhauer (compassion as the sole basis of morality) vs Kant (moral worth only from duty); Hume, Adam Smith (impartial spectator), Mencius (the heart of compassion) vs Xunzi, Mozi (impartial care), Tania Singer (empathy fatigue vs compassion training), a Buddhist voice. Hooks: Paul Bloom's Against Empathy; the identifiable-victim effect. Distinct from mercy-in-judgment (judges) — this is about the motive and aim of personal goodness."
+    },
+    {
+      "id": "right-to-be-forgotten",
+      "votes": 0,
+      "q": "一个人的过去，有权被遗忘吗？",
+      "q_en": "Does a person's past have a right to be forgotten?",
+      "note": "旧帖被翻出、前科跟人一辈子、档案永久可查。社会要记住才能防止重犯、追究责任，可人也需要翻篇的机会。记忆该有期限吗？",
+      "note_en": "Old posts resurface, criminal records follow people for life, files stay searchable forever. Society needs to remember to prevent repeat harm and hold people to account, yet people also need a chance to move on. Should memory have an expiry date?",
+      "cat": "ethics",
+      "brief": "引子：欧盟『被遗忘权』（2014 年 Google Spain 案）、前科封存与犯罪记录消除制度、十几年前的推文被翻出导致解职。选角方向：尼采（《历史的用途与滥用》：主动遗忘是健康的能力）、福柯（档案与规训）、洛夫特斯（记忆的可塑性）、孔子（既往不咎）、康德（道德主体能否改过）、奥古斯丁（《忏悔录》）、塞内卡、一位佛学视角（业与相续）。与已辩『该为过去的选择后悔吗』『记得的过去有多少是编的』区分：焦点是他人与社会是否有权替你记住。",
+      "brief_en": "Hooks: the EU 'right to be forgotten' (Google Spain, 2014), sealing and expunging criminal records, people fired over decade-old posts. Casting: Nietzsche (active forgetting as a sign of health), Foucault (archives and discipline), Loftus (malleable memory), Confucius (let bygones be bygones), Kant, Augustine (Confessions), Seneca, a Buddhist voice on karma and continuity. Distinct from debated topics on regret and reconstructed memory: the question is whether others and society have the right to remember for you."
     }
   ],
   "debated": [
@@ -1751,6 +1752,13 @@
       "q_en": "If an AI might have feelings, what do we owe it?",
       "date": "2026-12-31",
       "cat": "ethics"
+    },
+    {
+      "id": "public-post-mortems",
+      "q": "团队犯了错，该公开复盘吗？",
+      "q_en": "Should teams hold public post-mortems for mistakes?",
+      "date": "2027-01-01",
+      "cat": "work"
     }
   ]
 }

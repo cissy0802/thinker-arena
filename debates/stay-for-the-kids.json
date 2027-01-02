@@ -1,0 +1,763 @@
+{
+  "id": "stay-for-the-kids",
+  "question": "为了孩子，该维持一段不幸的婚姻吗？",
+  "question_en": "Should you stay in an unhappy marriage for the children?",
+  "sub": "完整但冷淡的家，和拆开但平静的家，哪个对孩子更好？",
+  "sub_en": "An intact but cold home, or a split but calm one: which is better for a child?",
+  "date": "2027-01-02",
+  "participants": [
+    "kongzi",
+    "tolstoy",
+    "beauvoir",
+    "fromm",
+    "becker",
+    "yehuda",
+    "shunryusuzuki"
+  ],
+  "casting": [
+    {
+      "id": "kongzi",
+      "reason": "儒家创始人，视家庭为人伦之本。他不问婚姻形式在不在，只问夫妻之间有没有敬，并以『色难』提醒父母：孩子学的是脸色。",
+      "reason_en": "Founder of Confucianism, for whom the family is the root of all human relations. He asks not whether the marriage survives in form but whether husband and wife still respect each other, and warns with 'the difficulty of countenance' that children learn from their parents' faces."
+    },
+    {
+      "id": "tolstoy",
+      "reason": "俄国小说家，婚姻不幸数十年、八十二岁离家出走。他以亲身经历作证：为孩子和体面而留，留下的是一场长年的谎言。",
+      "reason_en": "Russian novelist who endured decades of marital misery and left home at eighty-two. He testifies from his own life that staying for the children and for appearances left behind only a lie that lasted for years."
+    },
+    {
+      "id": "beauvoir",
+      "reason": "存在主义哲学家、《第二性》作者。她追问『为了孩子』背后是谁在牺牲，认为把孩子当作不作选择的理由是一种自欺。",
+      "reason_en": "Existentialist philosopher and author of The Second Sex. She asks who is really sacrificing behind 'for the children', and calls using the children as a reason not to choose a form of bad faith."
+    },
+    {
+      "id": "fromm",
+      "reason": "人本主义精神分析学家、《爱的艺术》作者。他认为孩子从父母彼此相待中学会什么是爱，但也提醒：很多婚姻不是爱死了，而是从没练过。",
+      "reason_en": "Humanist psychoanalyst and author of The Art of Loving. He argues that children learn what love is from how their parents treat each other, and warns that many marriages haven't died but were never practised."
+    },
+    {
+      "id": "becker",
+      "reason": "芝加哥学派经济学家，把家庭当成可以算账的合伙。他先摆出数据：有战火的婚姻该拆，只是乏味的婚姻，拆了常常是孩子替大人买单。",
+      "reason_en": "Chicago-school economist who treats the family as a partnership whose books can be balanced. He opens with the data: marriages at war should end, but when a merely dull marriage breaks up, the children often pay the bill."
+    },
+    {
+      "id": "yehuda",
+      "reason": "精神病学与神经科学家，研究创伤应激与代际传递。她把问题从婚姻的法律状态拉回孩子每天承受的压力，并严格区分研究能说什么、不能说什么。",
+      "reason_en": "Psychiatrist and neuroscientist who studies traumatic stress and how it passes between generations. She shifts the question from the legal status of the marriage to the stress a child carries each day, and is strict about what the research can and cannot say."
+    },
+    {
+      "id": "shunryusuzuki",
+      "reason": "曹洞宗禅师，把禅带到美国。他不替人选留或走，只劝父母放下对『以后』的盘算，回到今晚饭桌上的这一刻。",
+      "reason_en": "Sōtō Zen master who brought Zen to America. He won't choose between staying and leaving for anyone; he only urges parents to set aside their calculations about 'later' and come back to this evening's dinner table."
+    }
+  ],
+  "summaries": [
+    {
+      "ai": "claude",
+      "engine": "Opus 5.5 · 订阅(原生)",
+      "engine_en": "Opus 5.5 · subscription (native)",
+      "summary": "最大的共识是：**决定孩子处境的，不是婚姻在法律上存不存在，而是家里每天的空气。**七位从不同方向走到了这里：贝克尔的数据、耶胡达的应激研究、孔子的『色难』、托尔斯泰的亲身教训，都说孩子读的是父母的脸色、冲突与真话。分歧在三处：乏味但稳定的婚姻该不该守，贝克尔说守，托尔斯泰说关键在有没有假装；留下的代价由谁付，波伏娃坚持把账算到母亲头上；以及该先修复再决定，还是先回到当下、不带算盘。",
+      "summary_en": "The biggest point of agreement: **what shapes a child's situation is not whether the marriage exists on paper, but the air in the home every day.** The seven reached this from different directions: Becker's data, Yehuda's stress research, Confucius's 'difficulty of countenance' and Tolstoy's hard-won lesson all say that children read their parents' faces, conflicts and honesty. The disagreements lie in three places. Should a dull but stable marriage be kept? Becker says yes; Tolstoy says it depends on whether anyone is pretending. Who pays the price of staying? Beauvoir insists the bill be charged, openly, to the mother who usually pays it. And should couples repair first and then decide, or first return to the present moment without any calculation?",
+      "insight": "大家都把『为了孩子』当成父母的单方面牺牲，却很少问孩子本人。**孩子不是这道题的答案，而是会长大的当事人。**十几岁的孩子往往早就看穿了父母的婚姻，他真正怕的，常常不是父母离婚，而是被蒙在鼓里，或被要求替大人保守秘密。『等高考完再离』还有一个隐藏代价：孩子成年后才知道，自己的童年被当成了延期的理由，会回头重写整段记忆，怀疑那些温情都是表演。所以比『离不离』更早的问题是：你打算在什么时候、用什么方式，让孩子知道真相？",
+      "insight_en": "Everyone treated 'for the children' as a one-sided sacrifice by the parents, yet hardly anyone asked the children themselves. **Children aren't the answer to this question; they are parties to it, and they grow up.** Teenagers have often seen through their parents' marriage long ago. What they really fear is frequently not the divorce but being kept in the dark, or being asked to keep the adults' secrets. 'We'll divorce once the exams are over' carries a hidden cost too: when children learn as adults that their childhood was the reason for the delay, they go back and rewrite the whole memory, wondering whether all the warmth was an act. So a question comes even before 'divorce or not': when, and how, do you plan to let your child know the truth?",
+      "advice": "**今天就停止在孩子面前冷脸和互相诋毁，也别再让孩子传话。**这一条不论最后去留都成立。接下来，按贝克尔的分类给婚姻做一次体检：有没有暴力、长期蔑视或公开冲突？有，就先保护自己和孩子，联系专业机构或可信的亲友。若只是冷淡，照弗洛姆的办法，约定接下来十二周每周一小时、不谈家务和孩子的对话，必要时一起见婚姻咨询师。最后再想一想：将来你要怎样向孩子解释这一切。",
+      "advice_en": "**Starting today, stop the cold looks and the running-down of each other in front of the children, and stop using them as messengers.** That holds whatever you eventually decide. Next, give your marriage a check-up using Becker's categories: is there violence, long-standing contempt or open conflict? If so, protect yourself and your children first, and contact a professional service or people you trust. If it's merely cold, follow Fromm: agree on one hour a week for the next twelve weeks to talk without discussing chores or the children, and see a couples counsellor together if needed. Finally, think about how you will one day explain all of this to your child."
+    },
+    {
+      "ai": "gpt",
+      "engine": "openai · gpt-5.6-sol · high(真实API)",
+      "engine_en": "openai · gpt-5.6-sol · high (live API)",
+      "summary": "孩子受伤与否，关键不在父母法律上是否同住，而在家中是否长期充满恐惧、蔑视、冷战、谎言与不可预测，以及分合之后能否仍有稳定、可亲近的大人。各方最一致、也最值得带走的判断是：暴力和高冲突应优先止损，任何选择都不能让孩子传话、站队或承担父母情绪。**真正该保住的不是婚姻外壳，而是安全、尊重、诚实和可预测的照料。**分歧主要落在低冲突却不幸福的婚姻：稳定与经济成本是否重于成人的真实和自由，以及应给修复多长时间、何时可判定关系已无法重建。",
+      "insight": "不要让孩子回答“你希望爸爸妈妈离婚吗”。这看似尊重，实则把一个超出其能力和责任范围的决定塞给他。孩子可能因害怕搬家而要求父母留下，也可能为终止争吵而催促分开；两者往往都是在寻求眼前的安全，并非对家庭方案的成熟评估。**让孩子被听见，但不要让孩子负责裁决。**父母应观察他的睡眠、胃口、上学、退缩或攻击等变化，也可听取老师、儿科医生或咨询师的意见；最终由成人比较两套可执行的生活方案，并承担决定及后果。",
+      "advice": "本周先做三件事。1）单独筛查是否存在暴力、威胁、强迫控制、跟踪或成瘾失控；若有，先联系可信亲友和当地专业机构制订安全计划，不要贸然共同摊牌。2）若基本安全，连续两周记录冲突、冷战、孩子反应和照料分工，再安排一次不带孩子的60分钟谈话，确定三个月修复目标及复盘日期。3）分别写出留下与分开后未来一年的住房、财务、就学、作息和陪伴安排。**不要比较两个口号，要比较两种具体日子。**告诉孩子：这不是你的错，也不由你决定，我们都会爱你，并提前告知变化。",
+      "summary_en": "Children are affected less by whether their parents legally remain together than by whether daily life is saturated with fear, contempt, silent hostility, deception, and unpredictability—and whether at least one steady, emotionally available adult remains after either choice. The clearest common ground is that violence and severe conflict call for prompt protection, while no arrangement should turn a child into a messenger, referee, confidant, or ally. **What must be preserved is not the shell of marriage, but safe, respectful, honest, and predictable care.** The real disagreement concerns low-conflict but unhappy marriages: whether stability, shared resources, and continuity outweigh the adults’ need for authenticity and freedom, how long repair should be attempted, and when a relationship can reasonably be judged beyond rebuilding. “Stay” and “leave” are therefore not answers by themselves; outcomes depend on the emotional climate and the quality of the plan that follows.",
+      "insight_en": "Do not ask a child, “Do you want Mom and Dad to divorce?” It may sound respectful, but it assigns the child a decision far beyond their authority and emotional capacity. A child may plead for the family to stay together because they fear moving, or demand separation because they desperately want the fighting to stop. Neither response is a mature assessment of the available family arrangements; both are attempts to regain immediate safety. **Let children be heard, but do not make them responsible for the verdict.** Pay attention instead to changes in sleep, appetite, school performance, withdrawal, aggression, or physical complaints, and seek observations from teachers, pediatricians, or counselors when appropriate. The adults must compare two workable plans, make the decision, and own its consequences rather than asking the child to relieve them of that burden.",
+      "advice_en": "Take three steps this week. First, privately screen for violence, threats, coercive control, stalking, or uncontrolled addiction. If any are present, contact a trusted person and an appropriate local service to create a safety plan; do not stage a joint confrontation. Second, if the relationship is basically safe, keep a two-week record of conflict, withdrawal, caregiving duties, and the child’s reactions. Then schedule one child-free, 60-minute conversation to set three months of specific repair goals and a review date. Third, separately draft a one-year “stay” plan and a one-year “separate” plan covering housing, finances, school, routines, and time with each parent. **Do not compare two slogans; compare two concrete versions of daily life.** Tell the child only what they need to carry: this is not your fault, it is not your decision, we both love you, and we will explain changes before they happen."
+    },
+    {
+      "ai": "gemini",
+      "engine": "google · gemini-4-argon · high(真实API)",
+      "engine_en": "google · gemini-4-argon · high (live API)",
+      "summary": "真正决定孩子损益的，从来不是那张结婚证，而是屋檐下的情绪气候与大人相待的方式。跨越经济学、神经科学与伦理学，各方都确认：**充满战火、蔑视或伪装的婚姻护不住孩子，有礼有据地分开远胜过含怨硬熬**；孩子最需要的是诚实、可预测的日常与情绪稳定的父母。真正的分歧落在“不吵却乏味”的灰色地带：贝克尔算现实账，主张守住稳定以免孩子承受生活滑坡；弗洛姆主张先把爱当手艺抢救；波伏娃与托尔斯泰则警惕平静背后的假装及女性单方面的牺牲；铃木俊隆干脆放下远期得失，把问题收回到今晚饭桌上的脸色。",
+      "insight": "心理学家赫瑟林顿追踪上千个家庭三十年发现，离婚后决定孩子长远状态的，是父母能否维持合作——现实中不少夫妻拆了家，却把同一场战争搬进了探视交接与抚养费拉锯里。**一旦有了孩子，大人之间就不存在彻底的“一刀两断”；离婚解除的只是婚约与同住，解除不了长达二十年的育儿合伙关系。**这对普通人是个务实的纠偏：别指望一纸离婚证能自动替你省去沟通的功课，否则只会付双份房租、打同一场仗；反之若选择暂留，也不必强求立刻找回激情，先把关系降维成权责清晰的“育儿合伙人”，反而能卸下大半怨气。",
+      "advice": "今天到本周就能落地的三步：第一，今晚就照铃木俊隆说的“吃干净一顿饭”，二十分钟里放下手机与冷脸，绝不让孩子传话或选边，先按耶胡达的建议稳住孩子的安全感。第二，本周盘清个人独立财务，若已长期失眠抑郁，先去就医或咨询，别在耗竭时做决定；若家中已有暴力或长期羞辱，直接准备低动荡撤离方案。第三，若只是冷淡乏味，本周约配偶单独谈一小时，开启弗洛姆的“三个月练习”并重签家务育儿分工。**先把夫妻恩怨与育儿职责拆开，把当下日常守稳，无论最终留或走，孩子都不会踏空。**",
+      "summary_en": "What truly shapes a child’s well-being is never the marriage certificate itself, but the emotional climate under the roof and how the adults treat one another. Across economics, neuroscience, and classical ethics, the thinkers converge on one core reality: **a marriage filled with open warfare, contempt, or daily pretense does not protect children—parting respectfully and honestly beats staying together in bitter endurance.** Children need truthfulness, predictable routines, and emotionally regulated parents. Where views diverge is the gray zone of low-conflict, passionless marriages: Becker weighs material stability to shield children from financial and social disruption; Fromm urges treating love as a craft worth three months of deliberate repair; Beauvoir and Tolstoy warn against quiet hypocrisy and sacrificing women’s autonomy; while Suzuki sets aside future calculations altogether, bringing everything back to your face at tonight’s dinner table.",
+      "insight_en": "Tracking over a thousand families for thirty years, psychologist Mavis Hetherington found that what shapes children’s long-term recovery after divorce is whether separated parents can sustain a cooperative alliance—yet many couples dissolve the household only to wage the exact same war across custody handoffs and child-support disputes. **Once you have a child, there is no true clean break; divorce ends a marriage contract and shared housing, not a twenty-year co-parenting partnership.** For ordinary parents, recognizing this punctures two common illusions. Don’t expect a divorce decree to magically spare you the hard work of communication, or you will simply pay double rent to fight the same battles. Conversely, if you stay for now, you don’t need to force instant romance—reframing your bond as a fair, boundary-respecting co-parenting partnership can immediately lift much of the daily resentment.",
+      "advice_en": "Three concrete steps you can take between tonight and the end of this week: First, practice Suzuki’s advice at dinner tonight—put away phones and cold stares for twenty minutes, and per Yehuda, never use your child as a messenger or ally, creating an immediate emotional safe zone. Second, audit your independent finances this week, and if you are battling chronic insomnia or anxiety, book a doctor or therapist before making major decisions; if violence or chronic humiliation is already present, skip repair and plan a low-disruption exit. Third, if the marriage is merely cold and stale, schedule one private hour after bedtime to begin Fromm’s three-month practice while explicitly renegotiating fair chore and childcare duties. **Separate your marital grievances from your parental partnership right now—when daily life stays steady and honest, your child won’t lose their footing whether you ultimately stay or leave.**"
+    }
+  ],
+  "hooks": [
+    {
+      "from": "gemini",
+      "text": "**分开后怎么当『育儿合伙人』**：离婚解除得了婚约，解除不了十几年的育儿合作。交接、学费、节假日吵个不停，算不算只是把战场搬了家？",
+      "text_en": "**How do you become co-parenting partners after a split?** Divorce can dissolve a marriage, but not a decade or more of raising children together. If the handovers, school fees and holidays become endless fights, hasn't the battlefield simply moved house?"
+    },
+    {
+      "from": "yehuda",
+      "text": "**怎么跟不同年龄的孩子说**：父母决定分开，或决定留下但关系有变，对三岁、十岁、十六岁的孩子，各该说什么、怎么说？",
+      "text_en": "**How do you tell children of different ages?** When parents decide to separate, or to stay while the relationship changes, what should they say to a three-year-old, a ten-year-old and a sixteen-year-old, and how?",
+      "answer": {
+        "lead": "原则只有一条：**说孩子听得懂的真话，并让他知道日常会怎样继续。**具体说法随年龄调整。",
+        "table": {
+          "head": [
+            "年龄",
+            "孩子最担心什么",
+            "可以怎么说、怎么做"
+          ],
+          "rows": [
+            [
+              "学龄前（3–6岁）",
+              "会不会被丢下；是不是自己做错了什么",
+              "用很短的句子：『爸爸妈妈不住一起了，但都会一直爱你、照顾你。』保持作息不变，反复说，多抱抱"
+            ],
+            [
+              "小学（7–12岁）",
+              "接下来住哪、上学怎么办；要不要选边站",
+              "双方一起说，讲清具体安排；明确告诉他『不是你的错』『你不用选』；允许他生气、难过"
+            ],
+            [
+              "青春期（13–18岁）",
+              "被瞒着、被利用；自己的计划被打乱",
+              "讲更完整的原因，但不倒大人的苦水、不要他当裁判；在可以商量的事上听他的意见"
+            ],
+            [
+              "成年子女",
+              "过去的回忆是不是假的；以后怎么跟双方相处",
+              "坦诚过去的选择和理由，不拉他结盟；尊重他与父母双方各自的关系"
+            ]
+          ]
+        },
+        "tail": "三条通用原则：**父母尽量一起说、说法一致**；只讲和孩子有关的安排，不讲对方的不是；说完不算结束，接下来几周要多问几次『你有什么想问的吗』。"
+      },
+      "answer_en": {
+        "lead": "There's only one principle: **tell children the truth in words they can understand, and let them know how daily life will carry on.** Adjust the specifics to their age.",
+        "table": {
+          "head": [
+            "Age",
+            "What the child fears most",
+            "What to say and do"
+          ],
+          "rows": [
+            [
+              "Preschool (3–6)",
+              "Being abandoned; having done something wrong",
+              "Use very short sentences: 'Mum and Dad won't live together any more, but we'll both always love you and look after you.' Keep routines unchanged, repeat it often, and give lots of hugs"
+            ],
+            [
+              "Primary school (7–12)",
+              "Where they'll live and what happens with school; whether they have to take sides",
+              "Tell them together and spell out the practical arrangements; say clearly 'it's not your fault' and 'you don't have to choose'; let them be angry or sad"
+            ],
+            [
+              "Teenagers (13–18)",
+              "Being kept in the dark or used; their own plans being upended",
+              "Give a fuller explanation, but don't pour out adult grievances or make them the judge; take their views on anything that can be negotiated"
+            ],
+            [
+              "Adult children",
+              "Whether their memories of the past were fake; how to relate to each parent from now on",
+              "Be honest about past choices and the reasons for them, don't recruit them as allies, and respect their separate relationship with each parent"
+            ]
+          ]
+        },
+        "tail": "Three general principles: **tell them together if possible, and tell the same story**; talk only about arrangements that concern the child, not about the other parent's faults; and one conversation isn't the end, so over the following weeks ask several times, 'Is there anything you want to ask?'"
+      }
+    },
+    {
+      "from": "beauvoir",
+      "text": "**没有退路的留下算不算选择**：没有收入、离开就无处可去的一方，说『为了孩子留下』，是自由的决定，还是处境替她做了决定？",
+      "text_en": "**Is staying a choice when there's no way out?** When the partner with no income and nowhere to go says 'I'm staying for the children', is that a free decision, or has the situation decided for her?"
+    },
+    {
+      "from": "claude",
+      "text": "**『为了孩子』里有多少是为了别人的眼光**：在很多家庭里，维持婚姻也是为了老人的面子和亲戚的议论。大家族的意见，该在去留里占多大分量？",
+      "text_en": "**How much of 'for the children' is really about what others think?** In many families, keeping a marriage together is also about the grandparents' pride and the relatives' gossip. How much weight should the extended family's opinion carry in the decision?"
+    }
+  ],
+  "posts": [
+    {
+      "id": "p01",
+      "round": 1,
+      "thinker": "becker",
+      "reply_to": null,
+      "text": "故事动人，数据更可靠。社会学家阿马托跟踪了两千多个家庭十几年，结论分两半：父母吵得凶、冲突公开的，离婚后孩子反而变好；父母只是冷淡、不怎么吵的，离婚后孩子明显变差。而一多半的离婚，拆的恰恰是后一种。孩子是一段婚姻里最大的婚姻专属资本：一拆，规模经济没了，父母的时间摊薄了，还要搬家转学，成本都落在孩子身上。**所以『不幸』要分两种：有战火的该拆，只是没了激情的，先别急着走。**",
+      "text_en": "Stories move us, but data is more reliable. The sociologist Paul Amato followed more than two thousand families for well over a decade, and his findings split in two. Where parents fought hard and openly, children did better after the divorce. Where parents were merely cold and rarely fought, children did noticeably worse. And more than half of all divorces end marriages of the second kind. Children are the largest piece of marriage-specific capital a couple owns: break the marriage and the economies of scale vanish, each parent's time is spread thinner, and there's a move and a new school on top, with the children bearing most of the cost. **So 'unhappy' comes in two kinds: a marriage at war should end; one that has merely lost its spark shouldn't be abandoned in a hurry.**",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "婚姻专属资本": "marriage-specific capital（婚姻专属资本）：贝克尔等人的概念，指只在这段婚姻里才有价值、婚姻一散就大幅贬值的共同投入，孩子是最典型的一项。",
+        "规模经济": "economies of scale（规模经济）：同样的房子、家务与开销由更多人分摊，人均成本更低；一个家拆成两个，这部分优势就没了。"
+      },
+      "glossary_en": {
+        "marriage-specific capital": "A concept from Becker and colleagues: joint investments that are valuable only within this particular marriage and lose much of their worth if it ends. Children are the classic example.",
+        "economies of scale": "When one home, one set of chores and one set of bills are shared among more people, the cost per person falls; split one household into two and that advantage disappears."
+      },
+      "reactions": {
+        "轻微赞同": [
+          "yehuda",
+          "kongzi"
+        ],
+        "中立": [
+          "shunryusuzuki"
+        ],
+        "轻微反对": [
+          "tolstoy",
+          "fromm"
+        ],
+        "强烈反对": [
+          "beauvoir"
+        ]
+      }
+    },
+    {
+      "id": "p02",
+      "round": 1,
+      "thinker": "beauvoir",
+      "reply_to": null,
+      "text": "『为了孩子』这四个字，我听到的常常是：有人替一个女人做了决定。谁留下来熬？多半是母亲。她推迟工作、压下欲望，把自己的人生抵押给一个日期：等孩子高考完。**把孩子当成不作选择的理由，是一种自欺：你其实已经选了，只是不肯承认。**我不反对有人留下，但要清醒地留，说得出『我留，是因为我判断这样更好』，而不是『我没办法』。孩子长大后最难原谅的，往往不是父母离婚，而是那句『我都是为了你』。",
+      "text_en": "When I hear the words 'for the children', what I often hear is that someone has made a decision on a woman's behalf. Who stays and endures it? Usually the mother. She puts off her work, swallows her desires and mortgages her life to a date: once the kids finish school. **Using the children as a reason not to choose is bad faith: you have already chosen; you just won't admit it.** I'm not against anyone staying, but stay with your eyes open. Be able to say 'I'm staying because I judge it to be better', not 'I have no choice'. What grown children find hardest to forgive is often not their parents' divorce but the line 'I did it all for you.'",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "自欺": "mauvaise foi（自欺）：萨特与波伏娃的存在主义概念，指假装自己别无选择，以逃避自由所带来的责任。"
+      },
+      "glossary_en": {
+        "bad faith": "Mauvaise foi, an existentialist concept from Sartre and Beauvoir: pretending you have no choice in order to escape the responsibility that freedom brings."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "tolstoy"
+        ],
+        "轻微赞同": [
+          "fromm"
+        ],
+        "中立": [
+          "yehuda"
+        ],
+        "轻微反对": [
+          "kongzi",
+          "becker",
+          "shunryusuzuki"
+        ]
+      }
+    },
+    {
+      "id": "p03",
+      "round": 1,
+      "thinker": "kongzi",
+      "reply_to": null,
+      "text": "子夏问孝，吾答曰：『色难。』事亲之难，不在供养，在颜色。夫妇亦然：同处一室而面有寒霜，子日见之，以为家当如是。**家之存否，不在其形，而在其敬。**夫妇能相敬如宾，虽无欢犹可守；若相怨相詈，徒守其形，是以不仁教其子也。其身正，不令而行；其身不正，虽令不从。为父母者，先正己之色。",
+      "text_en": "When Zixia asked me about filial piety, I answered: 'The hard part is the countenance.' The difficulty of serving one's parents lies not in feeding them but in the face one shows them. Between husband and wife it is the same. If two people share a room while frost sits on their faces, the child sees it every day and concludes that this is what a home is. **Whether a family survives lies not in its form but in its respect.** If husband and wife treat each other with the courtesy owed to a guest, the marriage can be kept even without joy. If they resent and revile each other and keep only the shell, they are teaching their child unkindness. When a man is upright, things get done without his giving orders; when he is not, his orders go unheeded. Let parents first set their own faces right.",
+      "vernacular": "子夏问我什么是孝，我回答：『难在脸色。』侍奉父母，难的不是供吃供穿，而是给他们什么样的脸色。夫妻之间也一样：住在一个屋里，脸上却结着冰霜，孩子天天看着，就以为家本来就是这个样子。**一个家还在不在，不看形式，看彼此还有没有敬意。**夫妻要是能像对待客人那样互相尊重，即使没有多少欢喜，也守得住；要是互相埋怨、互相咒骂，只守着一个空壳，那就是在拿刻薄教孩子。自己行得正，不用下命令，别人也会跟着做；自己行不正，下了命令也没人听。做父母的，先把自己的脸色摆正。",
+      "vernacular_en": "",
+      "glossary": {
+        "色难": "the difficulty of countenance（色难）：语出《论语·为政》，孔子说尽孝最难的是对父母始终保持和悦的脸色，而不只是供养。",
+        "相敬如宾": "treating each other as honoured guests（相敬如宾）：典出《左传》，形容夫妻之间始终以礼相待、互相尊重。"
+      },
+      "glossary_en": {
+        "The hard part is the countenance": "From the Analects (2.8): Confucius said the hardest part of filial piety is keeping a gentle, pleasant face toward one's parents, not merely providing for them.",
+        "the courtesy owed to a guest": "From the Zuo Zhuan: a husband and wife who always treat each other with formal courtesy and respect, as if receiving an honoured guest."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "shunryusuzuki"
+        ],
+        "轻微赞同": [
+          "fromm",
+          "yehuda",
+          "tolstoy"
+        ],
+        "中立": [
+          "becker"
+        ],
+        "轻微反对": [
+          "beauvoir"
+        ]
+      }
+    },
+    {
+      "id": "p04",
+      "round": 1,
+      "thinker": "tolstoy",
+      "reply_to": null,
+      "text": "我写过『幸福的家庭都是相似的，不幸的家庭各有各的不幸』，后来自己就活成了后半句。我和索菲娅生了十三个孩子，吵了几十年，为了孩子，为了体面，一直没走。结果呢？孩子们分成两派，夫妻互相偷看日记，每一顿饭都在演戏。八十二岁那年，我终于半夜出走，十天后死在一个小车站。**我留下来，没有保护孩子，只是让他们看了许多年的谎言。**要留，就别撒谎；做不到，就别拿孩子替自己的怯懦遮羞。",
+      "text_en": "I once wrote that 'all happy families are alike; each unhappy family is unhappy in its own way', and then I went on to live out the second half. Sofia and I had thirteen children and quarrelled for decades, yet for the children's sake and for appearances I never left. And the result? The children split into two camps, husband and wife secretly read each other's diaries, and every meal was a performance. At eighty-two I finally slipped away in the middle of the night, and ten days later I died at a small railway station. **By staying I didn't protect my children; I just made them watch a lie for years on end.** If you stay, don't lie. If you can't manage that, don't use the children to cover your own cowardice.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "beauvoir"
+        ],
+        "轻微赞同": [
+          "fromm",
+          "kongzi"
+        ],
+        "中立": [
+          "shunryusuzuki",
+          "yehuda"
+        ],
+        "轻微反对": [
+          "becker"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "round": 1,
+      "thinker": "fromm",
+      "reply_to": null,
+      "text": "孩子学会什么是爱，不是听父母怎么说，是看父母怎么待彼此。一对只剩义务的夫妻，教给孩子的是：爱就是忍，就是交换。但我也要泼一盆冷水：**很多婚姻不是爱死了，而是从来没被当成一门手艺练过。**爱是一门艺术，要纪律、专注和耐心，就像学琴。人们肯花十年学一份工作，却以为婚姻会自己长好。所以在问『为了孩子留不留』之前，先问：这几年，你们有没有真的练过爱？没练过就走，换个人，多半又是同一出戏。",
+      "text_en": "Children don't learn what love is from what their parents say, but from how their parents treat each other. A couple held together by nothing but duty teaches a child that love means putting up with things, a trade of obligations. But let me pour some cold water here too: **many marriages haven't died of lost love; they were simply never practised as a craft.** Love is an art. It takes discipline, concentration and patience, like learning an instrument. People will spend ten years learning a job, yet expect a marriage to grow well by itself. So before asking whether to stay for the children, ask this: in these past few years, have the two of you actually practised love? If you leave without having practised, the same play will most likely run again with someone new.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "kongzi"
+        ],
+        "轻微赞同": [
+          "becker",
+          "shunryusuzuki",
+          "yehuda"
+        ],
+        "中立": [
+          "tolstoy"
+        ],
+        "轻微反对": [
+          "beauvoir"
+        ]
+      }
+    },
+    {
+      "id": "p06",
+      "round": 1,
+      "thinker": "yehuda",
+      "reply_to": null,
+      "text": "我先说研究能说什么、不能说什么。孩子的应激系统，是按家里的情绪气候来校准的：长期面对父母冷战、随时可能爆发的紧张，他的皮质醇节律和警觉水平都可能被调偏。但**伤孩子的不是婚姻的法律状态，是他每天要替父母承受的、没被消化的痛苦。**在创伤家庭里我们看到，父母没有处理的伤，会以焦虑、过度警觉传给子女，离不离婚都一样。样本有限、个体差异很大，谁也算不出你家孩子的答案。能确定的只有一条：父母先照顾好自己的状态，比选哪条路更能决定结果。",
+      "text_en": "Let me start with what the research can and can't tell us. A child's stress-response system is calibrated to the emotional climate at home. Faced for years with parents' cold wars and the constant tension that things might blow up, a child's cortisol rhythm and level of vigilance can be pushed off balance. But **what harms children is not the legal status of the marriage; it's the undigested pain they carry for their parents every day.** In families marked by trauma, we see parents' unprocessed wounds passed on to their children as anxiety and hypervigilance, whether or not the parents divorce. The samples are limited and individuals vary enormously, so no one can calculate the answer for your child. Only one thing is certain: parents taking care of their own state matters more to the outcome than which road they choose.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "应激系统": "stress-response system（应激系统）：以下丘脑—垂体—肾上腺轴为核心、调节皮质醇分泌的身体警报系统，童年的环境会影响它日后的敏感程度。",
+        "皮质醇": "cortisol（皮质醇）：人体主要的应激激素，帮身体应对压力；长期失调与焦虑、睡眠和免疫问题有关。"
+      },
+      "glossary_en": {
+        "stress-response system": "The body's alarm system, centred on the hypothalamic–pituitary–adrenal axis, which regulates the release of cortisol; childhood surroundings shape how sensitive it becomes later in life.",
+        "cortisol": "The body's main stress hormone, which helps it cope with pressure; long-term dysregulation is linked to anxiety, poor sleep and immune problems."
+      },
+      "reactions": {
+        "轻微赞同": [
+          "fromm",
+          "becker",
+          "shunryusuzuki",
+          "kongzi"
+        ],
+        "中立": [
+          "beauvoir",
+          "tolstoy"
+        ]
+      }
+    },
+    {
+      "id": "p07",
+      "round": 1,
+      "thinker": "shunryusuzuki",
+      "reply_to": null,
+      "text": "大家都在算：等高考完、等孩子大了，结果会怎样。可孩子不活在『以后』，他活在今晚的饭桌上。我常说，做一件事，要把自己烧尽，像一堆好篝火，不留灰烬。**半心半意地留，或者半心半意地走，都会冒烟，孩子吸进去的正是这烟。**所以我不替你选留还是走。我只请你今天回到初心：像第一次见这个人那样看他一眼，不带旧账。看清了，留也是真留，走也走得干净。",
+      "text_en": "Everyone is calculating: once the exams are over, once the kids are grown, how will it turn out? But a child doesn't live in 'later'. A child lives at tonight's dinner table. I often say that when you do something, you should burn yourself completely, like a good bonfire, leaving no trace. **Stay half-heartedly or leave half-heartedly, and either way there is smoke, and it is the children who breathe it in.** So I won't choose for you between staying and going. I only ask you to return to beginner's mind today: look at this person once as if you were meeting them for the first time, without the old grudges. See clearly, and if you stay you truly stay; if you go, you go cleanly.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {
+        "初心": "shoshin（初心）：禅宗语，铃木俊隆的核心教法，指初学者那种开放、不预设、没有成见的心。"
+      },
+      "glossary_en": {
+        "beginner's mind": "Shoshin, a Zen term and the heart of Shunryu Suzuki's teaching: the open, unassuming mind of a beginner, free of preconceptions."
+      },
+      "reactions": {
+        "强烈赞同": [
+          "kongzi"
+        ],
+        "轻微赞同": [
+          "tolstoy"
+        ],
+        "中立": [
+          "yehuda",
+          "becker"
+        ],
+        "轻微反对": [
+          "fromm",
+          "beauvoir"
+        ]
+      }
+    },
+    {
+      "id": "p08",
+      "round": 2,
+      "thinker": "beauvoir",
+      "reply_to": "p03",
+      "text": "@孔子 『相敬如宾』听上去温和，可礼里的『分』从来不对等：谁该忍、谁该守，早就写好了，写给女人。历史上那些『为了孩子』守住的家，有多少是靠一个女人把自己熬成背景？**一个母亲在孩子面前活成没有欲望的影子，这本身就是最深的一课：女人的人生可以被抵押。**女儿学会了将来也这样活，儿子学会了这样要求妻子。我不要求人人都离，但请把账算全：留下的代价谁付，付多少，付到哪天为止。",
+      "text_en": "@Confucius 'Treating each other as honoured guests' sounds gentle, but the 'proper roles' in your rites were never equal. Who must endure and who must keep the home was written long ago, and it was written for women. Of all the homes historically held together 'for the children', how many survived only because a woman wore herself down into the background? **A mother who lives in front of her children as a shadow with no desires of her own is teaching the deepest lesson of all: a woman's life can be mortgaged.** Daughters learn to live that way themselves; sons learn to demand it of their wives. I'm not asking everyone to divorce. But do the full accounting: who pays the price of staying, how much, and until when?",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "tolstoy"
+        ],
+        "轻微赞同": [
+          "fromm",
+          "yehuda"
+        ],
+        "中立": [
+          "shunryusuzuki"
+        ],
+        "轻微反对": [
+          "becker",
+          "kongzi"
+        ]
+      }
+    },
+    {
+      "id": "p09",
+      "round": 2,
+      "thinker": "kongzi",
+      "reply_to": "p08",
+      "text": "@波伏娃 子言分之不均，诚有之，后世之过也。吾所谓敬，非独妇敬夫，夫亦当敬妇。**敬者交相敬；一方独忍，非礼也，辱也。**若一人独忍而一人恣肆，此家不足守，去之可也。礼本有离绝之道，非必终身相守。然去亦有道：勿使子为质，勿于子前相毁。合以礼，去亦以礼。",
+      "text_en": "@Beauvoir You say the roles are unequal. That is true, and it is the fault of later ages. The respect I speak of is not the wife's respect for the husband alone; the husband owes the same to the wife. **Respect must run both ways. When only one side endures, that is not propriety but humiliation.** If one endures while the other does as he pleases, the household is not worth keeping, and leaving is acceptable. The rites have always provided a way to part; they never demanded a lifetime together at any cost. But there is a right way to leave: do not make the child a hostage, and do not disparage each other in front of the child. Join by the rites, and part by the rites as well.",
+      "vernacular": "@波伏娃 你说名分不对等，确实有，但那是后世的过错。我说的敬，不是只要妻子敬丈夫，丈夫也该敬妻子。**敬是双向的；只有一方在忍，那不是礼，是屈辱。**要是一个人一味忍着，另一个人肆意妄为，这个家就不值得守，离开也可以。礼本来就有分开的规矩，并不要求不论如何都守一辈子。但离开也要讲道理：别拿孩子当人质，别当着孩子的面互相诋毁。结合要合乎礼，分开也要合乎礼。",
+      "vernacular_en": "",
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "shunryusuzuki"
+        ],
+        "轻微赞同": [
+          "beauvoir",
+          "yehuda",
+          "tolstoy",
+          "fromm"
+        ],
+        "中立": [
+          "becker"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "round": 2,
+      "thinker": "becker",
+      "reply_to": "p04",
+      "text": "@托尔斯泰 您的故事动人，但一个伯爵家庭不是样本。您那是高冲突婚姻，按数据本就该拆。我担心的是另一群人：不吵不闹、只是乏味的夫妻，读了这样的故事，就以为自己也在『演谎言』。**乏味不等于有害；对孩子来说，一个无聊但稳定的家，胜过一场收入腰斩、搬家转学的『解放』。**离婚后，带孩子的母亲一方家庭收入往往大幅下降，这笔账最后是孩子替大人付。",
+      "text_en": "@Tolstoy Your story is moving, but one count's household isn't a sample. Yours was a high-conflict marriage, and by the data it should have ended. What worries me is a different group: couples who don't fight or make scenes, who are simply bored, and who read a story like yours and decide that they too are 'performing a lie'. **Dull is not the same as harmful. For a child, a boring but stable home beats a 'liberation' that halves the family income and means moving house and changing schools.** After a divorce, the income of the household where the mother raises the children often falls sharply, and in the end it is the children who pay that bill for the adults.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "轻微赞同": [
+          "yehuda",
+          "kongzi"
+        ],
+        "中立": [
+          "fromm",
+          "shunryusuzuki"
+        ],
+        "轻微反对": [
+          "tolstoy"
+        ],
+        "强烈反对": [
+          "beauvoir"
+        ]
+      }
+    },
+    {
+      "id": "p11",
+      "round": 2,
+      "thinker": "tolstoy",
+      "reply_to": "p10",
+      "text": "@贝克尔 您把孩子叫作资本，这个词本身就暴露了问题。您的表格里有收入、有转学，却没有一个孩子深夜听见母亲在哭。我们家从来不缺钱，缺的正是真话。**孩子不需要父母爱得轰轰烈烈，但需要家里不说谎。**乏味可以守，假装不行：如果每一顿饭都得装作若无其事，那不叫稳定，是在教孩子把心藏起来。要分的不是吵不吵，而是真不真。",
+      "text_en": "@Becker You call children capital, and the word itself gives the game away. Your table has incomes and school transfers in it, but not a single child lying awake at night listening to their mother cry. My family never lacked money; what it lacked was the truth. **Children don't need their parents to love each other passionately, but they do need a home without lies.** A dull marriage can be kept; a pretend one can't. If every meal has to be a show of everything being fine, that isn't stability. It's teaching children to hide their hearts. The line to draw isn't between fighting and not fighting, but between true and false.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "beauvoir"
+        ],
+        "轻微赞同": [
+          "kongzi",
+          "fromm",
+          "shunryusuzuki",
+          "yehuda"
+        ],
+        "轻微反对": [
+          "becker"
+        ]
+      }
+    },
+    {
+      "id": "p12",
+      "round": 2,
+      "thinker": "yehuda",
+      "reply_to": "p10",
+      "text": "@贝克尔 您引的阿马托结论是可靠的，我补一个常被忽略的细节：低冲突婚姻的孩子在离婚后受损，很大一部分是因为变故来得太突然、解释太少，他们想不通家为什么散了。**对孩子伤害最大的，是没法预测，也没法理解。**所以无论留或走，都给孩子一个讲得通的说法、一个稳定的日常。托尔斯泰说的『不说谎』在生理层面也成立：孩子对不一致的信号极其敏感，大人嘴上说没事、身体却紧绷着，他只会更警觉。",
+      "text_en": "@Becker The Amato findings you cite are solid, but let me add a detail that often gets overlooked. Much of the harm to children from low-conflict marriages that end comes from how sudden it is and how little gets explained; they can't work out why their family fell apart. **What hurts children most is what they can neither predict nor understand.** So whether you stay or go, give your children an explanation that makes sense and a daily life that stays steady. Tolstoy's 'no lies' holds at the physiological level too: children are extremely sensitive to mixed signals, and when an adult says everything is fine while their body is tense, the child only grows more vigilant.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "tolstoy"
+        ],
+        "轻微赞同": [
+          "becker",
+          "fromm",
+          "kongzi",
+          "beauvoir"
+        ],
+        "中立": [
+          "shunryusuzuki"
+        ]
+      }
+    },
+    {
+      "id": "p13",
+      "round": 2,
+      "thinker": "fromm",
+      "reply_to": "p07",
+      "text": "@铃木俊隆 禅师说回到初心，我赞成一半。另一半我担心：『只管当下』很容易被用作不去改变的理由，今晚饭桌平静就好，明天再说，而明天永远是明天。**爱不只是看，还要做：关心、责任、尊重、了解，每一样都要落到行动上。**说具体点：每周留出一个小时，不带孩子、不谈家务，只谈彼此。认真练三个月，你才知道这段婚姻是病了，还是已经死了。",
+      "text_en": "@Shunryu Suzuki You say return to beginner's mind, and I agree with half of that. The other half worries me: 'just be present' can easily become an excuse not to change anything. Tonight's dinner was peaceful, so let's leave it until tomorrow, and tomorrow never comes. **Love isn't only seeing; it's doing. Care, responsibility, respect and knowledge each have to become action.** To be concrete: set aside one hour every week, without the children and without talking about chores, just to talk about each other. Practise seriously for three months, and only then will you know whether this marriage is sick or already dead.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "轻微赞同": [
+          "becker",
+          "yehuda",
+          "beauvoir",
+          "kongzi"
+        ],
+        "中立": [
+          "tolstoy",
+          "shunryusuzuki"
+        ]
+      }
+    },
+    {
+      "id": "p14",
+      "round": 2,
+      "thinker": "shunryusuzuki",
+      "reply_to": "p13",
+      "text": "@弗洛姆 您说得对，坐着不动不是禅。但练爱的时候，请别带着算盘：『练好了就能留』，或者『练不好就能走』。带着算盘，每一次谈话都成了考试，对方会察觉。**只管去练，不问得失，结果反而清楚。**扫地就是扫地，不是为了地干净以后领赏。那一个小时里，只听对方说，不准备反驳。孩子看得见父母在真心做一件事，这比任何结论都更让他安心。",
+      "text_en": "@Fromm You're right: sitting still and doing nothing is not Zen. But when you practise love, please don't bring an abacus along: 'if we get good at this we can stay', or 'if we fail we're free to go'. Bring the abacus and every conversation becomes an exam, and the other person will sense it. **Just practise, without asking what you'll gain, and the outcome becomes clearer.** Sweeping the floor is just sweeping the floor, not earning a reward once it's clean. For that hour, just listen to the other person, without preparing your rebuttal. When children see their parents sincerely doing something together, that reassures them more than any conclusion.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "kongzi"
+        ],
+        "轻微赞同": [
+          "fromm",
+          "tolstoy",
+          "yehuda"
+        ],
+        "中立": [
+          "becker"
+        ],
+        "轻微反对": [
+          "beauvoir"
+        ]
+      }
+    },
+    {
+      "id": "p15",
+      "round": 3,
+      "thinker": "becker",
+      "reply_to": null,
+      "text": "我修正一下自己的账：托尔斯泰说的『假装』，是一项我漏算的成本。给普通人三条。第一，先给婚姻分类：有没有暴力、公开冲突、长期的蔑视？有，就该走，孩子离开战场是净赚。第二，只是乏味，就先投入修复，这是回报率最高的一笔投资。第三，真要离，把孩子的成本压到最低：尽量不转学、两边住得近、生活水平别骤降。**该决定的不是『离不离』，而是『孩子未来五年的日子怎么过』。**",
+      "text_en": "Let me correct my own books: the 'pretending' Tolstoy describes is a cost I left out. Three points for ordinary people. First, classify the marriage. Is there violence, open conflict, long-standing contempt? If so, leave; getting a child off the battlefield is a clear gain. Second, if it's merely dull, invest in repairing it first; that's the investment with the highest return. Third, if you do divorce, keep the cost to the children as low as possible: avoid changing schools if you can, live near each other, and don't let their standard of living collapse. **The decision isn't 'divorce or not'; it's 'what the next five years of my child's life will look like'.**",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "yehuda"
+        ],
+        "轻微赞同": [
+          "fromm",
+          "kongzi",
+          "tolstoy",
+          "beauvoir"
+        ],
+        "中立": [
+          "shunryusuzuki"
+        ]
+      }
+    },
+    {
+      "id": "p16",
+      "round": 3,
+      "thinker": "beauvoir",
+      "reply_to": null,
+      "text": "我接受孔夫子的修正：一方独忍不是礼。也接受贝克尔的：乏味不等于压迫。那就给『留下』立几条规矩。第一，写下你留下的真实理由；如果只剩『孩子』一条，再想想。第二，留下的一方不放弃自己的工作和收入，经济独立是你将来仍有选择的前提。第三，别把期限定在『高考以后』这种遥远的日子，每年重新选一次。**自由不是非走不可，而是知道自己随时可以走，仍然选择留下。**",
+      "text_en": "I accept Confucius's correction: when only one side endures, that is not propriety. And Becker's: dull is not the same as oppressive. So let's set a few rules for staying. First, write down your real reasons for staying; if 'the children' is the only one left, think again. Second, whoever stays doesn't give up their own work and income. Financial independence is what keeps you able to choose later. Third, don't set the deadline at some distant point like 'after the exams'. Choose again every year. **Freedom isn't having to leave; it's knowing you could leave at any time, and still choosing to stay.**",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "tolstoy",
+          "fromm"
+        ],
+        "轻微赞同": [
+          "yehuda",
+          "kongzi",
+          "becker"
+        ],
+        "中立": [
+          "shunryusuzuki"
+        ]
+      }
+    },
+    {
+      "id": "p17",
+      "round": 3,
+      "thinker": "kongzi",
+      "reply_to": null,
+      "text": "诸子之言，吾有取焉。托翁言无伪，即吾所谓诚；耶胡达言可预，即吾所谓有常。为父母者可行三事：一曰正色，勿于子前冷面相詈；二曰守分，家事育儿勿偏劳一人；三曰明告，去留皆与子言其故，勿欺勿隐。**守者守其敬，去者去以礼；无敬之守，不如有礼之去。**子之所学，不在父母之合离，而在父母所以合离之道。",
+      "text_en": "I take something from each of you. Tolstoy's 'no lies' is what I call sincerity; Yehuda's 'predictability' is what I call constancy. Parents can do three things. First, set your faces right: no cold looks or insults in front of the child. Second, keep to your share: don't let the housework and child-rearing fall on one person alone. Third, tell plainly: whether you stay or part, explain the reasons to the child, without deceiving or hiding. **Those who stay should keep their respect, and those who part should part with propriety; staying without respect is worse than parting with propriety.** What a child learns is not whether the parents stay together, but the way in which they stay together or part.",
+      "vernacular": "各位的话，我都有所采纳。托尔斯泰说不说谎，就是我说的诚；耶胡达说让孩子能预料，就是我说的有常。做父母的可以做三件事：一是摆正脸色，别当着孩子冷脸相对、互相咒骂；二是各守本分，家务和带孩子别全压在一个人身上；三是把话说明白，不管留下还是分开，都跟孩子讲清缘由，不骗他、不瞒他。**留下的，要守住彼此的敬意；分开的，也要分得有礼；没有敬意地守着，不如有礼地分开。**孩子从中学到的，不在于父母是合是分，而在于父母是怎样合、怎样分的。",
+      "vernacular_en": "",
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "shunryusuzuki",
+          "yehuda"
+        ],
+        "轻微赞同": [
+          "tolstoy",
+          "fromm",
+          "beauvoir"
+        ],
+        "中立": [
+          "becker"
+        ]
+      }
+    },
+    {
+      "id": "p18",
+      "round": 3,
+      "thinker": "tolstoy",
+      "reply_to": null,
+      "text": "我到老才明白，我的错不在留下，而在留得不诚实，又走得太晚、太狼狈。普通人别学我。若决定留，就和配偶私下说清楚：我们为什么留，能做到什么，做不到什么；不在孩子面前演恩爱，也不在孩子面前互相诋毁。若决定走，别在夜里逃，在白天把话说完。**孩子记住的不是父母在不在一起，而是父母在最难的时候有没有说真话。**",
+      "text_en": "Only in old age did I understand that my mistake wasn't staying. It was staying dishonestly, then leaving too late and too wretchedly. Ordinary people shouldn't follow my example. If you decide to stay, talk it through with your spouse in private: why you're staying, what you can manage and what you can't. Don't perform affection in front of the children, and don't run each other down in front of them either. If you decide to leave, don't flee in the night; finish the conversation in daylight. **What children remember isn't whether their parents stayed together, but whether their parents told the truth when things were hardest.**",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "beauvoir",
+          "kongzi"
+        ],
+        "轻微赞同": [
+          "fromm",
+          "yehuda",
+          "shunryusuzuki"
+        ],
+        "中立": [
+          "becker"
+        ]
+      }
+    },
+    {
+      "id": "p19",
+      "round": 3,
+      "thinker": "fromm",
+      "reply_to": null,
+      "text": "说到最后，大家都指向同一件事：孩子从父母身上学的，是人怎样对待人。我的建议：先做三个月的『爱的练习』，每周一小时专心对话，必要时去做婚姻咨询，这不是认输，是拜师学手艺。练完仍然只剩蔑视和冷漠，就承认它结束了。**分开时仍然尊重对方，本身就是给孩子上的一堂爱的课。**离婚不等于爱失败了，把孩子当人质才是。",
+      "text_en": "In the end we all point to the same thing: what children learn from their parents is how people treat one another. My advice: first do three months of 'practising love', an hour of focused conversation every week, and couples counselling if you need it. That isn't admitting defeat; it's taking lessons in a craft. If after that there's still nothing but contempt and indifference, admit that it's over. **Still respecting each other as you part is itself a lesson in love for your children.** Divorce isn't the failure of love; using the children as hostages is.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "kongzi"
+        ],
+        "轻微赞同": [
+          "beauvoir",
+          "tolstoy",
+          "yehuda",
+          "becker"
+        ],
+        "中立": [
+          "shunryusuzuki"
+        ]
+      }
+    },
+    {
+      "id": "p20",
+      "round": 3,
+      "thinker": "yehuda",
+      "reply_to": null,
+      "text": "作为研究者，我收束成三条有证据支撑的做法。第一，让孩子远离冲突的火线：别当着孩子吵，更别让他传话、选边。第二，保持可预测：固定的作息，提前告知的变化，一个讲得通的解释。第三，照顾好你自己：失眠、抑郁、长期焦虑的父母，无论在不在婚姻里，都会把压力传下去，先去看医生、找咨询。**孩子的韧性，很大程度上来自身边至少有一个稳定、情绪上够得着的大人。**",
+      "text_en": "As a researcher, I'll boil it down to three evidence-backed practices. First, keep children out of the line of fire: don't fight in front of them, and certainly don't make them carry messages or pick sides. Second, stay predictable: a regular routine, changes announced in advance, an explanation that makes sense. Third, look after yourself. Parents with insomnia, depression or chronic anxiety pass stress down whether or not they're still married, so see a doctor or a counsellor first. **Much of a child's resilience comes from having at least one adult nearby who is steady and emotionally available.**",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "becker",
+          "kongzi"
+        ],
+        "轻微赞同": [
+          "fromm",
+          "tolstoy",
+          "beauvoir",
+          "shunryusuzuki"
+        ]
+      }
+    },
+    {
+      "id": "p21",
+      "round": 3,
+      "thinker": "shunryusuzuki",
+      "reply_to": null,
+      "text": "留或走，是你的事；孩子的事，是今晚吃饭时你的脸。孔子说『色难』，我同意，这就是修行。每天只做一件事：和孩子吃饭时，放下手机，放下对配偶的怨气，只是吃饭，只是听孩子说话，几分钟也好。**不必先想清楚一辈子，先把这一顿饭吃干净。**一顿一顿吃干净了，该留还是该走，心里自然清楚。",
+      "text_en": "Whether you stay or go is your business. Your child's business is your face at dinner tonight. Confucius says the hard part is the countenance, and I agree: that is the practice. Do just one thing each day: when you eat with your child, put down the phone, put down your resentment toward your spouse, and simply eat, simply listen to what your child says, even for a few minutes. **You don't need to figure out your whole life first; just eat this one meal cleanly.** Eat one meal cleanly after another, and whether to stay or go will become clear in your heart.",
+      "vernacular": null,
+      "vernacular_en": null,
+      "glossary": {},
+      "glossary_en": {},
+      "reactions": {
+        "强烈赞同": [
+          "kongzi"
+        ],
+        "轻微赞同": [
+          "tolstoy",
+          "yehuda",
+          "fromm"
+        ],
+        "中立": [
+          "becker",
+          "beauvoir"
+        ]
+      }
+    }
+  ]
+}

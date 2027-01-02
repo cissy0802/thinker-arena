@@ -2,16 +2,6 @@
   "_comment": "议题投票数据。candidates=未辩候选(供投票)，debated=已辩(链到辩论)。投票免 GitHub 登录，存于自建后端(Cloudflare Worker + D1，见 ~/Desktop/cissy0802.github.io/engage-backend/)：每候选一个 poll，key='topic:'+id，choice up/down，净票=👍−👎。votes 字段由 routine 每次跑 `python3 refresh_votes.py`(读后端 /votes-net) 回写；页面 ideas.js 也会实时拉取覆盖显示。观众自提议题在评论 page='thinker-open-questions'，各候选下讨论 page='topic:'+id——routine 读这些把好提案提炼成新 candidates。新候选加进 candidates 即可。",
   "candidates": [
     {
-      "id": "stay-for-the-kids",
-      "votes": 0,
-      "q": "为了孩子，该维持一段不幸的婚姻吗？",
-      "q_en": "Should you stay in an unhappy marriage for the children?",
-      "note": "『等孩子高考完再离』是很多家庭的默契。一个完整但冷淡的家，和一个拆开但平静的家，哪个对孩子更好？父母的牺牲，孩子真的领情吗？",
-      "note_en": "'We'll split once the kids finish school' is an unspoken deal in many families. Is an intact but cold home better for children than a separated but calm one? Do children really thank their parents for that sacrifice?",
-      "cat": "life",
-      "brief": "选角方向：温尼科特式『足够好的父母』可由高普尼克代位、阿德勒、弗洛姆（爱的艺术）、波伏娃、卡尔·罗杰斯、孔子（家庭伦理）、托尔斯泰（《安娜·卡列尼娜》）、马尔莫、蕾切尔·耶胡达（代际创伤）。与已辩『原生家庭创伤』『园丁还是木匠』区分：焦点是父母在婚姻去留上的取舍。"
-    },
-    {
       "id": "forget-in-rivers-and-lakes",
       "votes": 0,
       "q": "相濡以沫，真的不如相忘于江湖吗？",
@@ -1759,6 +1749,13 @@
       "q_en": "Should teams hold public post-mortems for mistakes?",
       "date": "2027-01-01",
       "cat": "work"
+    },
+    {
+      "id": "stay-for-the-kids",
+      "q": "为了孩子，该维持一段不幸的婚姻吗？",
+      "q_en": "Should you stay in an unhappy marriage for the children?",
+      "date": "2027-01-02",
+      "cat": "life"
     }
   ]
 }
